@@ -1,0 +1,30 @@
+# DocRobust 依赖清单
+# Python 3.10 (conda env: layoutchunk)
+# 训练栈两条路径（二选一，见 README）：
+#   A) mmdetection 路径（题目指定实现）
+#   B) ultralytics 路径（轻量，规避 mmcv 编译）
+#
+# 核心科学计算（已确认版本，py3.10）
+numpy==1.26.4
+scipy==1.12.0
+pandas==2.1.4
+PyYAML==6.0.1
+requests==2.31.0
+tqdm==4.66.1
+pyarrow==16.1.0
+scikit-learn==1.4.0
+opencv-python==4.9.0.80
+pycocotools==2.0.7
+matplotlib>=3.7
+huggingface_hub==0.20.3
+
+# 图像退化（DR-Bench）
+albumentations>=1.3.1
+scikit-image>=0.22
+
+# 训练栈 A：mmdetection（题目指定，Faster/Mask/Cascade）
+# torch==2.1.2+cu121  torchvision==0.16.2+cu121  （--index-url https://download.pytorch.org/whl/cu121）
+# mmcv==2.1.0  mmdet==3.3.0  mmengine==0.9.1
+
+# 训练栈 B：ultralytics（YOLOv8s-seg / DocLayout-YOLO）
+# ultralytics>=8.1.0

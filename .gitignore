@@ -1,0 +1,86 @@
+# Environment files and secrets
+.env
+.env.*
+*.env
+*.env.*
+.envrc
+!.env.example
+.streamlit/secrets.toml
+.streamlit/secrets.toml.*
+secrets.toml
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Python bytecode, environments, and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+~$*
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.gguf
+*.bin
+
+# Vector indexes, embeddings, and local databases
+*.faiss
+*.index
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.sqlite
+*.sqlite3
+*.db
+
+# 原始 PDF 与索引体积大且涉及版权，不入库
+data/raw_pdfs/
+data/index/
+data/processed/
+
+# Keep evaluation/results/ publishable: it contains result summaries and figures.
+.eval_cache/
+
+# 提交材料与中间脚本不入库
+deliverables/
+_work/
+
+# IDE and operating-system files
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
+Desktop.ini

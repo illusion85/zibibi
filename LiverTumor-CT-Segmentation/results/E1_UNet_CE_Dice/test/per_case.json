@@ -1,0 +1,1641 @@
+{
+  "per_case": [
+    {
+      "case_id": "liver_107",
+      "liver": {
+        "dice": 0.9624151529194289,
+        "iou": 0.9275532074580258,
+        "precision": 0.9592239482801838,
+        "recall": 0.9656276618228162,
+        "tp": 2261640.0,
+        "fp": 96141.0,
+        "fn": 80505.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.16730311334741005,
+        "iou": 0.0912879345001716,
+        "precision": 0.10322652178733784,
+        "recall": 0.44112769485903813,
+        "tp": 1862.0,
+        "fp": 16176.0,
+        "fn": 2359.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.5648591331334195,
+      "micro_dice": 0.9586672271416727,
+      "hd95_liver_mm": 51.152298290431396,
+      "hd95_tumor_mm": 114.73003728853037,
+      "lesion_recall": 0.5,
+      "n_gt_lesions": 4,
+      "n_matched": 2,
+      "n_slices": 248,
+      "sec_per_slice": 0.00539369596773917,
+      "case_infer_sec": 1.3760354999994888,
+      "tumor_volume_gt_cm3": 2.9123,
+      "has_tumor": true
+    },
+    {
+      "case_id": "liver_116",
+      "liver": {
+        "dice": 0.8874759370606743,
+        "iou": 0.7977139251405791,
+        "precision": 0.8080760329081762,
+        "recall": 0.9841793990782872,
+        "tp": 2427260.0,
+        "fp": 576492.0,
+        "fn": 39018.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.007023251548252876,
+        "iou": 0.003524000745974041,
+        "precision": 0.9261616804583068,
+        "recall": 0.0035249910966719724,
+        "tp": 1455.0,
+        "fp": 116.0,
+        "fn": 411312.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.4472495943044636,
+      "micro_dice": 0.8254803234603955,
+      "hd95_liver_mm": 24.636611305148893,
+      "hd95_tumor_mm": 75.23404535300708,
+      "lesion_recall": 0.0,
+      "n_gt_lesions": 1,
+      "n_matched": 0,
+      "n_slices": 219,
+      "sec_per_slice": 0.00582732922374231,
+      "case_infer_sec": 1.307780700000876,
+      "tumor_volume_gt_cm3": 266.3519,
+      "has_tumor": true
+    },
+    {
+      "case_id": "liver_121",
+      "liver": {
+        "dice": 0.9716388874757631,
+        "iou": 0.9448421139639924,
+        "precision": 0.9521561505317175,
+        "recall": 0.991935579301123,
+        "tp": 1508859.0,
+        "fp": 75817.0,
+        "fn": 12267.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.0,
+        "iou": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0.0,
+        "fp": 2567.0,
+        "fn": 1736.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.48581944373788155,
+      "micro_dice": 0.9702945720482106,
+      "hd95_liver_mm": 3.1969434726820536,
+      "hd95_tumor_mm": 73.43298368187995,
+      "lesion_recall": 0.0,
+      "n_gt_lesions": 3,
+      "n_matched": 0,
+      "n_slices": 113,
+      "sec_per_slice": 0.005202192035403239,
+      "case_infer_sec": 0.6039244999992661,
+      "tumor_volume_gt_cm3": 2.0123,
+      "has_tumor": true
+    },
+    {
+      "case_id": "liver_18",
+      "liver": {
+        "dice": 0.9662956557052051,
+        "iou": 0.934789198708866,
+        "precision": 0.9380871016513808,
+        "recall": 0.9962532839050428,
+        "tp": 2365184.0,
+        "fp": 156100.0,
+        "fn": 8895.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.7226883411990911,
+        "iou": 0.5657885733835101,
+        "precision": 0.8042209686831355,
+        "recall": 0.6561656879860339,
+        "tp": 8269.0,
+        "fp": 2013.0,
+        "fn": 4333.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.8444919984521482,
+      "micro_dice": 0.9651621807526137,
+      "hd95_liver_mm": 4.086315684568087,
+      "hd95_tumor_mm": 93.91941215292536,
+      "lesion_recall": 1.0,
+      "n_gt_lesions": 4,
+      "n_matched": 4,
+      "n_slices": 189,
+      "sec_per_slice": 0.007267460846556576,
+      "case_infer_sec": 1.4095328000003065,
+      "tumor_volume_gt_cm3": 6.9416,
+      "has_tumor": true
+    },
+    {
+      "case_id": "liver_27",
+      "liver": {
+        "dice": 0.9583665756318691,
+        "iou": 0.9200612741600792,
+        "precision": 0.9638774581928372,
+        "recall": 0.9529183507805598,
+        "tp": 2708193.0,
+        "fp": 101493.0,
+        "fn": 133806.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.7719058900014283,
+        "iou": 0.6285396890327289,
+        "precision": 0.6571472896820072,
+        "recall": 0.9352257402346315,
+        "tp": 156727.0,
+        "fp": 81769.0,
+        "fn": 10855.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.8651362328166488,
+      "micro_dice": 0.9458673110849665,
+      "hd95_liver_mm": 3.1085411653234876,
+      "hd95_tumor_mm": 6.680307939063656,
+      "lesion_recall": 0.45454545454545453,
+      "n_gt_lesions": 11,
+      "n_matched": 5,
+      "n_slices": 229,
+      "sec_per_slice": 0.005667645851533716,
+      "case_infer_sec": 1.3368293999992602,
+      "tumor_volume_gt_cm3": 71.6317,
+      "has_tumor": true
+    },
+    {
+      "case_id": "liver_32",
+      "liver": {
+        "dice": 0.9706714322047563,
+        "iou": 0.9430141769832276,
+        "precision": 0.9635367662569436,
+        "recall": 0.9779125459702188,
+        "tp": 1438835.0,
+        "fp": 54450.0,
+        "fn": 32498.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.0,
+        "iou": 0.0,
+        "precision": 0.0,
+        "recall": NaN,
+        "tp": 0.0,
+        "fp": 538.0,
+        "fn": 0.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.48533571610237813,
+      "micro_dice": 0.9704953128941614,
+      "hd95_liver_mm": 8.985559767323334,
+      "hd95_tumor_mm": NaN,
+      "lesion_recall": NaN,
+      "n_gt_lesions": 0,
+      "n_matched": 0,
+      "n_slices": 119,
+      "sec_per_slice": 0.008926531092431043,
+      "case_infer_sec": 1.0825479999984964,
+      "tumor_volume_gt_cm3": 0.0,
+      "has_tumor": false
+    },
+    {
+      "case_id": "liver_34",
+      "liver": {
+        "dice": 0.8863657029753654,
+        "iou": 0.7959217000980693,
+        "precision": 0.8033524035442685,
+        "recall": 0.9885122351938754,
+        "tp": 921156.0,
+        "fp": 225484.0,
+        "fn": 10705.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.0,
+        "iou": 0.0,
+        "precision": 0.0,
+        "recall": NaN,
+        "tp": 0.0,
+        "fp": 137004.0,
+        "fn": 0.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.4431828514876827,
+      "micro_dice": 0.8315539797924175,
+      "hd95_liver_mm": 40.399714983073395,
+      "hd95_tumor_mm": NaN,
+      "lesion_recall": NaN,
+      "n_gt_lesions": 0,
+      "n_matched": 0,
+      "n_slices": 98,
+      "sec_per_slice": 0.005475771428568898,
+      "case_infer_sec": 0.5486638999991555,
+      "tumor_volume_gt_cm3": 0.0,
+      "has_tumor": false
+    },
+    {
+      "case_id": "liver_51",
+      "liver": {
+        "dice": 0.9093087108967972,
+        "iou": 0.8336994344609248,
+        "precision": 0.8972283146058984,
+        "recall": 0.9217188508870836,
+        "tp": 478220.0,
+        "fp": 54777.0,
+        "fn": 40615.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.8440607848551346,
+        "iou": 0.7301947834249698,
+        "precision": 0.8086301153714068,
+        "recall": 0.8827385656676191,
+        "tp": 87121.0,
+        "fp": 20618.0,
+        "fn": 11573.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.8766847478759658,
+      "micro_dice": 0.8986040301526308,
+      "hd95_liver_mm": 4.17333984375,
+      "hd95_tumor_mm": 9.0,
+      "lesion_recall": 0.8,
+      "n_gt_lesions": 10,
+      "n_matched": 8,
+      "n_slices": 56,
+      "sec_per_slice": 0.005705671428586356,
+      "case_infer_sec": 0.32862500000010186,
+      "tumor_volume_gt_cm3": 305.0776,
+      "has_tumor": true
+    },
+    {
+      "case_id": "liver_53",
+      "liver": {
+        "dice": 0.9716942115093188,
+        "iou": 0.9449467487055038,
+        "precision": 0.9584774186042596,
+        "recall": 0.9852806032529332,
+        "tp": 626134.0,
+        "fp": 27125.0,
+        "fn": 9354.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.46714522363335176,
+        "iou": 0.3047550432276657,
+        "precision": 0.8545454545454545,
+        "recall": 0.32142857142857145,
+        "tp": 846.0,
+        "fp": 144.0,
+        "fn": 1786.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.7194197175713353,
+      "micro_dice": 0.9702801599233656,
+      "hd95_liver_mm": 2.6132568726296284,
+      "hd95_tumor_mm": 33.61074277799757,
+      "lesion_recall": 1.0,
+      "n_gt_lesions": 2,
+      "n_matched": 2,
+      "n_slices": 44,
+      "sec_per_slice": 0.00572243636361236,
+      "case_infer_sec": 0.2585338999997475,
+      "tumor_volume_gt_cm3": 6.5343,
+      "has_tumor": true
+    },
+    {
+      "case_id": "liver_55",
+      "liver": {
+        "dice": 0.8821981573592208,
+        "iou": 0.7892258929141228,
+        "precision": 0.8128301099731223,
+        "recall": 0.9645108491066359,
+        "tp": 927518.0,
+        "fp": 213579.0,
+        "fn": 34128.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.026619575525687562,
+        "iou": 0.013489327853639136,
+        "precision": 0.014049986191659763,
+        "recall": 0.2526381129733085,
+        "tp": 407.0,
+        "fp": 28561.0,
+        "fn": 1204.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.4544088664424542,
+      "micro_dice": 0.8699343090260167,
+      "hd95_liver_mm": 58.82113368304847,
+      "hd95_tumor_mm": 224.00101514465769,
+      "lesion_recall": 1.0,
+      "n_gt_lesions": 1,
+      "n_matched": 1,
+      "n_slices": 92,
+      "sec_per_slice": 0.007442261956523156,
+      "case_infer_sec": 0.6969465999991371,
+      "tumor_volume_gt_cm3": 3.1017,
+      "has_tumor": true
+    },
+    {
+      "case_id": "liver_68",
+      "liver": {
+        "dice": 0.9407341436697253,
+        "iou": 0.8881001290165331,
+        "precision": 0.9224378417063042,
+        "recall": 0.9597709373610941,
+        "tp": 757886.0,
+        "fp": 63726.0,
+        "fn": 31767.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.19509484291641968,
+        "iou": 0.10809146516687877,
+        "precision": 0.10982273201251304,
+        "recall": 0.8727212462711302,
+        "tp": 2633.0,
+        "fp": 21342.0,
+        "fn": 384.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.5679144932930725,
+      "micro_dice": 0.9284489552005577,
+      "hd95_liver_mm": 40.16588019551321,
+      "hd95_tumor_mm": 217.36209989879268,
+      "lesion_recall": 1.0,
+      "n_gt_lesions": 1,
+      "n_matched": 1,
+      "n_slices": 64,
+      "sec_per_slice": 0.005812143750006271,
+      "case_infer_sec": 0.38223029999971914,
+      "tumor_volume_gt_cm3": 5.4204,
+      "has_tumor": true
+    },
+    {
+      "case_id": "liver_70",
+      "liver": {
+        "dice": 0.8616766135849185,
+        "iou": 0.7569699646588076,
+        "precision": 0.7906888215753325,
+        "recall": 0.9466681832949112,
+        "tp": 1215095.0,
+        "fp": 321660.0,
+        "fn": 68454.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.8333579161627187,
+        "iou": 0.7143218367553353,
+        "precision": 0.8491133152990682,
+        "recall": 0.8181765523632993,
+        "tp": 56500.0,
+        "fp": 10040.0,
+        "fn": 12556.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.8475172648738186,
+      "micro_dice": 0.8603775499847762,
+      "hd95_liver_mm": 53.49465072808197,
+      "hd95_tumor_mm": 94.50031165185406,
+      "lesion_recall": 0.6666666666666666,
+      "n_gt_lesions": 3,
+      "n_matched": 2,
+      "n_slices": 110,
+      "sec_per_slice": 0.006482452727273498,
+      "case_infer_sec": 0.7279127000001608,
+      "tumor_volume_gt_cm3": 53.8758,
+      "has_tumor": true
+    },
+    {
+      "case_id": "liver_78",
+      "liver": {
+        "dice": 0.9409386311667391,
+        "iou": 0.888464690392159,
+        "precision": 0.9159556708068517,
+        "recall": 0.9673226407417718,
+        "tp": 813114.0,
+        "fp": 74608.0,
+        "fn": 27468.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.231853977168671,
+        "iou": 0.1311282971965198,
+        "precision": 0.1465918740189898,
+        "recall": 0.5541828793774319,
+        "tp": 5697.0,
+        "fp": 33166.0,
+        "fn": 4583.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.586396304167705,
+      "micro_dice": 0.9213338006702873,
+      "hd95_liver_mm": 10.636410344392061,
+      "hd95_tumor_mm": 50.258757689912045,
+      "lesion_recall": 0.5,
+      "n_gt_lesions": 14,
+      "n_matched": 7,
+      "n_slices": 59,
+      "sec_per_slice": 0.008788452542383743,
+      "case_infer_sec": 0.5284629000016139,
+      "tumor_volume_gt_cm3": 18.9025,
+      "has_tumor": true
+    },
+    {
+      "case_id": "liver_8",
+      "liver": {
+        "dice": 0.9697450240188109,
+        "iou": 0.9412670131442461,
+        "precision": 0.9672627445663128,
+        "recall": 0.9722400767632715,
+        "tp": 2111581.0,
+        "fp": 71467.0,
+        "fn": 60291.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.835813880620398,
+        "iou": 0.7179383663033239,
+        "precision": 0.751937984496124,
+        "recall": 0.940751190266267,
+        "tp": 16005.0,
+        "fp": 5280.0,
+        "fn": 1008.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.9027794523196044,
+      "micro_dice": 0.9685774755543658,
+      "hd95_liver_mm": 4.444050781428343,
+      "hd95_tumor_mm": 28.002398973507912,
+      "lesion_recall": 0.8333333333333334,
+      "n_gt_lesions": 6,
+      "n_matched": 5,
+      "n_slices": 179,
+      "sec_per_slice": 0.00559011675977672,
+      "case_infer_sec": 1.0294350999993185,
+      "tumor_volume_gt_cm3": 14.9646,
+      "has_tumor": true
+    },
+    {
+      "case_id": "liver_80",
+      "liver": {
+        "dice": 0.9541861858650931,
+        "iou": 0.9123862899577323,
+        "precision": 0.9326644544892396,
+        "recall": 0.976724629353472,
+        "tp": 1070876.0,
+        "fp": 77314.0,
+        "fn": 25519.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.8143421605716687,
+        "iou": 0.6868272898733638,
+        "precision": 0.977338768262168,
+        "recall": 0.6979421852033317,
+        "tp": 48433.0,
+        "fp": 1123.0,
+        "fn": 20961.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.8842641732183809,
+      "micro_dice": 0.94714823347232,
+      "hd95_liver_mm": 4.864159220990819,
+      "hd95_tumor_mm": 4.352569580078125,
+      "lesion_recall": 1.0,
+      "n_gt_lesions": 2,
+      "n_matched": 2,
+      "n_slices": 76,
+      "sec_per_slice": 0.005976136842108596,
+      "case_infer_sec": 0.4683902000015223,
+      "tumor_volume_gt_cm3": 82.4963,
+      "has_tumor": true
+    },
+    {
+      "case_id": "liver_83",
+      "liver": {
+        "dice": 0.9561936552636534,
+        "iou": 0.9160642298118785,
+        "precision": 0.9277812754947394,
+        "recall": 0.9864012123573993,
+        "tp": 2500750.0,
+        "fp": 194659.0,
+        "fn": 34476.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.0,
+        "iou": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0.0,
+        "fp": 3082.0,
+        "fn": 90.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.4780968276318267,
+      "micro_dice": 0.9556141447325054,
+      "hd95_liver_mm": 42.964216023488774,
+      "hd95_tumor_mm": 138.10185760056643,
+      "lesion_recall": 0.0,
+      "n_gt_lesions": 1,
+      "n_matched": 0,
+      "n_slices": 215,
+      "sec_per_slice": 0.005722830232556335,
+      "case_infer_sec": 1.2613817999990715,
+      "tumor_volume_gt_cm3": 0.0378,
+      "has_tumor": true
+    },
+    {
+      "case_id": "liver_84",
+      "liver": {
+        "dice": 0.9226137116543393,
+        "iou": 0.8563443972087518,
+        "precision": 0.8755501050503506,
+        "recall": 0.9750243771922482,
+        "tp": 2725823.0,
+        "fp": 387446.0,
+        "fn": 69823.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.4892507095068082,
+        "iou": 0.3238463936971897,
+        "precision": 0.8788170736815649,
+        "recall": 0.3389841462705281,
+        "tp": 104900.0,
+        "fp": 14465.0,
+        "fn": 204554.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.7059322105805738,
+      "micro_dice": 0.8932918295403373,
+      "hd95_liver_mm": 22.350121351700412,
+      "hd95_tumor_mm": 20.31506549840903,
+      "lesion_recall": 0.9090909090909091,
+      "n_gt_lesions": 11,
+      "n_matched": 10,
+      "n_slices": 258,
+      "sec_per_slice": 0.005581541085269046,
+      "case_infer_sec": 1.476561200001015,
+      "tumor_volume_gt_cm3": 217.6024,
+      "has_tumor": true
+    },
+    {
+      "case_id": "liver_90",
+      "liver": {
+        "dice": 0.9477323266784808,
+        "iou": 0.9006570768129092,
+        "precision": 0.9237661152342169,
+        "recall": 0.9729752203908175,
+        "tp": 2316762.0,
+        "fp": 191191.0,
+        "fn": 64349.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.7527126696557673,
+        "iou": 0.6034797687298162,
+        "precision": 0.8489389547830973,
+        "recall": 0.676079779542168,
+        "tp": 123895.0,
+        "fp": 22046.0,
+        "fn": 59360.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.850222498167124,
+      "micro_dice": 0.935429434332517,
+      "hd95_liver_mm": 15.488420465421273,
+      "hd95_tumor_mm": 6.1810098023370585,
+      "lesion_recall": 0.7142857142857143,
+      "n_gt_lesions": 7,
+      "n_matched": 5,
+      "n_slices": 183,
+      "sec_per_slice": 0.008531813114753331,
+      "case_infer_sec": 1.5885283000006893,
+      "tumor_volume_gt_cm3": 122.428,
+      "has_tumor": true
+    },
+    {
+      "case_id": "liver_92",
+      "liver": {
+        "dice": 0.9709199619843398,
+        "iou": 0.9434834280300797,
+        "precision": 0.9690641018558631,
+        "recall": 0.9727829440885563,
+        "tp": 1999782.0,
+        "fp": 63840.0,
+        "fn": 55951.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.038109756097560975,
+        "iou": 0.019425019425019424,
+        "precision": 0.032622879512831666,
+        "recall": 0.04581551618814905,
+        "tp": 75.0,
+        "fp": 2224.0,
+        "fn": 1562.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.5045148590409504,
+      "micro_dice": 0.9700295225343057,
+      "hd95_liver_mm": 2.8984270068508153,
+      "hd95_tumor_mm": 68.52034908915729,
+      "lesion_recall": 0.4444444444444444,
+      "n_gt_lesions": 9,
+      "n_matched": 4,
+      "n_slices": 179,
+      "sec_per_slice": 0.00840761340781957,
+      "case_infer_sec": 1.5313599000000977,
+      "tumor_volume_gt_cm3": 0.948,
+      "has_tumor": true
+    },
+    {
+      "case_id": "liver_99",
+      "liver": {
+        "dice": 0.9735713329834781,
+        "iou": 0.9485036459604328,
+        "precision": 0.9664713836001174,
+        "recall": 0.9807763705098632,
+        "tp": 2779073.0,
+        "fp": 96411.0,
+        "fn": 54471.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.5177014235671163,
+        "iou": 0.3492558326629123,
+        "precision": 0.8669495756365452,
+        "recall": 0.36903623419402826,
+        "tp": 3473.0,
+        "fp": 533.0,
+        "fn": 5938.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.7456363782752973,
+      "micro_dice": 0.9725024880099328,
+      "hd95_liver_mm": 1.715087890625,
+      "hd95_tumor_mm": 24.868095954913183,
+      "lesion_recall": 0.7692307692307693,
+      "n_gt_lesions": 13,
+      "n_matched": 10,
+      "n_slices": 226,
+      "sec_per_slice": 0.005524588495578766,
+      "case_infer_sec": 1.2824499999987893,
+      "tumor_volume_gt_cm3": 5.2349,
+      "has_tumor": true
+    }
+  ],
+  "per_case_lesions": [
+    {
+      "n_gt_lesions": 4,
+      "n_pred_lesions": 10,
+      "n_matched": 2,
+      "lesion_recall": 0.5,
+      "lesion_precision": 0.2,
+      "n_gt_small": 3,
+      "n_gt_large": 1,
+      "n_matched_small": 1,
+      "n_matched_large": 1,
+      "per_lesion": [
+        {
+          "gt_volume_cm3": 0.5298367704649762,
+          "pred_volume_cm3": 0.665574655967761,
+          "group": "small",
+          "centroid_dist_mm": 0.4292218832407056,
+          "dice": 0.7383433900164564,
+          "precision": 0.6630541871921182,
+          "recall": 0.8329207920792079,
+          "hd95_mm": 3.0149765827227384
+        },
+        {
+          "gt_volume_cm3": 1.6957399609188473,
+          "pred_volume_cm3": 1.0000013303949118,
+          "group": "large",
+          "centroid_dist_mm": 2.597645490360314,
+          "dice": 0.5784480661639504,
+          "precision": 0.779672131147541,
+          "recall": 0.45978344934261406,
+          "hd95_mm": 8.461447244690806
+        }
+      ]
+    },
+    {
+      "n_gt_lesions": 1,
+      "n_pred_lesions": 4,
+      "n_matched": 0,
+      "lesion_recall": 0.0,
+      "lesion_precision": 0.0,
+      "n_gt_small": 0,
+      "n_gt_large": 1,
+      "n_matched_small": 0,
+      "n_matched_large": 0,
+      "per_lesion": []
+    },
+    {
+      "n_gt_lesions": 3,
+      "n_pred_lesions": 11,
+      "n_matched": 0,
+      "lesion_recall": 0.0,
+      "lesion_precision": 0.0,
+      "n_gt_small": 2,
+      "n_gt_large": 1,
+      "n_matched_small": 0,
+      "n_matched_large": 0,
+      "per_lesion": []
+    },
+    {
+      "n_gt_lesions": 4,
+      "n_pred_lesions": 18,
+      "n_matched": 4,
+      "lesion_recall": 1.0,
+      "lesion_precision": 0.2222222222222222,
+      "n_gt_small": 2,
+      "n_gt_large": 2,
+      "n_matched_small": 2,
+      "n_matched_large": 2,
+      "per_lesion": [
+        {
+          "gt_volume_cm3": 2.1854813415032823,
+          "pred_volume_cm3": 1.5787722355540428,
+          "group": "large",
+          "centroid_dist_mm": 0.6886303252374332,
+          "dice": 0.6988235294117647,
+          "precision": 0.8330995792426368,
+          "recall": 0.601823708206687,
+          "hd95_mm": 3.3711453636561
+        },
+        {
+          "gt_volume_cm3": 3.820163814010676,
+          "pred_volume_cm3": 3.2837576792800074,
+          "group": "large",
+          "centroid_dist_mm": 0.7105558147425524,
+          "dice": 0.816177043559573,
+          "precision": 0.8828388401888064,
+          "recall": 0.7588755252861904,
+          "hd95_mm": 2.427438090431731
+        },
+        {
+          "gt_volume_cm3": 0.3232829542649232,
+          "pred_volume_cm3": 0.021035534695320345,
+          "group": "small",
+          "centroid_dist_mm": 1.5197290894938902,
+          "dice": 0.12218649517684887,
+          "precision": 1.0,
+          "recall": 0.06506849315068493,
+          "hd95_mm": 5.543825119510979
+        },
+        {
+          "gt_volume_cm3": 0.6471194752323548,
+          "pred_volume_cm3": 0.34431848896024353,
+          "group": "small",
+          "centroid_dist_mm": 1.8056318969591074,
+          "dice": 0.5907314349525404,
+          "precision": 0.8504823151125402,
+          "recall": 0.4525235243798118,
+          "hd95_mm": 2.955323833630606
+        }
+      ]
+    },
+    {
+      "n_gt_lesions": 11,
+      "n_pred_lesions": 27,
+      "n_matched": 5,
+      "lesion_recall": 0.45454545454545453,
+      "lesion_precision": 0.18518518518518517,
+      "n_gt_small": 7,
+      "n_gt_large": 4,
+      "n_matched_small": 4,
+      "n_matched_large": 1,
+      "per_lesion": [
+        {
+          "gt_volume_cm3": 15.83022971630752,
+          "pred_volume_cm3": 17.997074397156048,
+          "group": "large",
+          "centroid_dist_mm": 0.4917172498690672,
+          "dice": 0.8997663108697025,
+          "precision": 0.8456004558621018,
+          "recall": 0.9613463978189867,
+          "hd95_mm": 1.7740645397910388
+        },
+        {
+          "gt_volume_cm3": 0.9836474966107892,
+          "pred_volume_cm3": 1.3148059717946996,
+          "group": "small",
+          "centroid_dist_mm": 0.5638260390555573,
+          "dice": 0.8157650120840305,
+          "precision": 0.7130321741956451,
+          "recall": 0.9530842745438749,
+          "hd95_mm": 2.0854522436857224
+        },
+        {
+          "gt_volume_cm3": 0.02563807549810919,
+          "pred_volume_cm3": 0.0029911088081127388,
+          "group": "small",
+          "centroid_dist_mm": 0.654840399256498,
+          "dice": 0.1791044776119403,
+          "precision": 0.8571428571428571,
+          "recall": 0.1,
+          "hd95_mm": 2.7415354245811496
+        },
+        {
+          "gt_volume_cm3": 0.013673640265658234,
+          "pred_volume_cm3": 0.0021365062915090992,
+          "group": "small",
+          "centroid_dist_mm": 1.0409528215085688,
+          "dice": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hd95_mm": 2.328182376485277
+        },
+        {
+          "gt_volume_cm3": 0.04401202960508744,
+          "pred_volume_cm3": 0.0012819037749054595,
+          "group": "small",
+          "centroid_dist_mm": 9.63965435498225,
+          "dice": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hd95_mm": 12.398114045467874
+        }
+      ]
+    },
+    {
+      "n_gt_lesions": 0,
+      "n_pred_lesions": 3,
+      "n_matched": 0,
+      "lesion_recall": NaN,
+      "lesion_precision": 0.0,
+      "n_gt_small": 0,
+      "n_gt_large": 0,
+      "n_matched_small": 0,
+      "n_matched_large": 0,
+      "per_lesion": []
+    },
+    {
+      "n_gt_lesions": 0,
+      "n_pred_lesions": 27,
+      "n_matched": 0,
+      "lesion_recall": NaN,
+      "lesion_precision": 0.0,
+      "n_gt_small": 0,
+      "n_gt_large": 0,
+      "n_matched_small": 0,
+      "n_matched_large": 0,
+      "per_lesion": []
+    },
+    {
+      "n_gt_lesions": 10,
+      "n_pred_lesions": 10,
+      "n_matched": 8,
+      "lesion_recall": 0.8,
+      "lesion_precision": 0.8,
+      "n_gt_small": 3,
+      "n_gt_large": 7,
+      "n_matched_small": 1,
+      "n_matched_large": 7,
+      "per_lesion": [
+        {
+          "gt_volume_cm3": 169.5433856061101,
+          "pred_volume_cm3": 178.9466737371683,
+          "group": "large",
+          "centroid_dist_mm": 2.304607341805856,
+          "dice": 0.8565223557777542,
+          "precision": 0.8340180914238365,
+          "recall": 0.880274761314773,
+          "hd95_mm": 34.17192107042886
+        },
+        {
+          "gt_volume_cm3": 14.528141944929956,
+          "pred_volume_cm3": 16.811003288179634,
+          "group": "large",
+          "centroid_dist_mm": 2.5777992699740526,
+          "dice": 0.8065056678166584,
+          "precision": 0.7517456817346564,
+          "recall": 0.869870295556028,
+          "hd95_mm": 2.9165815891479596
+        },
+        {
+          "gt_volume_cm3": 5.767391242012381,
+          "pred_volume_cm3": 6.131907667592167,
+          "group": "large",
+          "centroid_dist_mm": 4.1448483141246735,
+          "dice": 0.8146417445482866,
+          "precision": 0.7904282115869018,
+          "recall": 0.8403856454204607,
+          "hd95_mm": 3.2819168366900464
+        },
+        {
+          "gt_volume_cm3": 17.07975692398846,
+          "pred_volume_cm3": 21.16666566163301,
+          "group": "large",
+          "centroid_dist_mm": 4.768072078192096,
+          "dice": 0.7887892738874082,
+          "precision": 0.7126386456509048,
+          "recall": 0.8831615120274914,
+          "hd95_mm": 6.140470688460741
+        },
+        {
+          "gt_volume_cm3": 92.55628087475895,
+          "pred_volume_cm3": 105.52441608309745,
+          "group": "large",
+          "centroid_dist_mm": 5.071539407263331,
+          "dice": 0.8586132684570038,
+          "precision": 0.8058548009367682,
+          "recall": 0.9187637674387558,
+          "hd95_mm": 6.986907621413809
+        },
+        {
+          "gt_volume_cm3": 0.6888742619007825,
+          "pred_volume_cm3": 0.27802100256085394,
+          "group": "small",
+          "centroid_dist_mm": 5.473375524559794,
+          "dice": 0.46006389776357826,
+          "precision": 0.8,
+          "recall": 0.32286995515695066,
+          "hd95_mm": 6.687915990134389
+        },
+        {
+          "gt_volume_cm3": 2.196365920230746,
+          "pred_volume_cm3": 0.6270918168872595,
+          "group": "large",
+          "centroid_dist_mm": 7.521133082275061,
+          "dice": 0.4288840262582057,
+          "precision": 0.9655172413793104,
+          "recall": 0.27566807313642755,
+          "hd95_mm": 9.060273055527325
+        },
+        {
+          "gt_volume_cm3": 2.119137863963842,
+          "pred_volume_cm3": 1.8658298394083976,
+          "group": "large",
+          "centroid_dist_mm": 7.5713364295787144,
+          "dice": 0.689922480620155,
+          "precision": 0.7367549668874173,
+          "recall": 0.6486880466472303,
+          "hd95_mm": 6.652096029743998
+        }
+      ]
+    },
+    {
+      "n_gt_lesions": 2,
+      "n_pred_lesions": 4,
+      "n_matched": 2,
+      "lesion_recall": 1.0,
+      "lesion_precision": 0.5,
+      "n_gt_small": 0,
+      "n_gt_large": 2,
+      "n_matched_small": 0,
+      "n_matched_large": 2,
+      "per_lesion": [
+        {
+          "gt_volume_cm3": 1.2774904928078619,
+          "pred_volume_cm3": 0.2331927090046097,
+          "group": "large",
+          "centroid_dist_mm": 2.760290351669032,
+          "dice": 0.29194630872483224,
+          "precision": 0.9456521739130435,
+          "recall": 0.17261904761904762,
+          "hd95_mm": 4.777981946632488
+        },
+        {
+          "gt_volume_cm3": 5.393848747410972,
+          "pred_volume_cm3": 1.9719992131041995,
+          "group": "large",
+          "centroid_dist_mm": 10.055169009644827,
+          "dice": 0.522367515485203,
+          "precision": 0.9755784061696658,
+          "recall": 0.3566729323308271,
+          "hd95_mm": 13.14734035133957
+        }
+      ]
+    },
+    {
+      "n_gt_lesions": 1,
+      "n_pred_lesions": 47,
+      "n_matched": 1,
+      "lesion_recall": 1.0,
+      "lesion_precision": 0.02127659574468085,
+      "n_gt_small": 0,
+      "n_gt_large": 1,
+      "n_matched_small": 0,
+      "n_matched_large": 1,
+      "per_lesion": [
+        {
+          "gt_volume_cm3": 3.1568375356028944,
+          "pred_volume_cm3": 0.4193440301794037,
+          "group": "large",
+          "centroid_dist_mm": 3.2256373593648022,
+          "dice": 0.23342465753424657,
+          "precision": 0.9953271028037384,
+          "recall": 0.13221601489757914,
+          "hd95_mm": 5.5400695468560315
+        }
+      ]
+    },
+    {
+      "n_gt_lesions": 1,
+      "n_pred_lesions": 23,
+      "n_matched": 1,
+      "lesion_recall": 1.0,
+      "lesion_precision": 0.043478260869565216,
+      "n_gt_small": 0,
+      "n_gt_large": 1,
+      "n_matched_small": 0,
+      "n_matched_large": 1,
+      "per_lesion": [
+        {
+          "gt_volume_cm3": 5.359208530491383,
+          "pred_volume_cm3": 5.432038344793718,
+          "group": "large",
+          "centroid_dist_mm": 1.5519942444089672,
+          "dice": 0.8668312757201646,
+          "precision": 0.8610202746893394,
+          "recall": 0.8727212462711302,
+          "hd95_mm": 1.2067277650526687
+        }
+      ]
+    },
+    {
+      "n_gt_lesions": 3,
+      "n_pred_lesions": 48,
+      "n_matched": 2,
+      "lesion_recall": 0.6666666666666666,
+      "lesion_precision": 0.041666666666666664,
+      "n_gt_small": 1,
+      "n_gt_large": 2,
+      "n_matched_small": 0,
+      "n_matched_large": 2,
+      "per_lesion": [
+        {
+          "gt_volume_cm3": 15.877035690724922,
+          "pred_volume_cm3": 13.220590969241046,
+          "group": "large",
+          "centroid_dist_mm": 0.9385092174323381,
+          "dice": 0.8798026650937073,
+          "precision": 0.9681930839136079,
+          "recall": 0.8062011694757014,
+          "hd95_mm": 2.340306560452657
+        },
+        {
+          "gt_volume_cm3": 37.90953359951381,
+          "pred_volume_cm3": 32.26273568641533,
+          "group": "large",
+          "centroid_dist_mm": 1.7889886576337797,
+          "dice": 0.8914904498254508,
+          "precision": 0.9695071818929245,
+          "recall": 0.8250946657886071,
+          "hd95_mm": 2.6532121658280072
+        }
+      ]
+    },
+    {
+      "n_gt_lesions": 14,
+      "n_pred_lesions": 23,
+      "n_matched": 7,
+      "lesion_recall": 0.5,
+      "lesion_precision": 0.30434782608695654,
+      "n_gt_small": 11,
+      "n_gt_large": 3,
+      "n_matched_small": 4,
+      "n_matched_large": 3,
+      "per_lesion": [
+        {
+          "gt_volume_cm3": 0.4899422212178128,
+          "pred_volume_cm3": 0.306443261960205,
+          "group": "small",
+          "centroid_dist_mm": 0.2416101991341503,
+          "dice": 0.7465437788018433,
+          "precision": 0.9700598802395209,
+          "recall": 0.6067415730337079,
+          "hd95_mm": 1.8784588410080145
+        },
+        {
+          "gt_volume_cm3": 0.2568985429606509,
+          "pred_volume_cm3": 0.0825745316659235,
+          "group": "small",
+          "centroid_dist_mm": 0.3140774676861305,
+          "dice": 0.4864864864864865,
+          "precision": 1.0,
+          "recall": 0.32142857142857145,
+          "hd95_mm": 5.077957010051638
+        },
+        {
+          "gt_volume_cm3": 1.4881765595791991,
+          "pred_volume_cm3": 1.0092442759168427,
+          "group": "large",
+          "centroid_dist_mm": 0.5227220122595512,
+          "dice": 0.7964731814842028,
+          "precision": 0.9854545454545455,
+          "recall": 0.6683107274969173,
+          "hd95_mm": 2.5
+        },
+        {
+          "gt_volume_cm3": 6.684867085754651,
+          "pred_volume_cm3": 5.336149735211234,
+          "group": "large",
+          "centroid_dist_mm": 0.6488785617011144,
+          "dice": 0.8453671195237369,
+          "precision": 0.952200825309491,
+          "recall": 0.7600878396925611,
+          "hd95_mm": 1.8784588410080145
+        },
+        {
+          "gt_volume_cm3": 0.6275664406610186,
+          "pred_volume_cm3": 0.6037115759575296,
+          "group": "small",
+          "centroid_dist_mm": 1.079164368665612,
+          "dice": 0.8375558867362146,
+          "precision": 0.8541033434650456,
+          "recall": 0.8216374269005848,
+          "hd95_mm": 1.2130076056190757
+        },
+        {
+          "gt_volume_cm3": 0.3743378768855199,
+          "pred_volume_cm3": 0.21102380314624894,
+          "group": "small",
+          "centroid_dist_mm": 1.1548387988871975,
+          "dice": 0.670846394984326,
+          "precision": 0.9304347826086956,
+          "recall": 0.5245098039215687,
+          "hd95_mm": 2.4842826928943396
+        },
+        {
+          "gt_volume_cm3": 8.250113208222047,
+          "pred_volume_cm3": 3.427760558932113,
+          "group": "large",
+          "centroid_dist_mm": 4.677705227388148,
+          "dice": 0.5628535512256443,
+          "precision": 0.958779443254818,
+          "recall": 0.3983540925266904,
+          "hd95_mm": 3.5454701147973537
+        }
+      ]
+    },
+    {
+      "n_gt_lesions": 6,
+      "n_pred_lesions": 11,
+      "n_matched": 5,
+      "lesion_recall": 0.8333333333333334,
+      "lesion_precision": 0.45454545454545453,
+      "n_gt_small": 3,
+      "n_gt_large": 3,
+      "n_matched_small": 3,
+      "n_matched_large": 2,
+      "per_lesion": [
+        {
+          "gt_volume_cm3": 0.7617391284424812,
+          "pred_volume_cm3": 0.7756204793024808,
+          "group": "small",
+          "centroid_dist_mm": 0.30280814857781274,
+          "dice": 0.8329571106094809,
+          "precision": 0.825503355704698,
+          "recall": 0.8405466970387244,
+          "hd95_mm": 1.9337158203125
+        },
+        {
+          "gt_volume_cm3": 3.412209558273666,
+          "pred_volume_cm3": 4.575640277227387,
+          "group": "large",
+          "centroid_dist_mm": 1.267132727863735,
+          "dice": 0.8317584446616705,
+          "precision": 0.7260144103147516,
+          "recall": 0.9735570811085685,
+          "hd95_mm": 2.6964698834271124
+        },
+        {
+          "gt_volume_cm3": 0.36959096664749086,
+          "pred_volume_cm3": 0.2351153801912442,
+          "group": "small",
+          "centroid_dist_mm": 1.4348182394712796,
+          "dice": 0.6398852223816356,
+          "precision": 0.8228782287822878,
+          "recall": 0.5234741784037559,
+          "hd95_mm": 2.90057373046875
+        },
+        {
+          "gt_volume_cm3": 0.732241257864982,
+          "pred_volume_cm3": 0.9855759110599757,
+          "group": "small",
+          "centroid_dist_mm": 2.6618023209606436,
+          "dice": 0.6464646464646465,
+          "precision": 0.5633802816901409,
+          "recall": 0.7582938388625592,
+          "hd95_mm": 10.238970676490098
+        },
+        {
+          "gt_volume_cm3": 8.176983240968548,
+          "pred_volume_cm3": 11.232615599025973,
+          "group": "large",
+          "centroid_dist_mm": 3.4291876846958504,
+          "dice": 0.820221705703558,
+          "precision": 0.7086583764578667,
+          "recall": 0.9734748010610079,
+          "hd95_mm": 13.37945000054884
+        }
+      ]
+    },
+    {
+      "n_gt_lesions": 2,
+      "n_pred_lesions": 8,
+      "n_matched": 2,
+      "lesion_recall": 1.0,
+      "lesion_precision": 0.25,
+      "n_gt_small": 0,
+      "n_gt_large": 2,
+      "n_matched_small": 0,
+      "n_matched_large": 2,
+      "per_lesion": [
+        {
+          "gt_volume_cm3": 3.3108040742808953,
+          "pred_volume_cm3": 3.0132976814638823,
+          "group": "large",
+          "centroid_dist_mm": 0.6543017304442295,
+          "dice": 0.8626487814094087,
+          "precision": 0.9052339413164155,
+          "recall": 0.8238902923132443,
+          "hd95_mm": 1.6253085238984404
+        },
+        {
+          "gt_volume_cm3": 79.60147955280263,
+          "pred_volume_cm3": 55.87624082923867,
+          "group": "large",
+          "centroid_dist_mm": 3.1600685723383775,
+          "dice": 0.8132711285927207,
+          "precision": 0.9859299491083265,
+          "recall": 0.6920733080167509,
+          "hd95_mm": 4.352569580078125
+        }
+      ]
+    },
+    {
+      "n_gt_lesions": 1,
+      "n_pred_lesions": 17,
+      "n_matched": 0,
+      "lesion_recall": 0.0,
+      "lesion_precision": 0.0,
+      "n_gt_small": 1,
+      "n_gt_large": 0,
+      "n_matched_small": 0,
+      "n_matched_large": 0,
+      "per_lesion": []
+    },
+    {
+      "n_gt_lesions": 11,
+      "n_pred_lesions": 72,
+      "n_matched": 10,
+      "lesion_recall": 0.9090909090909091,
+      "lesion_precision": 0.1388888888888889,
+      "n_gt_small": 3,
+      "n_gt_large": 8,
+      "n_matched_small": 3,
+      "n_matched_large": 7,
+      "per_lesion": [
+        {
+          "gt_volume_cm3": 1.2868372737262965,
+          "pred_volume_cm3": 0.5657586047786284,
+          "group": "large",
+          "centroid_dist_mm": 1.4848437158193477,
+          "dice": 0.5311077389984825,
+          "precision": 0.8695652173913043,
+          "recall": 0.3823047515019115,
+          "hd95_mm": 6.0525423243644125
+        },
+        {
+          "gt_volume_cm3": 2.210323990097871,
+          "pred_volume_cm3": 1.1961753358176714,
+          "group": "large",
+          "centroid_dist_mm": 2.143898351963125,
+          "dice": 0.5879925727253972,
+          "precision": 0.8372502937720329,
+          "recall": 0.45310015898251194,
+          "hd95_mm": 6.0928867190793286
+        },
+        {
+          "gt_volume_cm3": 0.7442712577149907,
+          "pred_volume_cm3": 0.03092345168976354,
+          "group": "small",
+          "centroid_dist_mm": 2.7112772775015817,
+          "dice": 0.0743427017225748,
+          "precision": 0.9318181818181818,
+          "recall": 0.03871576959395656,
+          "hd95_mm": 11.665155408515897
+        },
+        {
+          "gt_volume_cm3": 34.89781803761838,
+          "pred_volume_cm3": 26.287042353459675,
+          "group": "large",
+          "centroid_dist_mm": 3.0016928775515224,
+          "dice": 0.7750465207103311,
+          "precision": 0.9019864716733952,
+          "recall": 0.6794280535696304,
+          "hd95_mm": 6.96240234375
+        },
+        {
+          "gt_volume_cm3": 13.434834147761814,
+          "pred_volume_cm3": 2.3101224023693807,
+          "group": "large",
+          "centroid_dist_mm": 3.47034712486875,
+          "dice": 0.27228496183546846,
+          "precision": 0.9278977791299057,
+          "recall": 0.15955220757480645,
+          "hd95_mm": 15.764406236670393
+        },
+        {
+          "gt_volume_cm3": 10.594796232345121,
+          "pred_volume_cm3": 0.012650502963994175,
+          "group": "large",
+          "centroid_dist_mm": 3.5580907633578995,
+          "dice": 0.002385211687537269,
+          "precision": 1.0,
+          "recall": 0.0011940298507462687,
+          "hd95_mm": 25.945477116173688
+        },
+        {
+          "gt_volume_cm3": 28.538129075330417,
+          "pred_volume_cm3": 3.502080903865721,
+          "group": "large",
+          "centroid_dist_mm": 4.589358662113518,
+          "dice": 0.2092610059444164,
+          "precision": 0.9572546658639374,
+          "recall": 0.117470324582574,
+          "hd95_mm": 32.135456261891505
+        },
+        {
+          "gt_volume_cm3": 21.755351069468873,
+          "pred_volume_cm3": 8.056964776623847,
+          "group": "large",
+          "centroid_dist_mm": 4.717953353095558,
+          "dice": 0.5205214644381055,
+          "precision": 0.9630146545708305,
+          "recall": 0.3566467452753998,
+          "hd95_mm": 11.935546875
+        },
+        {
+          "gt_volume_cm3": 0.0007028057202218986,
+          "pred_volume_cm3": 0.012650502963994175,
+          "group": "small",
+          "centroid_dist_mm": 4.754545553294285,
+          "dice": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hd95_mm": 5.81423717691625
+        },
+        {
+          "gt_volume_cm3": 0.0007028057202218986,
+          "pred_volume_cm3": 0.1560228698892615,
+          "group": "small",
+          "centroid_dist_mm": 10.87950967283529,
+          "dice": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hd95_mm": 14.171222417420694
+        }
+      ]
+    },
+    {
+      "n_gt_lesions": 7,
+      "n_pred_lesions": 30,
+      "n_matched": 5,
+      "lesion_recall": 0.7142857142857143,
+      "lesion_precision": 0.16666666666666666,
+      "n_gt_small": 3,
+      "n_gt_large": 4,
+      "n_matched_small": 3,
+      "n_matched_large": 2,
+      "per_lesion": [
+        {
+          "gt_volume_cm3": 0.13109751404049239,
+          "pred_volume_cm3": 0.08494583817929864,
+          "group": "small",
+          "centroid_dist_mm": 0.8135184140052529,
+          "dice": 0.544891640866873,
+          "precision": 0.6929133858267716,
+          "recall": 0.4489795918367347,
+          "hd95_mm": 2.9742919312273783
+        },
+        {
+          "gt_volume_cm3": 0.13176637890804593,
+          "pred_volume_cm3": 0.01538389195373125,
+          "group": "small",
+          "centroid_dist_mm": 1.1728597105451892,
+          "dice": 0.20909090909090908,
+          "precision": 1.0,
+          "recall": 0.116751269035533,
+          "hd95_mm": 3.1937954487924336
+        },
+        {
+          "gt_volume_cm3": 24.50988420663165,
+          "pred_volume_cm3": 27.92979027443286,
+          "group": "large",
+          "centroid_dist_mm": 2.9869980656662,
+          "dice": 0.8158824504789479,
+          "precision": 0.7659314605934334,
+          "recall": 0.8728031874249536,
+          "hd95_mm": 11.18551662904296
+        },
+        {
+          "gt_volume_cm3": 56.00739968459505,
+          "pred_volume_cm3": 36.57553755242982,
+          "group": "large",
+          "centroid_dist_mm": 4.180043575257185,
+          "dice": 0.732607030877487,
+          "precision": 0.9272168681308633,
+          "recall": 0.6055174061025855,
+          "hd95_mm": 7.004593912512064
+        },
+        {
+          "gt_volume_cm3": 0.3056712444719644,
+          "pred_volume_cm3": 0.008026378410642392,
+          "group": "small",
+          "centroid_dist_mm": 7.05075835248894,
+          "dice": 0.0042643923240938165,
+          "precision": 0.08333333333333333,
+          "recall": 0.002188183807439825,
+          "hd95_mm": 10.624706304579336
+        }
+      ]
+    },
+    {
+      "n_gt_lesions": 9,
+      "n_pred_lesions": 20,
+      "n_matched": 4,
+      "lesion_recall": 0.4444444444444444,
+      "lesion_precision": 0.2,
+      "n_gt_small": 9,
+      "n_gt_large": 0,
+      "n_matched_small": 4,
+      "n_matched_large": 0,
+      "per_lesion": [
+        {
+          "gt_volume_cm3": 0.04552364226640194,
+          "pred_volume_cm3": 0.004138512933309267,
+          "group": "small",
+          "centroid_dist_mm": 1.096149497241511,
+          "dice": 0.16666666666666666,
+          "precision": 1.0,
+          "recall": 0.09090909090909091,
+          "hd95_mm": 2.5552148560175656
+        },
+        {
+          "gt_volume_cm3": 0.21993240159872104,
+          "pred_volume_cm3": 0.002364864533319581,
+          "group": "small",
+          "centroid_dist_mm": 1.8521262966333505,
+          "dice": 0.02127659574468085,
+          "precision": 1.0,
+          "recall": 0.010752688172043012,
+          "hd95_mm": 6.067166482058035
+        },
+        {
+          "gt_volume_cm3": 0.03369931959980403,
+          "pred_volume_cm3": 0.02601350986651539,
+          "group": "small",
+          "centroid_dist_mm": 3.1662557305515096,
+          "dice": 0.2376237623762376,
+          "precision": 0.2727272727272727,
+          "recall": 0.21052631578947367,
+          "hd95_mm": 5.388526124957009
+        },
+        {
+          "gt_volume_cm3": 0.4239019675975349,
+          "pred_volume_cm3": 0.024831077599855603,
+          "group": "small",
+          "centroid_dist_mm": 3.6728116255637384,
+          "dice": 0.08959156785243742,
+          "precision": 0.8095238095238095,
+          "recall": 0.04741980474198047,
+          "hd95_mm": 7.717837858982335
+        }
+      ]
+    },
+    {
+      "n_gt_lesions": 13,
+      "n_pred_lesions": 18,
+      "n_matched": 10,
+      "lesion_recall": 0.7692307692307693,
+      "lesion_precision": 0.5555555555555556,
+      "n_gt_small": 11,
+      "n_gt_large": 2,
+      "n_matched_small": 8,
+      "n_matched_large": 2,
+      "per_lesion": [
+        {
+          "gt_volume_cm3": 0.27752827844507166,
+          "pred_volume_cm3": 0.19149451212709945,
+          "group": "small",
+          "centroid_dist_mm": 0.5791759160287097,
+          "dice": 0.7644970414201183,
+          "precision": 0.936231884057971,
+          "recall": 0.646,
+          "hd95_mm": 1.849365234375
+        },
+        {
+          "gt_volume_cm3": 0.1254427818571724,
+          "pred_volume_cm3": 0.026087658173836736,
+          "group": "small",
+          "centroid_dist_mm": 0.7753052858054928,
+          "dice": 0.32967032967032966,
+          "precision": 0.9574468085106383,
+          "recall": 0.19911504424778761,
+          "hd95_mm": 2.294523321446506
+        },
+        {
+          "gt_volume_cm3": 0.21036643506136432,
+          "pred_volume_cm3": 0.007770791796462007,
+          "group": "small",
+          "centroid_dist_mm": 0.7977534467523659,
+          "dice": 0.07124681933842239,
+          "precision": 1.0,
+          "recall": 0.036939313984168866,
+          "hd95_mm": 3.5645721175917666
+        },
+        {
+          "gt_volume_cm3": 0.009435961467132437,
+          "pred_volume_cm3": 0.009435961467132437,
+          "group": "small",
+          "centroid_dist_mm": 0.8924219310327713,
+          "dice": 0.7058823529411765,
+          "precision": 0.7058823529411765,
+          "recall": 0.7058823529411765,
+          "hd95_mm": 1.0290527343749993
+        },
+        {
+          "gt_volume_cm3": 0.12877312119851325,
+          "pred_volume_cm3": 0.010546074580912723,
+          "group": "small",
+          "centroid_dist_mm": 0.936229264389191,
+          "dice": 0.15139442231075698,
+          "precision": 1.0,
+          "recall": 0.08189655172413793,
+          "hd95_mm": 3.1212807662873403
+        },
+        {
+          "gt_volume_cm3": 0.3152721243136014,
+          "pred_volume_cm3": 0.0793730876352905,
+          "group": "small",
+          "centroid_dist_mm": 1.113179218244064,
+          "dice": 0.4022503516174402,
+          "precision": 1.0,
+          "recall": 0.2517605633802817,
+          "hd95_mm": 3.5611547806385673
+        },
+        {
+          "gt_volume_cm3": 1.6174348067778777,
+          "pred_volume_cm3": 1.463684140519308,
+          "group": "large",
+          "centroid_dist_mm": 1.2197430310428372,
+          "dice": 0.8412898576833003,
+          "precision": 0.8854759196056124,
+          "recall": 0.8013040494166095,
+          "hd95_mm": 1.849365234375
+        },
+        {
+          "gt_volume_cm3": 0.13432368676741469,
+          "pred_volume_cm3": 0.04329441143743118,
+          "group": "small",
+          "centroid_dist_mm": 1.4328425567545482,
+          "dice": 0.30625,
+          "precision": 0.6282051282051282,
+          "recall": 0.2024793388429752,
+          "hd95_mm": 3.69873046875
+        },
+        {
+          "gt_volume_cm3": 0.7065869969211525,
+          "pred_volume_cm3": 0.28640918335531396,
+          "group": "small",
+          "centroid_dist_mm": 2.4425488054351367,
+          "dice": 0.5466741196198994,
+          "precision": 0.9476744186046512,
+          "recall": 0.38413197172034563,
+          "hd95_mm": 3.2614211557735127
+        },
+        {
+          "gt_volume_cm3": 1.43315602989035,
+          "pred_volume_cm3": 0.0005550565568901433,
+          "group": "large",
+          "centroid_dist_mm": 8.350250723775249,
+          "dice": 0.0007742934572202865,
+          "precision": 1.0,
+          "recall": 0.0003872966692486445,
+          "hd95_mm": 19.337387426182378
+        }
+      ]
+    }
+  ]
+}

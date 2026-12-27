@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "backend": "local",
+    "model": "qwen3.5:4b",
+    "embed_model": "bge-m3",
+    "index_num_chunks": 1898,
+    "samples": 32,
+    "temperature": 0.2,
+    "max_tokens": 350,
+    "run_at": "2026-12-25 13:46:00"
+  },
+  "table": [
+    {
+      "config": "A 无RAG基线",
+      "desc": "不检索，直接由大模型回答，无引用与拒答约束",
+      "samples": 32,
+      "recall_at_5": null,
+      "answer_coverage": 0.2125,
+      "answer_success_rate": 0.1,
+      "refusal_accuracy": 0.0,
+      "cite_ratio": 0.0,
+      "numeric_grounding": null,
+      "unsupported_count": 32,
+      "p50_latency_s": 5.71,
+      "p95_latency_s": 5.88,
+      "total_tokens": 12647,
+      "avg_tokens": 395.2,
+      "wall_clock_s": 179.5
+    },
+    {
+      "config": "B RAG+基础提示词",
+      "desc": "有检索，但提示词不强制引用，也不做相似度拒答",
+      "samples": 32,
+      "recall_at_5": 0.95,
+      "answer_coverage": 0.5708,
+      "answer_success_rate": 0.6,
+      "refusal_accuracy": 0.4545,
+      "cite_ratio": 0.1012,
+      "numeric_grounding": 0.919,
+      "unsupported_count": 12,
+      "p50_latency_s": 5.66,
+      "p95_latency_s": 6.42,
+      "total_tokens": 50772,
+      "avg_tokens": 1586.6,
+      "wall_clock_s": 213.1
+    },
+    {
+      "config": "C 完整系统",
+      "desc": "混合检索 + 约束提示词 + 三层拒答 + 引用校验",
+      "samples": 32,
+      "recall_at_5": 0.95,
+      "answer_coverage": 0.3816,
+      "answer_success_rate": 0.3158,
+      "refusal_accuracy": 0.8182,
+      "cite_ratio": 0.798,
+      "numeric_grounding": 0.9574,
+      "unsupported_count": 0,
+      "p50_latency_s": 2.17,
+      "p95_latency_s": 3.53,
+      "total_tokens": 37203,
+      "avg_tokens": 1162.6,
+      "wall_clock_s": 71.3
+    }
+  ]
+}

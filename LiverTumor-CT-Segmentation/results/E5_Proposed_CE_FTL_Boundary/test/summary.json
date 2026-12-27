@@ -1,0 +1,145 @@
+{
+  "exp_tag": "E5_Proposed_CE_FTL_Boundary",
+  "split": "test",
+  "perturbation": "original",
+  "n_cases": 20,
+  "overlap": {
+    "liver_dice_mean": 0.9261854624835258,
+    "liver_dice_std": 0.04266224666210516,
+    "liver_iou_mean": 0.8652387422238347,
+    "liver_iou_std": 0.07208371087554345,
+    "liver_precision_mean": 0.8880045104210563,
+    "liver_precision_std": 0.07067094617817038,
+    "liver_recall_mean": 0.9709883489629931,
+    "liver_recall_std": 0.022696771462701843,
+    "liver_tp": 33948867.0,
+    "liver_fp": 4048791.0,
+    "liver_fn": 899234.0,
+    "liver_micro_dice": 0.9320753182076118,
+    "liver_micro_iou": 0.8727912502623603,
+    "liver_micro_precision": 0.893446301348362,
+    "liver_micro_recall": 0.9741956096832938,
+    "tumor_dice_mean": 0.3789961600280448,
+    "tumor_dice_std": 0.3369939299291443,
+    "tumor_iou_mean": 0.288142466890016,
+    "tumor_iou_std": 0.2773152451862939,
+    "tumor_precision_mean": 0.4017774527939918,
+    "tumor_precision_std": 0.36110168036375506,
+    "tumor_recall_mean": 0.4998176430745232,
+    "tumor_recall_std": 0.37102133360429446,
+    "tumor_tp": 639563.0,
+    "tumor_fp": 747826.0,
+    "tumor_fn": 734889.0,
+    "tumor_micro_dice": 0.46314251979024135,
+    "tumor_micro_iou": 0.3013568439195996,
+    "tumor_micro_precision": 0.4609831849611032,
+    "tumor_micro_recall": 0.46532217931219133,
+    "macro_dice_mean": 0.6525908112557853,
+    "macro_dice_std": 0.17157788772180835,
+    "micro_dice_mean": 0.9098464495539182,
+    "micro_dice_std": 0.06535080857630718
+  },
+  "hd95_liver": {
+    "hd95_mean_mm": 23.45463244611634,
+    "hd95_std_mm": 20.24571699271644,
+    "hd95_median_mm": 15.088080096197096,
+    "hd95_n_valid": 20,
+    "hd95_n_nan": 0
+  },
+  "hd95_tumor": {
+    "hd95_mean_mm": 77.4063347556665,
+    "hd95_std_mm": 61.94550892494118,
+    "hd95_median_mm": 63.46222442050759,
+    "hd95_n_valid": 18,
+    "hd95_n_nan": 2
+  },
+  "lesions": {
+    "n_gt_lesions": 103,
+    "n_pred_lesions": 642,
+    "n_matched": 65,
+    "lesion_recall": 0.6310679611650486,
+    "lesion_precision": 0.10124610591900311,
+    "small_lesion_recall": 0.5254237288135594,
+    "large_lesion_recall": 0.7727272727272727,
+    "n_gt_small": 59,
+    "n_gt_large": 44,
+    "case_detection_rate": 0.7777777777777778,
+    "lesion_small": {
+      "n": 31,
+      "dice": {
+        "mean": 0.37513139381874444,
+        "std": 0.27246416638885324,
+        "n": 31
+      },
+      "precision": {
+        "mean": 0.64245177593742,
+        "std": 0.2964666742075478,
+        "n": 31
+      },
+      "recall": {
+        "mean": 0.38536228396951006,
+        "std": 0.3409351842809776,
+        "n": 31
+      },
+      "hd95_mm": {
+        "mean": 4.8496085772888735,
+        "std": 3.630664750016545,
+        "n": 31
+      }
+    },
+    "lesion_large": {
+      "n": 34,
+      "dice": {
+        "mean": 0.6736785428538049,
+        "std": 0.22342227138972043,
+        "n": 34
+      },
+      "precision": {
+        "mean": 0.8008330323270563,
+        "std": 0.1105824856831474,
+        "n": 34
+      },
+      "recall": {
+        "mean": 0.6684257803442198,
+        "std": 0.282687071670222,
+        "n": 34
+      },
+      "hd95_mm": {
+        "mean": 9.030463653145794,
+        "std": 9.656066936857016,
+        "n": 34
+      }
+    },
+    "lesion_all": {
+      "n": 65,
+      "dice": {
+        "mean": 0.5312945179293914,
+        "std": 0.2883049398462276,
+        "n": 65
+      },
+      "precision": {
+        "mean": 0.7252973562027683,
+        "std": 0.2320786339610123,
+        "n": 65
+      },
+      "recall": {
+        "mean": 0.5334262666885891,
+        "std": 0.34057525141934897,
+        "n": 65
+      },
+      "hd95_mm": {
+        "mean": 7.036517386198649,
+        "std": 7.660569858013822,
+        "n": 65
+      }
+    }
+  },
+  "efficiency": {
+    "sec_per_slice_mean": 0.006847548383632922,
+    "sec_per_slice_std": 0.0016152777462030954,
+    "case_infer_sec_mean": 1.0468123249998826,
+    "case_infer_sec_std": 0.5892239915438655,
+    "peak_gpu_mem_mb": 444.6123046875,
+    "peak_gpu_mem_mean_mb": 444.6123046875
+  }
+}

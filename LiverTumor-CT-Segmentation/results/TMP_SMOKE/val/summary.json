@@ -1,0 +1,145 @@
+{
+  "exp_tag": "TMP_SMOKE",
+  "split": "val",
+  "perturbation": "original",
+  "n_cases": 1,
+  "overlap": {
+    "liver_dice_mean": 0.0,
+    "liver_dice_std": 0.0,
+    "liver_iou_mean": 0.0,
+    "liver_iou_std": 0.0,
+    "liver_precision_mean": 0.0,
+    "liver_precision_std": 0.0,
+    "liver_recall_mean": 0.0,
+    "liver_recall_std": 0.0,
+    "liver_tp": 0.0,
+    "liver_fp": 0.0,
+    "liver_fn": 401083.0,
+    "liver_micro_dice": 0.0,
+    "liver_micro_iou": 0.0,
+    "liver_micro_precision": 0.0,
+    "liver_micro_recall": 0.0,
+    "tumor_dice_mean": 0.0,
+    "tumor_dice_std": 0.0,
+    "tumor_iou_mean": 0.0,
+    "tumor_iou_std": 0.0,
+    "tumor_precision_mean": 0.0,
+    "tumor_precision_std": 0.0,
+    "tumor_recall_mean": 0.0,
+    "tumor_recall_std": 0.0,
+    "tumor_tp": 0.0,
+    "tumor_fp": 0.0,
+    "tumor_fn": 4469.0,
+    "tumor_micro_dice": 0.0,
+    "tumor_micro_iou": 0.0,
+    "tumor_micro_precision": 0.0,
+    "tumor_micro_recall": 0.0,
+    "macro_dice_mean": 0.0,
+    "macro_dice_std": 0.0,
+    "micro_dice_mean": 0.0,
+    "micro_dice_std": 0.0
+  },
+  "hd95_liver": {
+    "hd95_mean_mm": NaN,
+    "hd95_std_mm": 0.0,
+    "hd95_median_mm": NaN,
+    "hd95_n_valid": 0,
+    "hd95_n_nan": 1
+  },
+  "hd95_tumor": {
+    "hd95_mean_mm": NaN,
+    "hd95_std_mm": 0.0,
+    "hd95_median_mm": NaN,
+    "hd95_n_valid": 0,
+    "hd95_n_nan": 1
+  },
+  "lesions": {
+    "n_gt_lesions": 12,
+    "n_pred_lesions": 0,
+    "n_matched": 0,
+    "lesion_recall": 0.0,
+    "lesion_precision": NaN,
+    "small_lesion_recall": 0.0,
+    "large_lesion_recall": 0.0,
+    "n_gt_small": 6,
+    "n_gt_large": 6,
+    "case_detection_rate": 0.0,
+    "lesion_small": {
+      "n": 0,
+      "dice": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "precision": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "hd95_mm": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "lesion_large": {
+      "n": 0,
+      "dice": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "precision": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "hd95_mm": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    },
+    "lesion_all": {
+      "n": 0,
+      "dice": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "precision": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "recall": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      },
+      "hd95_mm": {
+        "mean": NaN,
+        "std": 0.0,
+        "n": 0
+      }
+    }
+  },
+  "efficiency": {
+    "sec_per_slice_mean": 0.011482879310341528,
+    "sec_per_slice_std": 0.0,
+    "case_infer_sec_mean": 0.337828200000331,
+    "case_infer_sec_std": 0.0,
+    "peak_gpu_mem_mb": 426.5888671875,
+    "peak_gpu_mem_mean_mb": 426.5888671875
+  }
+}

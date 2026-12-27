@@ -1,0 +1,4034 @@
+[
+ {
+  "name": "Task03_Liver/._dataset.json",
+  "size": 451,
+  "typeflag": "0",
+  "offset": 512
+ },
+ {
+  "name": "Task03_Liver/dataset.json",
+  "size": 12445,
+  "typeflag": "0",
+  "offset": 1536
+ },
+ {
+  "name": "Task03_Liver/._imagesTr",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 14848
+ },
+ {
+  "name": "Task03_Liver/imagesTr/",
+  "size": 0,
+  "typeflag": "5",
+  "offset": 15872
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_14.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 16384
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_14.nii.gz",
+  "size": 217647583,
+  "typeflag": "0",
+  "offset": 17408
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_69.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 217665536
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_69.nii.gz",
+  "size": 85692902,
+  "typeflag": "0",
+  "offset": 217666560
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_77.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 303360000
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_77.nii.gz",
+  "size": 28269023,
+  "typeflag": "0",
+  "offset": 303361024
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_120.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 331630592
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_120.nii.gz",
+  "size": 140209744,
+  "typeflag": "0",
+  "offset": 331631616
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_18.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 471842304
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_18.nii.gz",
+  "size": 243987019,
+  "typeflag": "0",
+  "offset": 471843328
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_65.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 715831296
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_65.nii.gz",
+  "size": 155838793,
+  "typeflag": "0",
+  "offset": 715832320
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_30.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 871671808
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_30.nii.gz",
+  "size": 63510145,
+  "typeflag": "0",
+  "offset": 871672832
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_116.nii.gz",
+  "size": 243,
+  "typeflag": "0",
+  "offset": 935183872
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_116.nii.gz",
+  "size": 333098185,
+  "typeflag": "0",
+  "offset": 935184896
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_108.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 1268283904
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_108.nii.gz",
+  "size": 272549335,
+  "typeflag": "0",
+  "offset": 1268284928
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_53.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 1540834816
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_53.nii.gz",
+  "size": 28808539,
+  "typeflag": "0",
+  "offset": 1540835840
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_22.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 1569645056
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_22.nii.gz",
+  "size": 67855809,
+  "typeflag": "0",
+  "offset": 1569646080
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_104.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 1637502464
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_104.nii.gz",
+  "size": 233703306,
+  "typeflag": "0",
+  "offset": 1637503488
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_41.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 1871207424
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_41.nii.gz",
+  "size": 33963665,
+  "typeflag": "0",
+  "offset": 1871208448
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_96.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 1905172992
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_96.nii.gz",
+  "size": 272388140,
+  "typeflag": "0",
+  "offset": 1905174016
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_88.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 2177563136
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_88.nii.gz",
+  "size": 257806509,
+  "typeflag": "0",
+  "offset": 2177564160
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_84.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 2435371520
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_84.nii.gz",
+  "size": 283142589,
+  "typeflag": "0",
+  "offset": 2435372544
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_1.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 2718515712
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_1.nii.gz",
+  "size": 35494992,
+  "typeflag": "0",
+  "offset": 2718516736
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_98.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 2754012672
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_98.nii.gz",
+  "size": 234201858,
+  "typeflag": "0",
+  "offset": 2754013696
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_86.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 2988216320
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_86.nii.gz",
+  "size": 250041351,
+  "typeflag": "0",
+  "offset": 2988217344
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_94.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 3238259712
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_94.nii.gz",
+  "size": 322690437,
+  "typeflag": "0",
+  "offset": 3238260736
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_3.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 3560951808
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_3.nii.gz",
+  "size": 204506710,
+  "typeflag": "0",
+  "offset": 3560952832
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_67.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 3765460480
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_67.nii.gz",
+  "size": 55500018,
+  "typeflag": "0",
+  "offset": 3765461504
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_122.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 3820962304
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_122.nii.gz",
+  "size": 147310557,
+  "typeflag": "0",
+  "offset": 3820963328
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_79.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 3968274432
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_79.nii.gz",
+  "size": 51892655,
+  "typeflag": "0",
+  "offset": 3968275456
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_75.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 4020168704
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_75.nii.gz",
+  "size": 31479316,
+  "typeflag": "0",
+  "offset": 4020169728
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_16.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 4051650048
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_16.nii.gz",
+  "size": 205095562,
+  "typeflag": "0",
+  "offset": 4051651072
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_130.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 4256747520
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_130.nii.gz",
+  "size": 221361166,
+  "typeflag": "0",
+  "offset": 4256748544
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_118.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 4478110720
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_118.nii.gz",
+  "size": 156886149,
+  "typeflag": "0",
+  "offset": 4478111744
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_43.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 4634998784
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_43.nii.gz",
+  "size": 48566927,
+  "typeflag": "0",
+  "offset": 4634999808
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_106.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 4683567616
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_106.nii.gz",
+  "size": 232827441,
+  "typeflag": "0",
+  "offset": 4683568640
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_20.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 4916397056
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_20.nii.gz",
+  "size": 208563793,
+  "typeflag": "0",
+  "offset": 4916398080
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_51.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 5124962816
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_51.nii.gz",
+  "size": 70393267,
+  "typeflag": "0",
+  "offset": 5124963840
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_114.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 5195357696
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_114.nii.gz",
+  "size": 267473994,
+  "typeflag": "0",
+  "offset": 5195358720
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_32.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 5462833664
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_32.nii.gz",
+  "size": 44207500,
+  "typeflag": "0",
+  "offset": 5462834688
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_7.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 5507042816
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_7.nii.gz",
+  "size": 204916322,
+  "typeflag": "0",
+  "offset": 5507043840
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_90.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 5711961088
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_90.nii.gz",
+  "size": 237194912,
+  "typeflag": "0",
+  "offset": 5711962112
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_82.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 5949157888
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_82.nii.gz",
+  "size": 154120951,
+  "typeflag": "0",
+  "offset": 5949158912
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_55.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 6103280640
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_55.nii.gz",
+  "size": 57304694,
+  "typeflag": "0",
+  "offset": 6103281664
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_28.nii.gz",
+  "size": 243,
+  "typeflag": "0",
+  "offset": 6160587264
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_28.nii.gz",
+  "size": 39173535,
+  "typeflag": "0",
+  "offset": 6160588288
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_110.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 6199762432
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_110.nii.gz",
+  "size": 253151117,
+  "typeflag": "0",
+  "offset": 6199763456
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_36.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 6452915200
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_36.nii.gz",
+  "size": 36181660,
+  "typeflag": "0",
+  "offset": 6452916224
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_47.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 6489098752
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_47.nii.gz",
+  "size": 66388938,
+  "typeflag": "0",
+  "offset": 6489099776
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_59.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 6555489280
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_59.nii.gz",
+  "size": 79330479,
+  "typeflag": "0",
+  "offset": 6555490304
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_102.nii.gz",
+  "size": 243,
+  "typeflag": "0",
+  "offset": 6634821632
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_102.nii.gz",
+  "size": 273999202,
+  "typeflag": "0",
+  "offset": 6634822656
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_24.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 6908822528
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_24.nii.gz",
+  "size": 102590337,
+  "typeflag": "0",
+  "offset": 6908823552
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_71.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 7011414528
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_71.nii.gz",
+  "size": 35081325,
+  "typeflag": "0",
+  "offset": 7011415552
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_12.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 7046497792
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_12.nii.gz",
+  "size": 175915133,
+  "typeflag": "0",
+  "offset": 7046498816
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_63.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 7222414848
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_63.nii.gz",
+  "size": 31788164,
+  "typeflag": "0",
+  "offset": 7222415872
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_126.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 7254204928
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_126.nii.gz",
+  "size": 146514329,
+  "typeflag": "0",
+  "offset": 7254205952
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_26.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 7400720896
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_26.nii.gz",
+  "size": 209973888,
+  "typeflag": "0",
+  "offset": 7400721920
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_100.nii.gz",
+  "size": 243,
+  "typeflag": "0",
+  "offset": 7610696704
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_100.nii.gz",
+  "size": 265252786,
+  "typeflag": "0",
+  "offset": 7610697728
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_45.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 7875951104
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_45.nii.gz",
+  "size": 23075884,
+  "typeflag": "0",
+  "offset": 7875952128
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_38.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 7899028992
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_38.nii.gz",
+  "size": 39643032,
+  "typeflag": "0",
+  "offset": 7899030016
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_49.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 7938673664
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_49.nii.gz",
+  "size": 71532919,
+  "typeflag": "0",
+  "offset": 7938674688
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_34.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 8010208256
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_34.nii.gz",
+  "size": 41336886,
+  "typeflag": "0",
+  "offset": 8010209280
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_112.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 8051547136
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_112.nii.gz",
+  "size": 236870126,
+  "typeflag": "0",
+  "offset": 8051548160
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_57.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 8288418816
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_57.nii.gz",
+  "size": 113967160,
+  "typeflag": "0",
+  "offset": 8288419840
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_124.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 8402387968
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_124.nii.gz",
+  "size": 135796722,
+  "typeflag": "0",
+  "offset": 8402388992
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_61.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 8538186240
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_61.nii.gz",
+  "size": 63775981,
+  "typeflag": "0",
+  "offset": 8538187264
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_10.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 8601964032
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_10.nii.gz",
+  "size": 185872134,
+  "typeflag": "0",
+  "offset": 8601965056
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_73.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 8787837952
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_73.nii.gz",
+  "size": 35848927,
+  "typeflag": "0",
+  "offset": 8787838976
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_128.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 8823688704
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_128.nii.gz",
+  "size": 242298928,
+  "typeflag": "0",
+  "offset": 8823689728
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_9.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 9065989632
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_9.nii.gz",
+  "size": 193736866,
+  "typeflag": "0",
+  "offset": 9065990656
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_5.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 9259728384
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_5.nii.gz",
+  "size": 166356207,
+  "typeflag": "0",
+  "offset": 9259729408
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_80.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 9426086400
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_80.nii.gz",
+  "size": 72430473,
+  "typeflag": "0",
+  "offset": 9426087424
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_92.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 9498518528
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_92.nii.gz",
+  "size": 267170369,
+  "typeflag": "0",
+  "offset": 9498519552
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_0.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 9765690880
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_0.nii.gz",
+  "size": 21048864,
+  "typeflag": "0",
+  "offset": 9765691904
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_89.nii.gz",
+  "size": 243,
+  "typeflag": "0",
+  "offset": 9786741760
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_89.nii.gz",
+  "size": 246224668,
+  "typeflag": "0",
+  "offset": 9786742784
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_97.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 10032968192
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_97.nii.gz",
+  "size": 255343017,
+  "typeflag": "0",
+  "offset": 10032969216
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_85.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 10288312832
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_85.nii.gz",
+  "size": 243986459,
+  "typeflag": "0",
+  "offset": 10288313856
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_52.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 10532301312
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_52.nii.gz",
+  "size": 66194486,
+  "typeflag": "0",
+  "offset": 10532302336
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_109.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 10598497792
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_109.nii.gz",
+  "size": 240987762,
+  "typeflag": "0",
+  "offset": 10598498816
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_31.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 10839487488
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_31.nii.gz",
+  "size": 30623721,
+  "typeflag": "0",
+  "offset": 10839488512
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_117.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 10870112768
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_117.nii.gz",
+  "size": 262351882,
+  "typeflag": "0",
+  "offset": 10870113792
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_40.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 11132466688
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_40.nii.gz",
+  "size": 36512497,
+  "typeflag": "0",
+  "offset": 11132467712
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_23.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 11168980992
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_23.nii.gz",
+  "size": 137910855,
+  "typeflag": "0",
+  "offset": 11168982016
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_105.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 11306893824
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_105.nii.gz",
+  "size": 352841963,
+  "typeflag": "0",
+  "offset": 11306894848
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_76.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 11659737600
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_76.nii.gz",
+  "size": 49557113,
+  "typeflag": "0",
+  "offset": 11659738624
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_68.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 11709296640
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_68.nii.gz",
+  "size": 63055028,
+  "typeflag": "0",
+  "offset": 11709297664
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_15.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 11772353536
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_15.nii.gz",
+  "size": 208342476,
+  "typeflag": "0",
+  "offset": 11772354560
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_64.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 11980697600
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_64.nii.gz",
+  "size": 78836363,
+  "typeflag": "0",
+  "offset": 11980698624
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_19.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 12059535872
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_19.nii.gz",
+  "size": 209022046,
+  "typeflag": "0",
+  "offset": 12059536896
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_121.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 12268559872
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_121.nii.gz",
+  "size": 164657199,
+  "typeflag": "0",
+  "offset": 12268560896
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_107.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 12433219072
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_107.nii.gz",
+  "size": 239400185,
+  "typeflag": "0",
+  "offset": 12433220096
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_21.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 12672621056
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_21.nii.gz",
+  "size": 155583663,
+  "typeflag": "0",
+  "offset": 12672622080
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_42.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 12828206592
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_42.nii.gz",
+  "size": 34246358,
+  "typeflag": "0",
+  "offset": 12828207616
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_119.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 12862454784
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_119.nii.gz",
+  "size": 156682857,
+  "typeflag": "0",
+  "offset": 12862455808
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_115.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 13019139584
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_115.nii.gz",
+  "size": 265919490,
+  "typeflag": "0",
+  "offset": 13019140608
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_33.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 13285061120
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_33.nii.gz",
+  "size": 43312965,
+  "typeflag": "0",
+  "offset": 13285062144
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_50.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 13328375808
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_50.nii.gz",
+  "size": 65989908,
+  "typeflag": "0",
+  "offset": 13328376832
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_78.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 13394367488
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_78.nii.gz",
+  "size": 56021275,
+  "typeflag": "0",
+  "offset": 13394368512
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_123.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 13450390528
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_123.nii.gz",
+  "size": 151342653,
+  "typeflag": "0",
+  "offset": 13450391552
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_66.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 13601735168
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_66.nii.gz",
+  "size": 31929118,
+  "typeflag": "0",
+  "offset": 13601736192
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_17.nii.gz",
+  "size": 243,
+  "typeflag": "0",
+  "offset": 13633666048
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_17.nii.gz",
+  "size": 254991870,
+  "typeflag": "0",
+  "offset": 13633667072
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_74.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 13888659456
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_74.nii.gz",
+  "size": 33012298,
+  "typeflag": "0",
+  "offset": 13888660480
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_2.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 13921673728
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_2.nii.gz",
+  "size": 192552960,
+  "typeflag": "0",
+  "offset": 13921674752
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_87.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 14114228224
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_87.nii.gz",
+  "size": 283689690,
+  "typeflag": "0",
+  "offset": 14114229248
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_99.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 14397919744
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_99.nii.gz",
+  "size": 222091236,
+  "typeflag": "0",
+  "offset": 14397920768
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_95.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 14620012544
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_95.nii.gz",
+  "size": 264479187,
+  "typeflag": "0",
+  "offset": 14620013568
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_13.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 14884493312
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_13.nii.gz",
+  "size": 202230694,
+  "typeflag": "0",
+  "offset": 14884494336
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_70.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 15086725632
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_70.nii.gz",
+  "size": 95150066,
+  "typeflag": "0",
+  "offset": 15086726656
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_127.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 15181877248
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_127.nii.gz",
+  "size": 361017006,
+  "typeflag": "0",
+  "offset": 15181878272
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_62.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 15542896128
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_62.nii.gz",
+  "size": 64273757,
+  "typeflag": "0",
+  "offset": 15542897152
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_111.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 15607171584
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_111.nii.gz",
+  "size": 243862157,
+  "typeflag": "0",
+  "offset": 15607172608
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_37.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 15851035648
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_37.nii.gz",
+  "size": 34544882,
+  "typeflag": "0",
+  "offset": 15851036672
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_29.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 15885582336
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_29.nii.gz",
+  "size": 46865977,
+  "typeflag": "0",
+  "offset": 15885583360
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_54.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 15932450304
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_54.nii.gz",
+  "size": 27689322,
+  "typeflag": "0",
+  "offset": 15932451328
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_103.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 15960141312
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_103.nii.gz",
+  "size": 238756963,
+  "typeflag": "0",
+  "offset": 15960142336
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_25.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 16198900224
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_25.nii.gz",
+  "size": 198519008,
+  "typeflag": "0",
+  "offset": 16198901248
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_58.nii.gz",
+  "size": 243,
+  "typeflag": "0",
+  "offset": 16397421056
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_58.nii.gz",
+  "size": 74177771,
+  "typeflag": "0",
+  "offset": 16397422080
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_46.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 16471600640
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_46.nii.gz",
+  "size": 34692726,
+  "typeflag": "0",
+  "offset": 16471601664
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_91.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 16506295296
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_91.nii.gz",
+  "size": 236640481,
+  "typeflag": "0",
+  "offset": 16506296320
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_83.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 16742937600
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_83.nii.gz",
+  "size": 309602080,
+  "typeflag": "0",
+  "offset": 16742938624
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_6.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 17052541440
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_6.nii.gz",
+  "size": 176516300,
+  "typeflag": "0",
+  "offset": 17052542464
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_81.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 17229059584
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_81.nii.gz",
+  "size": 103746604,
+  "typeflag": "0",
+  "offset": 17229060608
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_93.nii.gz",
+  "size": 243,
+  "typeflag": "0",
+  "offset": 17332808192
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_93.nii.gz",
+  "size": 223028908,
+  "typeflag": "0",
+  "offset": 17332809216
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_8.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 17555838976
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_8.nii.gz",
+  "size": 189888503,
+  "typeflag": "0",
+  "offset": 17555840000
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_4.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 17745729024
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_4.nii.gz",
+  "size": 260053962,
+  "typeflag": "0",
+  "offset": 17745730048
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_60.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 18005784576
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_60.nii.gz",
+  "size": 88667112,
+  "typeflag": "0",
+  "offset": 18005785600
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_125.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 18094453248
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_125.nii.gz",
+  "size": 143939185,
+  "typeflag": "0",
+  "offset": 18094454272
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_129.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 18238394368
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_129.nii.gz",
+  "size": 135981386,
+  "typeflag": "0",
+  "offset": 18238395392
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_72.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 18374377472
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_72.nii.gz",
+  "size": 28959118,
+  "typeflag": "0",
+  "offset": 18374378496
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_11.nii.gz",
+  "size": 243,
+  "typeflag": "0",
+  "offset": 18403338240
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_11.nii.gz",
+  "size": 178696072,
+  "typeflag": "0",
+  "offset": 18403339264
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_39.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 18582035968
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_39.nii.gz",
+  "size": 74261180,
+  "typeflag": "0",
+  "offset": 18582036992
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_44.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 18656299008
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_44.nii.gz",
+  "size": 35124936,
+  "typeflag": "0",
+  "offset": 18656300032
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_27.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 18691425792
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_27.nii.gz",
+  "size": 294615281,
+  "typeflag": "0",
+  "offset": 18691426816
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_101.nii.gz",
+  "size": 243,
+  "typeflag": "0",
+  "offset": 18986042880
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_101.nii.gz",
+  "size": 265625096,
+  "typeflag": "0",
+  "offset": 18986043904
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_56.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 19251670016
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_56.nii.gz",
+  "size": 80429993,
+  "typeflag": "0",
+  "offset": 19251671040
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_35.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 19332101632
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_35.nii.gz",
+  "size": 35846021,
+  "typeflag": "0",
+  "offset": 19332102656
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_113.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 19367949312
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_113.nii.gz",
+  "size": 259439469,
+  "typeflag": "0",
+  "offset": 19367950336
+ },
+ {
+  "name": "Task03_Liver/imagesTr/._liver_48.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 19627390464
+ },
+ {
+  "name": "Task03_Liver/imagesTr/liver_48.nii.gz",
+  "size": 68234201,
+  "typeflag": "0",
+  "offset": 19627391488
+ },
+ {
+  "name": "Task03_Liver/._imagesTs",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 19695626240
+ },
+ {
+  "name": "Task03_Liver/imagesTs/",
+  "size": 0,
+  "typeflag": "5",
+  "offset": 19695627264
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_132.nii.gz",
+  "size": 362,
+  "typeflag": "0",
+  "offset": 19695627776
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_132.nii.gz",
+  "size": 54890479,
+  "typeflag": "0",
+  "offset": 19695628800
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_151.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 19750519808
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_151.nii.gz",
+  "size": 32545439,
+  "typeflag": "0",
+  "offset": 19750520832
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_143.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 19783067136
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_143.nii.gz",
+  "size": 30304339,
+  "typeflag": "0",
+  "offset": 19783068160
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_175.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 19813373440
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_175.nii.gz",
+  "size": 164707194,
+  "typeflag": "0",
+  "offset": 19813374464
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_179.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 19978082304
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_179.nii.gz",
+  "size": 210625075,
+  "typeflag": "0",
+  "offset": 19978083328
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_167.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 20188709376
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_167.nii.gz",
+  "size": 397604121,
+  "typeflag": "0",
+  "offset": 20188710400
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_194.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 20586315264
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_194.nii.gz",
+  "size": 120658688,
+  "typeflag": "0",
+  "offset": 20586316288
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_186.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 20706975744
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_186.nii.gz",
+  "size": 115243787,
+  "typeflag": "0",
+  "offset": 20706976768
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_198.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 20822221312
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_198.nii.gz",
+  "size": 192063163,
+  "typeflag": "0",
+  "offset": 20822222336
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_184.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 21014286336
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_184.nii.gz",
+  "size": 222610646,
+  "typeflag": "0",
+  "offset": 21014287360
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_188.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 21236898816
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_188.nii.gz",
+  "size": 63166172,
+  "typeflag": "0",
+  "offset": 21236899840
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_196.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 21300066816
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_196.nii.gz",
+  "size": 118296614,
+  "typeflag": "0",
+  "offset": 21300067840
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_141.nii.gz",
+  "size": 362,
+  "typeflag": "0",
+  "offset": 21418365440
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_141.nii.gz",
+  "size": 315587353,
+  "typeflag": "0",
+  "offset": 21418366464
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_153.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 21733954560
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_153.nii.gz",
+  "size": 26941381,
+  "typeflag": "0",
+  "offset": 21733955584
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_165.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 21760897536
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_165.nii.gz",
+  "size": 164274026,
+  "typeflag": "0",
+  "offset": 21760898560
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_177.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 21925173248
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_177.nii.gz",
+  "size": 62560176,
+  "typeflag": "0",
+  "offset": 21925174272
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_169.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 21987735040
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_169.nii.gz",
+  "size": 14217769,
+  "typeflag": "0",
+  "offset": 21987736064
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_192.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 22001954816
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_192.nii.gz",
+  "size": 170863763,
+  "typeflag": "0",
+  "offset": 22001955840
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_180.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 22172820480
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_180.nii.gz",
+  "size": 137063364,
+  "typeflag": "0",
+  "offset": 22172821504
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_201.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 22309885440
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_201.nii.gz",
+  "size": 69307182,
+  "typeflag": "0",
+  "offset": 22309886464
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_173.nii.gz",
+  "size": 362,
+  "typeflag": "0",
+  "offset": 22379194368
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_173.nii.gz",
+  "size": 150727621,
+  "typeflag": "0",
+  "offset": 22379195392
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_161.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 22529923584
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_161.nii.gz",
+  "size": 348128220,
+  "typeflag": "0",
+  "offset": 22529924608
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_157.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 22878053376
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_157.nii.gz",
+  "size": 294071128,
+  "typeflag": "0",
+  "offset": 22878054400
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_149.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 23172126208
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_149.nii.gz",
+  "size": 34160798,
+  "typeflag": "0",
+  "offset": 23172127232
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_134.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 23206288896
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_134.nii.gz",
+  "size": 70185424,
+  "typeflag": "0",
+  "offset": 23206289920
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_145.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 23276475904
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_145.nii.gz",
+  "size": 72860311,
+  "typeflag": "0",
+  "offset": 23276476928
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_138.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 23349338112
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_138.nii.gz",
+  "size": 30494239,
+  "typeflag": "0",
+  "offset": 23349339136
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_163.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 23379834368
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_163.nii.gz",
+  "size": 173029778,
+  "typeflag": "0",
+  "offset": 23379835392
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_171.nii.gz",
+  "size": 362,
+  "typeflag": "0",
+  "offset": 23552865792
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_171.nii.gz",
+  "size": 43726680,
+  "typeflag": "0",
+  "offset": 23552866816
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_159.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 23596594176
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_159.nii.gz",
+  "size": 248377921,
+  "typeflag": "0",
+  "offset": 23596595200
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_147.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 23844974080
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_147.nii.gz",
+  "size": 30809256,
+  "typeflag": "0",
+  "offset": 23844975104
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_136.nii.gz",
+  "size": 362,
+  "typeflag": "0",
+  "offset": 23875785216
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_136.nii.gz",
+  "size": 33142623,
+  "typeflag": "0",
+  "offset": 23875786240
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_155.nii.gz",
+  "size": 362,
+  "typeflag": "0",
+  "offset": 23908929536
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_155.nii.gz",
+  "size": 76884827,
+  "typeflag": "0",
+  "offset": 23908930560
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_182.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 23985816064
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_182.nii.gz",
+  "size": 219976852,
+  "typeflag": "0",
+  "offset": 23985817088
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_190.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 24205794816
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_190.nii.gz",
+  "size": 246748596,
+  "typeflag": "0",
+  "offset": 24205795840
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_195.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 24452545024
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_195.nii.gz",
+  "size": 114736896,
+  "typeflag": "0",
+  "offset": 24452546048
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_199.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 24567283712
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_199.nii.gz",
+  "size": 30403933,
+  "typeflag": "0",
+  "offset": 24567284736
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_187.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 24597689344
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_187.nii.gz",
+  "size": 29047575,
+  "typeflag": "0",
+  "offset": 24597690368
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_174.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 24626738688
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_174.nii.gz",
+  "size": 88353966,
+  "typeflag": "0",
+  "offset": 24626739712
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_166.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 24715094528
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_166.nii.gz",
+  "size": 59831796,
+  "typeflag": "0",
+  "offset": 24715095552
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_178.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 24774927872
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_178.nii.gz",
+  "size": 180922087,
+  "typeflag": "0",
+  "offset": 24774928896
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_150.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 24955851776
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_150.nii.gz",
+  "size": 26952092,
+  "typeflag": "0",
+  "offset": 24955852800
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_133.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 24982805504
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_133.nii.gz",
+  "size": 65265334,
+  "typeflag": "0",
+  "offset": 24982806528
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_142.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 25048072704
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_142.nii.gz",
+  "size": 54500633,
+  "typeflag": "0",
+  "offset": 25048073728
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_164.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 25102575104
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_164.nii.gz",
+  "size": 368526531,
+  "typeflag": "0",
+  "offset": 25102576128
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_168.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 25471103488
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_168.nii.gz",
+  "size": 276782579,
+  "typeflag": "0",
+  "offset": 25471104512
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_176.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 25747887616
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_176.nii.gz",
+  "size": 35631008,
+  "typeflag": "0",
+  "offset": 25747888640
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_140.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 25783520256
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_140.nii.gz",
+  "size": 28113390,
+  "typeflag": "0",
+  "offset": 25783521280
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_152.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 25811635200
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_152.nii.gz",
+  "size": 24488888,
+  "typeflag": "0",
+  "offset": 25811636224
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_185.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 25836125696
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_185.nii.gz",
+  "size": 208071903,
+  "typeflag": "0",
+  "offset": 25836126720
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_197.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 26044199424
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_197.nii.gz",
+  "size": 122885785,
+  "typeflag": "0",
+  "offset": 26044200448
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_189.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 26167087104
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_189.nii.gz",
+  "size": 261255687,
+  "typeflag": "0",
+  "offset": 26167088128
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_135.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 26428344832
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_135.nii.gz",
+  "size": 73836219,
+  "typeflag": "0",
+  "offset": 26428345856
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_148.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 26502182912
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_148.nii.gz",
+  "size": 25373511,
+  "typeflag": "0",
+  "offset": 26502183936
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_156.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 26527558144
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_156.nii.gz",
+  "size": 309007176,
+  "typeflag": "0",
+  "offset": 26527559168
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_139.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 26836567040
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_139.nii.gz",
+  "size": 44592439,
+  "typeflag": "0",
+  "offset": 26836568064
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_144.nii.gz",
+  "size": 362,
+  "typeflag": "0",
+  "offset": 26881161216
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_144.nii.gz",
+  "size": 74025681,
+  "typeflag": "0",
+  "offset": 26881162240
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_172.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 26955188736
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_172.nii.gz",
+  "size": 44744038,
+  "typeflag": "0",
+  "offset": 26955189760
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_160.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 26999934464
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_160.nii.gz",
+  "size": 359219864,
+  "typeflag": "0",
+  "offset": 26999935488
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_200.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 27359156224
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_200.nii.gz",
+  "size": 37431734,
+  "typeflag": "0",
+  "offset": 27359157248
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_193.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 27396589568
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_193.nii.gz",
+  "size": 217005423,
+  "typeflag": "0",
+  "offset": 27396590592
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_181.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 27613596672
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_181.nii.gz",
+  "size": 204520757,
+  "typeflag": "0",
+  "offset": 27613597696
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_183.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 27818119168
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_183.nii.gz",
+  "size": 213861646,
+  "typeflag": "0",
+  "offset": 27818120192
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_191.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 28031982592
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_191.nii.gz",
+  "size": 86260445,
+  "typeflag": "0",
+  "offset": 28031983616
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_146.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 28118244864
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_146.nii.gz",
+  "size": 59452560,
+  "typeflag": "0",
+  "offset": 28118245888
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_158.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 28177699328
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_158.nii.gz",
+  "size": 253403802,
+  "typeflag": "0",
+  "offset": 28177700352
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_154.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 28431105024
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_154.nii.gz",
+  "size": 76321341,
+  "typeflag": "0",
+  "offset": 28431106048
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_137.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 28507428352
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_137.nii.gz",
+  "size": 33020564,
+  "typeflag": "0",
+  "offset": 28507429376
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_162.nii.gz",
+  "size": 306,
+  "typeflag": "0",
+  "offset": 28540450816
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_162.nii.gz",
+  "size": 335531267,
+  "typeflag": "0",
+  "offset": 28540451840
+ },
+ {
+  "name": "Task03_Liver/imagesTs/._liver_170.nii.gz",
+  "size": 362,
+  "typeflag": "0",
+  "offset": 28875983872
+ },
+ {
+  "name": "Task03_Liver/imagesTs/liver_170.nii.gz",
+  "size": 19122853,
+  "typeflag": "0",
+  "offset": 28875984896
+ },
+ {
+  "name": "Task03_Liver/._labelsTr",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28895108608
+ },
+ {
+  "name": "Task03_Liver/labelsTr/",
+  "size": 0,
+  "typeflag": "5",
+  "offset": 28895109632
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_14.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28895110144
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_14.nii.gz",
+  "size": 277486,
+  "typeflag": "0",
+  "offset": 28895111168
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_69.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28895389184
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_69.nii.gz",
+  "size": 129563,
+  "typeflag": "0",
+  "offset": 28895390208
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_77.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28895520768
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_77.nii.gz",
+  "size": 48836,
+  "typeflag": "0",
+  "offset": 28895521792
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_120.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28895571456
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_120.nii.gz",
+  "size": 191560,
+  "typeflag": "0",
+  "offset": 28895572480
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_18.nii.gz",
+  "size": 243,
+  "typeflag": "0",
+  "offset": 28895764992
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_18.nii.gz",
+  "size": 307491,
+  "typeflag": "0",
+  "offset": 28895766016
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_65.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28896074240
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_65.nii.gz",
+  "size": 249209,
+  "typeflag": "0",
+  "offset": 28896075264
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_30.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28896325120
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_30.nii.gz",
+  "size": 146405,
+  "typeflag": "0",
+  "offset": 28896326144
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_116.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28896473088
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_116.nii.gz",
+  "size": 438817,
+  "typeflag": "0",
+  "offset": 28896474112
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_108.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28896913920
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_108.nii.gz",
+  "size": 546890,
+  "typeflag": "0",
+  "offset": 28896914944
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_53.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28897462784
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_53.nii.gz",
+  "size": 51949,
+  "typeflag": "0",
+  "offset": 28897463808
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_22.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28897516544
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_22.nii.gz",
+  "size": 84680,
+  "typeflag": "0",
+  "offset": 28897517568
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_104.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28897603072
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_104.nii.gz",
+  "size": 341522,
+  "typeflag": "0",
+  "offset": 28897604096
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_41.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28897946624
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_41.nii.gz",
+  "size": 100434,
+  "typeflag": "0",
+  "offset": 28897947648
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_96.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28898049024
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_96.nii.gz",
+  "size": 428104,
+  "typeflag": "0",
+  "offset": 28898050048
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_88.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28898479104
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_88.nii.gz",
+  "size": 351331,
+  "typeflag": "0",
+  "offset": 28898480128
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_84.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28898832384
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_84.nii.gz",
+  "size": 437555,
+  "typeflag": "0",
+  "offset": 28898833408
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_1.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28899271680
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_1.nii.gz",
+  "size": 58161,
+  "typeflag": "0",
+  "offset": 28899272704
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_98.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28899331584
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_98.nii.gz",
+  "size": 370926,
+  "typeflag": "0",
+  "offset": 28899332608
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_86.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28899704320
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_86.nii.gz",
+  "size": 385830,
+  "typeflag": "0",
+  "offset": 28899705344
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_94.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28900091904
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_94.nii.gz",
+  "size": 383794,
+  "typeflag": "0",
+  "offset": 28900092928
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_3.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28900477440
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_3.nii.gz",
+  "size": 276743,
+  "typeflag": "0",
+  "offset": 28900478464
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_67.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28900755968
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_67.nii.gz",
+  "size": 96582,
+  "typeflag": "0",
+  "offset": 28900756992
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_122.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28900854272
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_122.nii.gz",
+  "size": 196571,
+  "typeflag": "0",
+  "offset": 28900855296
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_79.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28901052416
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_79.nii.gz",
+  "size": 68180,
+  "typeflag": "0",
+  "offset": 28901053440
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_75.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28901122560
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_75.nii.gz",
+  "size": 48411,
+  "typeflag": "0",
+  "offset": 28901123584
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_16.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28901172736
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_16.nii.gz",
+  "size": 355425,
+  "typeflag": "0",
+  "offset": 28901173760
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_130.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28901530112
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_130.nii.gz",
+  "size": 403352,
+  "typeflag": "0",
+  "offset": 28901531136
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_118.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28901935104
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_118.nii.gz",
+  "size": 218358,
+  "typeflag": "0",
+  "offset": 28901936128
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_43.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28902155264
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_43.nii.gz",
+  "size": 148397,
+  "typeflag": "0",
+  "offset": 28902156288
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_106.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28902305280
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_106.nii.gz",
+  "size": 295752,
+  "typeflag": "0",
+  "offset": 28902306304
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_20.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28902602752
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_20.nii.gz",
+  "size": 299325,
+  "typeflag": "0",
+  "offset": 28902603776
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_51.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28902903808
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_51.nii.gz",
+  "size": 94825,
+  "typeflag": "0",
+  "offset": 28902904832
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_114.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28903000576
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_114.nii.gz",
+  "size": 375804,
+  "typeflag": "0",
+  "offset": 28903001600
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_32.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28903377920
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_32.nii.gz",
+  "size": 125794,
+  "typeflag": "0",
+  "offset": 28903378944
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_7.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28903505408
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_7.nii.gz",
+  "size": 272558,
+  "typeflag": "0",
+  "offset": 28903506432
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_90.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28903779840
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_90.nii.gz",
+  "size": 361524,
+  "typeflag": "0",
+  "offset": 28903780864
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_82.nii.gz",
+  "size": 243,
+  "typeflag": "0",
+  "offset": 28904143360
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_82.nii.gz",
+  "size": 313922,
+  "typeflag": "0",
+  "offset": 28904144384
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_55.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28904459264
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_55.nii.gz",
+  "size": 129078,
+  "typeflag": "0",
+  "offset": 28904460288
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_28.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28904590336
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_28.nii.gz",
+  "size": 148601,
+  "typeflag": "0",
+  "offset": 28904591360
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_110.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28904740864
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_110.nii.gz",
+  "size": 350481,
+  "typeflag": "0",
+  "offset": 28904741888
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_36.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28905093120
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_36.nii.gz",
+  "size": 89581,
+  "typeflag": "0",
+  "offset": 28905094144
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_47.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28905184256
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_47.nii.gz",
+  "size": 115140,
+  "typeflag": "0",
+  "offset": 28905185280
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_59.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28905300992
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_59.nii.gz",
+  "size": 113506,
+  "typeflag": "0",
+  "offset": 28905302016
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_102.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28905416192
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_102.nii.gz",
+  "size": 392046,
+  "typeflag": "0",
+  "offset": 28905417216
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_24.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28905809920
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_24.nii.gz",
+  "size": 157694,
+  "typeflag": "0",
+  "offset": 28905810944
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_71.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28905969152
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_71.nii.gz",
+  "size": 63053,
+  "typeflag": "0",
+  "offset": 28905970176
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_12.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28906034176
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_12.nii.gz",
+  "size": 275970,
+  "typeflag": "0",
+  "offset": 28906035200
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_63.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28906312192
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_63.nii.gz",
+  "size": 59052,
+  "typeflag": "0",
+  "offset": 28906313216
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_126.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28906373120
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_126.nii.gz",
+  "size": 207053,
+  "typeflag": "0",
+  "offset": 28906374144
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_26.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28906582016
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_26.nii.gz",
+  "size": 281081,
+  "typeflag": "0",
+  "offset": 28906583040
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_100.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28906864640
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_100.nii.gz",
+  "size": 467532,
+  "typeflag": "0",
+  "offset": 28906865664
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_45.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28907334144
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_45.nii.gz",
+  "size": 70285,
+  "typeflag": "0",
+  "offset": 28907335168
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_38.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28907406336
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_38.nii.gz",
+  "size": 102495,
+  "typeflag": "0",
+  "offset": 28907407360
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_49.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28907510784
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_49.nii.gz",
+  "size": 99640,
+  "typeflag": "0",
+  "offset": 28907511808
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_34.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28907612160
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_34.nii.gz",
+  "size": 106477,
+  "typeflag": "0",
+  "offset": 28907613184
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_112.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28907720192
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_112.nii.gz",
+  "size": 361334,
+  "typeflag": "0",
+  "offset": 28907721216
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_57.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28908083200
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_57.nii.gz",
+  "size": 216729,
+  "typeflag": "0",
+  "offset": 28908084224
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_124.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28908301824
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_124.nii.gz",
+  "size": 175496,
+  "typeflag": "0",
+  "offset": 28908302848
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_61.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28908478976
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_61.nii.gz",
+  "size": 115480,
+  "typeflag": "0",
+  "offset": 28908480000
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_10.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28908596224
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_10.nii.gz",
+  "size": 254687,
+  "typeflag": "0",
+  "offset": 28908597248
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_73.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28908852736
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_73.nii.gz",
+  "size": 55282,
+  "typeflag": "0",
+  "offset": 28908853760
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_128.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28908909568
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_128.nii.gz",
+  "size": 429739,
+  "typeflag": "0",
+  "offset": 28908910592
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_9.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28909341184
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_9.nii.gz",
+  "size": 245504,
+  "typeflag": "0",
+  "offset": 28909342208
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_5.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28909588480
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_5.nii.gz",
+  "size": 223196,
+  "typeflag": "0",
+  "offset": 28909589504
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_80.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28909813248
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_80.nii.gz",
+  "size": 116625,
+  "typeflag": "0",
+  "offset": 28909814272
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_92.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28909931520
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_92.nii.gz",
+  "size": 360928,
+  "typeflag": "0",
+  "offset": 28909932544
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_0.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28910294016
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_0.nii.gz",
+  "size": 42025,
+  "typeflag": "0",
+  "offset": 28910295040
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_89.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28910338048
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_89.nii.gz",
+  "size": 355944,
+  "typeflag": "0",
+  "offset": 28910339072
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_97.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28910695936
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_97.nii.gz",
+  "size": 452664,
+  "typeflag": "0",
+  "offset": 28910696960
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_85.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28911150592
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_85.nii.gz",
+  "size": 425113,
+  "typeflag": "0",
+  "offset": 28911151616
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_52.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28911577600
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_52.nii.gz",
+  "size": 95457,
+  "typeflag": "0",
+  "offset": 28911578624
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_109.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28911674880
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_109.nii.gz",
+  "size": 338225,
+  "typeflag": "0",
+  "offset": 28911675904
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_31.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28912014848
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_31.nii.gz",
+  "size": 75571,
+  "typeflag": "0",
+  "offset": 28912015872
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_117.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28912092160
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_117.nii.gz",
+  "size": 498840,
+  "typeflag": "0",
+  "offset": 28912093184
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_40.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28912592896
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_40.nii.gz",
+  "size": 120932,
+  "typeflag": "0",
+  "offset": 28912593920
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_23.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28912715776
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_23.nii.gz",
+  "size": 200940,
+  "typeflag": "0",
+  "offset": 28912716800
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_105.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28912918528
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_105.nii.gz",
+  "size": 412782,
+  "typeflag": "0",
+  "offset": 28912919552
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_76.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28913333248
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_76.nii.gz",
+  "size": 104059,
+  "typeflag": "0",
+  "offset": 28913334272
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_68.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28913439232
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_68.nii.gz",
+  "size": 118484,
+  "typeflag": "0",
+  "offset": 28913440256
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_15.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28913559552
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_15.nii.gz",
+  "size": 275652,
+  "typeflag": "0",
+  "offset": 28913560576
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_64.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28913837056
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_64.nii.gz",
+  "size": 137215,
+  "typeflag": "0",
+  "offset": 28913838080
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_19.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28913975808
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_19.nii.gz",
+  "size": 299369,
+  "typeflag": "0",
+  "offset": 28913976832
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_121.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28914276864
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_121.nii.gz",
+  "size": 200796,
+  "typeflag": "0",
+  "offset": 28914277888
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_107.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28914479616
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_107.nii.gz",
+  "size": 344438,
+  "typeflag": "0",
+  "offset": 28914480640
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_21.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28914825728
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_21.nii.gz",
+  "size": 233415,
+  "typeflag": "0",
+  "offset": 28914826752
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_42.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28915060736
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_42.nii.gz",
+  "size": 91449,
+  "typeflag": "0",
+  "offset": 28915061760
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_119.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28915153920
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_119.nii.gz",
+  "size": 213934,
+  "typeflag": "0",
+  "offset": 28915154944
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_115.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28915369472
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_115.nii.gz",
+  "size": 362545,
+  "typeflag": "0",
+  "offset": 28915370496
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_33.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28915734016
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_33.nii.gz",
+  "size": 130325,
+  "typeflag": "0",
+  "offset": 28915735040
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_50.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28915866112
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_50.nii.gz",
+  "size": 93653,
+  "typeflag": "0",
+  "offset": 28915867136
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_78.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28915961344
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_78.nii.gz",
+  "size": 93022,
+  "typeflag": "0",
+  "offset": 28915962368
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_123.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28916056064
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_123.nii.gz",
+  "size": 230210,
+  "typeflag": "0",
+  "offset": 28916057088
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_66.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28916288000
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_66.nii.gz",
+  "size": 49017,
+  "typeflag": "0",
+  "offset": 28916289024
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_17.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28916338688
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_17.nii.gz",
+  "size": 375833,
+  "typeflag": "0",
+  "offset": 28916339712
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_74.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28916716544
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_74.nii.gz",
+  "size": 58308,
+  "typeflag": "0",
+  "offset": 28916717568
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_2.nii.gz",
+  "size": 243,
+  "typeflag": "0",
+  "offset": 28916776448
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_2.nii.gz",
+  "size": 255228,
+  "typeflag": "0",
+  "offset": 28916777472
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_87.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28917033472
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_87.nii.gz",
+  "size": 397746,
+  "typeflag": "0",
+  "offset": 28917034496
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_99.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28917432832
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_99.nii.gz",
+  "size": 321705,
+  "typeflag": "0",
+  "offset": 28917433856
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_95.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28917756416
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_95.nii.gz",
+  "size": 371754,
+  "typeflag": "0",
+  "offset": 28917757440
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_13.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28918130176
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_13.nii.gz",
+  "size": 248737,
+  "typeflag": "0",
+  "offset": 28918131200
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_70.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28918380544
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_70.nii.gz",
+  "size": 173203,
+  "typeflag": "0",
+  "offset": 28918381568
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_127.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28918555648
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_127.nii.gz",
+  "size": 423429,
+  "typeflag": "0",
+  "offset": 28918556672
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_62.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28918981120
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_62.nii.gz",
+  "size": 104563,
+  "typeflag": "0",
+  "offset": 28918982144
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_111.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28919087616
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_111.nii.gz",
+  "size": 399050,
+  "typeflag": "0",
+  "offset": 28919088640
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_37.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28919488512
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_37.nii.gz",
+  "size": 108052,
+  "typeflag": "0",
+  "offset": 28919489536
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_29.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28919598592
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_29.nii.gz",
+  "size": 114686,
+  "typeflag": "0",
+  "offset": 28919599616
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_54.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28919714816
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_54.nii.gz",
+  "size": 50269,
+  "typeflag": "0",
+  "offset": 28919715840
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_103.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28919767040
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_103.nii.gz",
+  "size": 297185,
+  "typeflag": "0",
+  "offset": 28919768064
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_25.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28920066048
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_25.nii.gz",
+  "size": 282496,
+  "typeflag": "0",
+  "offset": 28920067072
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_58.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28920350208
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_58.nii.gz",
+  "size": 114421,
+  "typeflag": "0",
+  "offset": 28920351232
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_46.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28920466432
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_46.nii.gz",
+  "size": 63835,
+  "typeflag": "0",
+  "offset": 28920467456
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_91.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28920531968
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_91.nii.gz",
+  "size": 316333,
+  "typeflag": "0",
+  "offset": 28920532992
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_83.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28920849920
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_83.nii.gz",
+  "size": 349719,
+  "typeflag": "0",
+  "offset": 28920850944
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_6.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28921201664
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_6.nii.gz",
+  "size": 246496,
+  "typeflag": "0",
+  "offset": 28921202688
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_81.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28921449984
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_81.nii.gz",
+  "size": 169626,
+  "typeflag": "0",
+  "offset": 28921451008
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_93.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28921621504
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_93.nii.gz",
+  "size": 401633,
+  "typeflag": "0",
+  "offset": 28921622528
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_8.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28922024960
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_8.nii.gz",
+  "size": 260390,
+  "typeflag": "0",
+  "offset": 28922025984
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_4.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28922287104
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_4.nii.gz",
+  "size": 475326,
+  "typeflag": "0",
+  "offset": 28922288128
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_60.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28922764288
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_60.nii.gz",
+  "size": 149685,
+  "typeflag": "0",
+  "offset": 28922765312
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_125.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28922915840
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_125.nii.gz",
+  "size": 191225,
+  "typeflag": "0",
+  "offset": 28922916864
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_129.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28923108864
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_129.nii.gz",
+  "size": 489649,
+  "typeflag": "0",
+  "offset": 28923109888
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_72.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28923600384
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_72.nii.gz",
+  "size": 75363,
+  "typeflag": "0",
+  "offset": 28923601408
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_11.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28923677696
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_11.nii.gz",
+  "size": 260891,
+  "typeflag": "0",
+  "offset": 28923678720
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_39.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28923940352
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_39.nii.gz",
+  "size": 207054,
+  "typeflag": "0",
+  "offset": 28923941376
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_44.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28924149248
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_44.nii.gz",
+  "size": 124662,
+  "typeflag": "0",
+  "offset": 28924150272
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_27.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28924275712
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_27.nii.gz",
+  "size": 386193,
+  "typeflag": "0",
+  "offset": 28924276736
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_101.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28924663808
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_101.nii.gz",
+  "size": 468243,
+  "typeflag": "0",
+  "offset": 28924664832
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_56.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28925133824
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_56.nii.gz",
+  "size": 136764,
+  "typeflag": "0",
+  "offset": 28925134848
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_35.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28925272576
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_35.nii.gz",
+  "size": 150442,
+  "typeflag": "0",
+  "offset": 28925273600
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_113.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28925424640
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_113.nii.gz",
+  "size": 360241,
+  "typeflag": "0",
+  "offset": 28925425664
+ },
+ {
+  "name": "Task03_Liver/labelsTr/._liver_48.nii.gz",
+  "size": 187,
+  "typeflag": "0",
+  "offset": 28925786624
+ },
+ {
+  "name": "Task03_Liver/labelsTr/liver_48.nii.gz",
+  "size": 102844,
+  "typeflag": "0",
+  "offset": 28925787648
+ }
+]

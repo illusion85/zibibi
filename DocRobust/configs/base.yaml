@@ -1,0 +1,96 @@
+# DocRobust 统一训练协议（所有 5 模型共享，保证对比公平）
+# 题目：《面向复杂退化与跨域场景的文档版面分析鲁棒性评测及增强方法研究》
+# 任何因显存/时间被迫偏离的配置，必须写入 configs/overrides/ 并在报告中逐条声明
+
+global:
+  seed: 42
+  device: cuda
+  amp: true                 # 混合精度（bf16 优先，回退 fp16）
+  workers: 2                # Windows 上 dataloader 多进程受限，取小值
+  deterministic: true
+
+data:
+  dataset: DocLayNet        # 主实验数据集（11 类）
+  num_classes: 11
+  class_names:              # DocLayNet 标准 11 类（按官方 COCO 类别 ID 顺序）
+    - Caption
+    - Footnote
+    - Formula
+    - List-item
+    - Page-footer
+    - Page-header
+    - Picture
+    - Section-header
+    - Table
+    - Text
+    - Title
+  # 规模：训练 20k 子集（若不可得则按降级方案，报告标注），验证全量
+  train_subset: 20000
+  val_split: full
+  # 输入分辨率：短边 800，长边上限 1333；OOM 降到 640（写 overrides）
+  short_side: 800
+  long_side: 1333
+  # 统一增广（DAT 实验额外加退化课程增广，其余一致）
+  augmentation:
+    horizontal_flip: false   # 文档版面不允许水平翻转（破坏阅读方向）
+    random_crop: false
+    scale_jitter: [0.8, 1.2]
+    color_jitter: [0.9, 1.1, 0.9, 1.1]   # brightness, contrast
+  # 文档级划分（DocLayNet 原文明示：页面级划分会人为抬高指标，必须文档级）
+  split_strategy: document_level
+
+train:
+  epochs: 80
+  early_stop_patience: 10   # 监控 val mAP，连续 10 epoch 无提升则停
+  batch_size: 1             # 8GB 移动卡单卡 batch=1
+  grad_accum: 8             # 梯度累积到有效 batch=8
+  optimizer: AdamW
+  lr: 0.0001
+  weight_decay: 0.0001
+  lr_schedule: cosine       # 统一余弦退火
+  warmup_epochs: 2
+
+eval:
+  metrics: [map50, map5095, per_class_ap, params, latency_ms]
+  latency_batch: 1
+  latency_resolution: [800, 1333]
+
+# 网络可达性：主站超时，使用镜像
+mirrors:
+  huggingface: "https://hf-mirror.com"
+  github_proxy: "https://gh-proxy.com"
+  pypi: "https://pypi.tuna.tsinghua.edu.cn/simple"
+
+# 五项创新开关（每项独立消融）
+innovations:
+  dr_bench:                  # I1 复现并扩展 RoDLA 鲁棒性协议
+    degradations:            # 10 类退化（RoDLA 扰动分类法的子集扩展）
+      - gaussian_noise
+      - motion_blur
+      - jpeg_compression
+      - downsampling         # 低分辨率重采样
+      - perspective          # 透视/倾斜
+      - uneven_illumination  # 光照不均
+      - stamp_occlusion      # 印章遮挡
+      - moire                # 摩尔纹
+      - binarization         # 二值化/传真
+      - paper_stain          # 纸张污渍
+    levels: [1, 2, 3, 4]     # 4 个强度
+    rba_metric: rba          # RBA = 跨退化平均 mAP / 干净 mAP
+  dat:                       # I2 退化课程增广 + 双视图一致性
+    curriculum: true
+    lambda_consistency: 0.1
+  bkd:                       # I3 边界感知蒸馏
+    teacher: DocLayout-YOLO
+    student: YOLOv8s-seg
+    alpha_feature: 0.5       # 边界带加权特征蒸馏权重
+    beta_boundary: 0.1       # 边界头 BCE 权重
+    boundary_tolerance_px: 2
+    target_param_reduction: 0.7
+    target_map50_drop: 0.01
+  ltc:                       # I4 长尾类别平衡（有效样本数 pos_weight 类别加权，见 innovations/ltc.py）
+    method: effective_number_pos_weight
+    beta: 0.999
+    max_weight: 5.0
+    min_weight: 0.5
+    tail_classes: [Title, Footnote, Formula, Caption]

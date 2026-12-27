@@ -1,0 +1,283 @@
+{
+  "experiment": "E2",
+  "tag": "E2_AttentionUNet_CE_Dice",
+  "seed": 2024,
+  "n_params": 1964691,
+  "device": "cuda",
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5520072822570801,
+      "lr": 0.0009972636867364526,
+      "epoch_sec": 22.51656870000079,
+      "val_tumor_dice": 0.0903855802752198,
+      "val_tumor_dice_micro": 0.6306468574208169,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.33856013345718383,
+      "lr": 0.000989084726566536,
+      "epoch_sec": 20.224079800000254,
+      "val_tumor_dice": 0.16611915057391874,
+      "val_tumor_dice_micro": 0.6648438537464133,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.28214279532432557,
+      "lr": 0.0009755527298894295,
+      "epoch_sec": 20.121947400000863,
+      "val_tumor_dice": 0.19997175496398925,
+      "val_tumor_dice_micro": 0.7362702145459834,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.2450530879497528,
+      "lr": 0.0009568159560924792,
+      "epoch_sec": 20.124411300001157,
+      "val_tumor_dice": 0.2437073346134603,
+      "val_tumor_dice_micro": 0.8462415435146571,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.22175732815265656,
+      "lr": 0.0009330796891903274,
+      "epoch_sec": 19.958405100000164,
+      "val_tumor_dice": 0.11716987247640555,
+      "val_tumor_dice_micro": 0.5431974852661106,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.19331014734506607,
+      "lr": 0.0009046039886902865,
+      "epoch_sec": 19.92243419999977,
+      "val_tumor_dice": 0.3141759550183295,
+      "val_tumor_dice_micro": 0.9034789256984262,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.18853825762867926,
+      "lr": 0.0008717008403259585,
+      "epoch_sec": 19.965818200000285,
+      "val_tumor_dice": 0.31579186045338087,
+      "val_tumor_dice_micro": 0.9021670977240503,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.1728332849740982,
+      "lr": 0.0008347307378762498,
+      "epoch_sec": 19.766971600000034,
+      "val_tumor_dice": 0.32126827887924625,
+      "val_tumor_dice_micro": 0.9149938700330791,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.17163889235258104,
+      "lr": 0.0007940987335200904,
+      "epoch_sec": 19.778548899999805,
+      "val_tumor_dice": 0.3292025779634271,
+      "val_tumor_dice_micro": 0.89371520093094,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.1558795544207096,
+      "lr": 0.00075025,
+      "epoch_sec": 18.52449720000004,
+      "val_tumor_dice": 0.304836031392859,
+      "val_tumor_dice_micro": 0.9043047342837371,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.15537463733553886,
+      "lr": 0.0007036649532163624,
+      "epoch_sec": 18.38746809999975,
+      "val_tumor_dice": 0.3661752714770445,
+      "val_tumor_dice_micro": 0.9165619074836829,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.14143058627843857,
+      "lr": 0.0006548539886902864,
+      "epoch_sec": 18.507542100000137,
+      "val_tumor_dice": 0.3311401692434017,
+      "val_tumor_dice_micro": 0.8954197781659003,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.1387260675728321,
+      "lr": 0.0006043518895634709,
+      "epoch_sec": 18.543772099999842,
+      "val_tumor_dice": 0.3795472934735332,
+      "val_tumor_dice_micro": 0.9238745160262221,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.13228980350494385,
+      "lr": 0.0005527119674021931,
+      "epoch_sec": 18.576504300001034,
+      "val_tumor_dice": 0.3633950054018113,
+      "val_tumor_dice_micro": 0.9295600679204207,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.12307296077907086,
+      "lr": 0.0005005000000000002,
+      "epoch_sec": 18.524823100000503,
+      "val_tumor_dice": 0.3965324066659505,
+      "val_tumor_dice_micro": 0.927251466986889,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.12173738393187523,
+      "lr": 0.00044828803259780724,
+      "epoch_sec": 18.450525500000367,
+      "val_tumor_dice": 0.3731204091464367,
+      "val_tumor_dice_micro": 0.9221222318823696,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.11726382932066917,
+      "lr": 0.0003966481104365292,
+      "epoch_sec": 18.375005699999747,
+      "val_tumor_dice": 0.35769681577626944,
+      "val_tumor_dice_micro": 0.9190919294185327,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.11525986760854721,
+      "lr": 0.00034614601130971383,
+      "epoch_sec": 18.72651330000008,
+      "val_tumor_dice": 0.39118143093299296,
+      "val_tumor_dice_micro": 0.9255838531522218,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.1121910375058651,
+      "lr": 0.00029733504678363786,
+      "epoch_sec": 18.833747899998343,
+      "val_tumor_dice": 0.38120178516214537,
+      "val_tumor_dice_micro": 0.9327860561774314,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.11073534639179707,
+      "lr": 0.00025075000000000016,
+      "epoch_sec": 18.599298200000703,
+      "val_tumor_dice": 0.4065864613947185,
+      "val_tumor_dice_micro": 0.9330487995821777,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.10766674569249153,
+      "lr": 0.00020690126647990976,
+      "epoch_sec": 18.547561899998982,
+      "val_tumor_dice": 0.3080030245791571,
+      "val_tumor_dice_micro": 0.89743911899974,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.1020804121941328,
+      "lr": 0.0001662692621237505,
+      "epoch_sec": 18.398761000000377,
+      "val_tumor_dice": 0.4143257848500995,
+      "val_tumor_dice_micro": 0.9321594676312555,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.1012284106761217,
+      "lr": 0.00012929915967404166,
+      "epoch_sec": 18.653797900000427,
+      "val_tumor_dice": 0.4389798861731843,
+      "val_tumor_dice_micro": 0.9371985301067748,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.09876862567663193,
+      "lr": 9.639601130971383e-05,
+      "epoch_sec": 16.423156599999857,
+      "val_tumor_dice": 0.4300401550480986,
+      "val_tumor_dice_micro": 0.936295946529849,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.09667977979779244,
+      "lr": 6.792031080967288e-05,
+      "epoch_sec": 16.059473100000105,
+      "val_tumor_dice": 0.4551888422118496,
+      "val_tumor_dice_micro": 0.9380257483652021,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.09759959562122822,
+      "lr": 4.418404390752082e-05,
+      "epoch_sec": 15.784924699999465,
+      "val_tumor_dice": 0.43333734172519184,
+      "val_tumor_dice_micro": 0.9372486859484392,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 27,
+      "train_loss": 0.0948300899863243,
+      "lr": 2.5447270110570814e-05,
+      "epoch_sec": 15.886989399999948,
+      "val_tumor_dice": 0.44526078608450653,
+      "val_tumor_dice_micro": 0.9375083133837917,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 28,
+      "train_loss": 0.09722830629348755,
+      "lr": 1.1915273433464061e-05,
+      "epoch_sec": 15.914401800000633,
+      "val_tumor_dice": 0.4307458077870784,
+      "val_tumor_dice_micro": 0.9370270918372859,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 29,
+      "train_loss": 0.09309413313865661,
+      "lr": 3.736313263547436e-06,
+      "epoch_sec": 18.83926369999972,
+      "val_tumor_dice": 0.43078490674753767,
+      "val_tumor_dice_micro": 0.9369370794987661,
+      "val_n_slices": 1200
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.09707616774737834,
+      "lr": 1e-06,
+      "epoch_sec": 21.185527300000103,
+      "val_tumor_dice": 0.4257589139692113,
+      "val_tumor_dice_micro": 0.9371441238613297,
+      "val_n_slices": 1200
+    }
+  ],
+  "best_val_tumor_dice": 0.4551888422118496,
+  "best_epoch": 25,
+  "total_train_sec": 562.5215551000001,
+  "peak_gpu_mem_mb": 505.2333984375
+}

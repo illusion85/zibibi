@@ -1,0 +1,55 @@
+seed: 2024
+device: auto
+num_classes: 3            # 0 background, 1 liver, 2 tumor
+# ------ data ------
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  split_file: data/splits/split.json
+  split_ratios: [0.70, 0.15, 0.15]
+  hu_clip: [-100.0, 300.0]
+  norm_mode: minmax       # minmax | zscore
+  roi_margin: [20, 20]    # in-plane voxels added to GT liver bbox
+  roi_mode: gt_liver      # gt_liver (documented oracle ROI) | auto
+  image_size: [256, 256]  # H, W after ROI crop & resize
+  resample_mode: bilinear # image; label always nearest
+  tumor_slice_oversample: 0.5   # fraction of each epoch sampled from tumor-positive slices
+  augmentation:
+    enabled: true
+    hflip: 0.5
+    vflip: 0.5
+    rot90: 0.5
+    brightness: 0.10
+    contrast: 0.10
+    noise_std: 0.02
+    blur_prob: 0.10
+# ------ training ------
+train:
+  epochs: 30
+  batches_per_epoch: 250
+  batch_size: 8
+  num_workers: 0
+  lr: 0.001
+  weight_decay: 0.0001
+  optimizer: adamw
+  scheduler: cosine
+  amp: true
+  grad_clip: 1.0
+  val_every: 1
+  early_stop_patience: 10
+  monitor: tumor_dice
+  log_dir: results/logs
+  ckpt_dir: checkpoints
+  tensorboard: false
+# ------ evaluation ------
+eval:
+  batch_size: 8
+  hd95_enabled: true
+  save_masks: true
+  lesion_match_centroid_mm: 12.0
+  small_lesion_volume_cm3: 1.0
+# ------ robustness ------
+robustness:
+  noise_std: 0.03
+  contrast_scale: 0.80
+  blur_sigma: 1.0

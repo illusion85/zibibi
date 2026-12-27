@@ -1,0 +1,16 @@
+{
+  "type": "course",
+  "title": "面向肝肿瘤精准手术导航的边界感知与类别不平衡优化CT影像分割方法研究",
+  "title_en": "Boundary-Aware and Class-Imbalance-Optimized CT Image Segmentation for Liver Tumor Precision Surgical Navigation",
+  "school": "________大学",
+  "label": "课程论文",
+  "info": [
+    ["学生姓名", ""],
+    ["学号", ""],
+    ["学院", ""],
+    ["专业", ""],
+    ["课程名称", "模式识别与机器学习"],
+    ["任课教师", ""]
+  ],
+  "date": "2026 年 1 月"
+}

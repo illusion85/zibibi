@@ -1,0 +1,40 @@
+# DocRobust 计算资源偏离声明（总控要求逐条记录）
+# 依据：configs/base.yaml 的 80 epoch / 全量训练协议在单卡 RTX 4060 Laptop 8GB 上不可行
+
+reason: |
+  实测 5% 子集（784 图）训练 100 秒/epoch；外推全量 15698 图约 33 分钟/epoch，
+  80 epoch 约 44 小时/模型（YOLOv8n-seg），5 个模型横评 + 消融 + 跨域实验在课程周期内不可完成。
+
+approved_budget: "20% 子集 + 20 epoch（用户于 2026-12-23 确认）"
+
+overrides:
+  - field: train_subset
+    base: 15698 张训练图（100%）
+    actual: 3139 张训练图（20%，按 seed=42 从文档级划分后的 train 中随机抽样）
+    impact: 绝对 mAP 偏低、少样本类别方差增大；所有模型与消融在同一子集上比较，公平性保持
+  - field: epochs
+    base: 80
+    actual: 20
+    impact: 收敛可能不充分，使用早停 patience=10 记录实际停止轮次
+  - field: grad_accum
+    base: 8（有效 batch=8）
+    actual: 1（ultralytics batch=1，未启用梯度累积）
+    impact: 有效 batch 更小，梯度噪声更大；所有 YOLO 系列实验保持一致
+
+unchanged_protocol:
+  - seed: 42
+  - imgsz: 800
+  - optimizer: AdamW
+  - lr: 0.0001
+  - lr_schedule: cosine
+  - warmup_epochs: 2
+  - weight_decay: 0.0001
+  - amp: true
+  - horizontal_flip: false
+  - vertical_flip: false
+  - split_strategy: document_level
+  - val_split: 20% 子集（887 图，仅用于训练过程监控；正式 DR-Bench 评测使用完整 val 4436 图）
+
+scope_of_conclusions: |
+  模型横评与创新模块消融结论限定于「20% 子集 × 20 epoch」预算下的相对比较；
+  报告不得将绝对 mAP 与 RoDLA 原文全量基准直接数值对标。

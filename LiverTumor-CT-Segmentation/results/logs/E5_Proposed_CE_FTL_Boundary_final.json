@@ -1,0 +1,576 @@
+{
+  "history": {
+    "experiment": "E5",
+    "tag": "E5_Proposed_CE_FTL_Boundary",
+    "seed": 2024,
+    "n_params": 1943492,
+    "device": "cuda",
+    "epochs": [
+      {
+        "epoch": 1,
+        "train_loss": 0.5386169501543046,
+        "lr": 0.0009972636867364526,
+        "epoch_sec": 15.328496999998606,
+        "val_tumor_dice": 0.1758528011752568,
+        "val_tumor_dice_micro": 0.7024722133990957,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.37143425303697586,
+        "lr": 0.000989084726566536,
+        "epoch_sec": 13.96289009999964,
+        "val_tumor_dice": 0.06531633466746921,
+        "val_tumor_dice_micro": 0.19387602567906662,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.316718434214592,
+        "lr": 0.0009755527298894295,
+        "epoch_sec": 15.874891799998295,
+        "val_tumor_dice": 0.11292551356085212,
+        "val_tumor_dice_micro": 0.5190828867298803,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.3005885640978813,
+        "lr": 0.0009568159560924792,
+        "epoch_sec": 16.332947799997783,
+        "val_tumor_dice": 0.1739845598790265,
+        "val_tumor_dice_micro": 0.8012057723967535,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.27788099336624145,
+        "lr": 0.0009330796891903274,
+        "epoch_sec": 16.5000020999978,
+        "val_tumor_dice": 0.17478765919558611,
+        "val_tumor_dice_micro": 0.7337256872071606,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.2488320986032486,
+        "lr": 0.0009046039886902865,
+        "epoch_sec": 16.005767599999672,
+        "val_tumor_dice": 0.2890064565090044,
+        "val_tumor_dice_micro": 0.876285518548267,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.24295142489671706,
+        "lr": 0.0008717008403259585,
+        "epoch_sec": 15.96483630000148,
+        "val_tumor_dice": 0.32827134651918755,
+        "val_tumor_dice_micro": 0.8829558720802795,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.235995940387249,
+        "lr": 0.0008347307378762498,
+        "epoch_sec": 16.04777390000163,
+        "val_tumor_dice": 0.2609409607441658,
+        "val_tumor_dice_micro": 0.8695922445539063,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.23179447233676911,
+        "lr": 0.0007940987335200904,
+        "epoch_sec": 16.00163859999884,
+        "val_tumor_dice": 0.32470282281317103,
+        "val_tumor_dice_micro": 0.890084938188546,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.21657086884975432,
+        "lr": 0.00075025,
+        "epoch_sec": 16.396254499999486,
+        "val_tumor_dice": 0.2906695953036068,
+        "val_tumor_dice_micro": 0.8770113717159952,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.21469906115531923,
+        "lr": 0.0007036649532163624,
+        "epoch_sec": 16.687456399999064,
+        "val_tumor_dice": 0.3284513089093935,
+        "val_tumor_dice_micro": 0.8893246142666641,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.20433456763625146,
+        "lr": 0.0006548539886902864,
+        "epoch_sec": 16.36107649999758,
+        "val_tumor_dice": 0.3172025832285529,
+        "val_tumor_dice_micro": 0.8813732696485349,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 13,
+        "train_loss": 0.19936251682043077,
+        "lr": 0.0006043518895634709,
+        "epoch_sec": 16.33542039999884,
+        "val_tumor_dice": 0.33173368579050705,
+        "val_tumor_dice_micro": 0.8972294746263276,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 14,
+        "train_loss": 0.19425238874554634,
+        "lr": 0.0005527119674021931,
+        "epoch_sec": 16.376712099998258,
+        "val_tumor_dice": 0.36509649352794005,
+        "val_tumor_dice_micro": 0.9095345919584754,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 15,
+        "train_loss": 0.17825963321328164,
+        "lr": 0.0005005000000000002,
+        "epoch_sec": 16.133742899997742,
+        "val_tumor_dice": 0.3799294052821162,
+        "val_tumor_dice_micro": 0.9105080244428188,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 16,
+        "train_loss": 0.18066864702105523,
+        "lr": 0.00044828803259780724,
+        "epoch_sec": 16.2487844999996,
+        "val_tumor_dice": 0.35948508130590084,
+        "val_tumor_dice_micro": 0.8996364195942966,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 17,
+        "train_loss": 0.17900200045108794,
+        "lr": 0.0003966481104365292,
+        "epoch_sec": 16.635184200000367,
+        "val_tumor_dice": 0.2547077435359728,
+        "val_tumor_dice_micro": 0.8379954159551075,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 18,
+        "train_loss": 0.17808352017402648,
+        "lr": 0.00034614601130971383,
+        "epoch_sec": 14.090763299998798,
+        "val_tumor_dice": 0.38202035104017634,
+        "val_tumor_dice_micro": 0.9118052247951646,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 19,
+        "train_loss": 0.17331073218584062,
+        "lr": 0.00029733504678363786,
+        "epoch_sec": 13.9808875000017,
+        "val_tumor_dice": 0.3961967268565185,
+        "val_tumor_dice_micro": 0.9251259918505902,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 20,
+        "train_loss": 0.16576152268052102,
+        "lr": 0.00025075000000000016,
+        "epoch_sec": 13.961783900002047,
+        "val_tumor_dice": 0.4002623060581556,
+        "val_tumor_dice_micro": 0.9207809132905843,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 21,
+        "train_loss": 0.16754842445254325,
+        "lr": 0.00020690126647990976,
+        "epoch_sec": 13.868589199999406,
+        "val_tumor_dice": 0.2816983189502785,
+        "val_tumor_dice_micro": 0.8557186241630138,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 22,
+        "train_loss": 0.1588760774731636,
+        "lr": 0.0001662692621237505,
+        "epoch_sec": 14.118384199999127,
+        "val_tumor_dice": 0.45209910517502794,
+        "val_tumor_dice_micro": 0.9206424823131582,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 23,
+        "train_loss": 0.15740003529191018,
+        "lr": 0.00012929915967404166,
+        "epoch_sec": 15.232258000000002,
+        "val_tumor_dice": 0.4475843052415864,
+        "val_tumor_dice_micro": 0.9261792855535085,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 24,
+        "train_loss": 0.14983847236633302,
+        "lr": 9.639601130971383e-05,
+        "epoch_sec": 17.942716099998506,
+        "val_tumor_dice": 0.4107776703203242,
+        "val_tumor_dice_micro": 0.9224693447335479,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 25,
+        "train_loss": 0.15074650114774704,
+        "lr": 6.792031080967288e-05,
+        "epoch_sec": 17.91485610000018,
+        "val_tumor_dice": 0.41804441863815106,
+        "val_tumor_dice_micro": 0.9232626305700617,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 26,
+        "train_loss": 0.15222483643889428,
+        "lr": 4.418404390752082e-05,
+        "epoch_sec": 17.917013700000098,
+        "val_tumor_dice": 0.44197456974710786,
+        "val_tumor_dice_micro": 0.9261308207995428,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 27,
+        "train_loss": 0.15011210072040557,
+        "lr": 2.5447270110570814e-05,
+        "epoch_sec": 19.5133507999999,
+        "val_tumor_dice": 0.4392616812750102,
+        "val_tumor_dice_micro": 0.9265082756918747,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 28,
+        "train_loss": 0.15247349804639818,
+        "lr": 1.1915273433464061e-05,
+        "epoch_sec": 19.80734289999964,
+        "val_tumor_dice": 0.42214443855639733,
+        "val_tumor_dice_micro": 0.9247442187459682,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 29,
+        "train_loss": 0.14547764679789543,
+        "lr": 3.736313263547436e-06,
+        "epoch_sec": 19.266256099999737,
+        "val_tumor_dice": 0.41638303570181306,
+        "val_tumor_dice_micro": 0.923939948635363,
+        "val_n_slices": 1200
+      },
+      {
+        "epoch": 30,
+        "train_loss": 0.14900431552529336,
+        "lr": 1e-06,
+        "epoch_sec": 18.981155699999363,
+        "val_tumor_dice": 0.42835032108546095,
+        "val_tumor_dice_micro": 0.9251426366092004,
+        "val_n_slices": 1200
+      }
+    ],
+    "best_val_tumor_dice": 0.45209910517502794,
+    "best_epoch": 22,
+    "total_train_sec": 490.02504540000155,
+    "peak_gpu_mem_mb": 444.6123046875
+  },
+  "val": {
+    "exp_tag": "E5_Proposed_CE_FTL_Boundary",
+    "split": "val",
+    "perturbation": "original",
+    "n_cases": 19,
+    "overlap": {
+      "liver_dice_mean": 0.92586355790936,
+      "liver_dice_std": 0.027341203486748587,
+      "liver_iou_mean": 0.8630811436981017,
+      "liver_iou_std": 0.046476256136198685,
+      "liver_precision_mean": 0.8893792350720242,
+      "liver_precision_std": 0.05153295728525383,
+      "liver_recall_mean": 0.96765334901711,
+      "liver_recall_std": 0.020834895887305756,
+      "liver_tp": 34322738.0,
+      "liver_fp": 4236820.0,
+      "liver_fn": 1099354.0,
+      "liver_micro_dice": 0.9278716546603111,
+      "liver_micro_iou": 0.8654483007501568,
+      "liver_micro_precision": 0.8901227031699896,
+      "liver_micro_recall": 0.9689641707214808,
+      "tumor_dice_mean": 0.3983740116482859,
+      "tumor_dice_std": 0.2932420427028575,
+      "tumor_iou_mean": 0.2895090817914352,
+      "tumor_iou_std": 0.23795345367389026,
+      "tumor_precision_mean": 0.37335325190942986,
+      "tumor_precision_std": 0.29985950564822417,
+      "tumor_recall_mean": 0.6035157941093613,
+      "tumor_recall_std": 0.3139107529640556,
+      "tumor_tp": 515592.0,
+      "tumor_fp": 465108.0,
+      "tumor_fn": 158901.0,
+      "tumor_micro_dice": 0.6229992514468101,
+      "tumor_micro_iou": 0.4524320354229243,
+      "tumor_micro_precision": 0.5257387580299786,
+      "tumor_micro_recall": 0.7644141599690434,
+      "macro_dice_mean": 0.662118784778823,
+      "macro_dice_std": 0.14823107420795234,
+      "micro_dice_mean": 0.9193355560759823,
+      "micro_dice_std": 0.03135134596995067
+    },
+    "hd95_liver": {
+      "hd95_mean_mm": 32.91311187738244,
+      "hd95_std_mm": 26.886299494478333,
+      "hd95_median_mm": 25.031557782620048,
+      "hd95_n_valid": 19,
+      "hd95_n_nan": 0
+    },
+    "hd95_tumor": {
+      "hd95_mean_mm": 86.56732359893316,
+      "hd95_std_mm": 58.1993330801003,
+      "hd95_median_mm": 66.46049697611404,
+      "hd95_n_valid": 17,
+      "hd95_n_nan": 2
+    },
+    "lesions": {
+      "n_gt_lesions": 126,
+      "n_pred_lesions": 773,
+      "n_matched": 91,
+      "lesion_recall": 0.7222222222222222,
+      "lesion_precision": 0.11772315653298836,
+      "small_lesion_recall": 0.618421052631579,
+      "large_lesion_recall": 0.88,
+      "n_gt_small": 76,
+      "n_gt_large": 50,
+      "case_detection_rate": 1.0,
+      "lesion_small": {
+        "n": 47,
+        "dice": {
+          "mean": 0.3992917675826629,
+          "std": 0.22462882720392544,
+          "n": 47
+        },
+        "precision": {
+          "mean": 0.5809652296844948,
+          "std": 0.29084577840167053,
+          "n": 47
+        },
+        "recall": {
+          "mean": 0.42680583430939273,
+          "std": 0.32499545065725444,
+          "n": 47
+        },
+        "hd95_mm": {
+          "mean": 4.889378426200674,
+          "std": 3.1188869090855347,
+          "n": 47
+        }
+      },
+      "lesion_large": {
+        "n": 44,
+        "dice": {
+          "mean": 0.5945237120051292,
+          "std": 0.30685155912101064,
+          "n": 44
+        },
+        "precision": {
+          "mean": 0.7986628595562102,
+          "std": 0.12263608298976031,
+          "n": 44
+        },
+        "recall": {
+          "mean": 0.6183722035676058,
+          "std": 0.37691007193670656,
+          "n": 44
+        },
+        "hd95_mm": {
+          "mean": 7.308235240796626,
+          "std": 5.899307977653903,
+          "n": 44
+        }
+      },
+      "lesion_all": {
+        "n": 91,
+        "dice": {
+          "mean": 0.49368963081989936,
+          "std": 0.2835498654205383,
+          "n": 91
+        },
+        "precision": {
+          "mean": 0.6862256221499395,
+          "std": 0.24977553340996367,
+          "n": 91
+        },
+        "recall": {
+          "mean": 0.5194313315331441,
+          "std": 0.36211125354973045,
+          "n": 91
+        },
+        "hd95_mm": {
+          "mean": 6.058935567323991,
+          "std": 4.803823052864996,
+          "n": 91
+        }
+      }
+    },
+    "efficiency": {
+      "sec_per_slice_mean": 0.006200679653425297,
+      "sec_per_slice_std": 0.0013628130542961742,
+      "case_infer_sec_mean": 1.0322617368418785,
+      "case_infer_sec_std": 0.5382096177211029,
+      "peak_gpu_mem_mb": 444.6123046875,
+      "peak_gpu_mem_mean_mb": 444.6123046875
+    }
+  },
+  "test": {
+    "exp_tag": "E5_Proposed_CE_FTL_Boundary",
+    "split": "test",
+    "perturbation": "original",
+    "n_cases": 20,
+    "overlap": {
+      "liver_dice_mean": 0.9261854624835258,
+      "liver_dice_std": 0.04266224666210516,
+      "liver_iou_mean": 0.8652387422238347,
+      "liver_iou_std": 0.07208371087554345,
+      "liver_precision_mean": 0.8880045104210563,
+      "liver_precision_std": 0.07067094617817038,
+      "liver_recall_mean": 0.9709883489629931,
+      "liver_recall_std": 0.022696771462701843,
+      "liver_tp": 33948867.0,
+      "liver_fp": 4048791.0,
+      "liver_fn": 899234.0,
+      "liver_micro_dice": 0.9320753182076118,
+      "liver_micro_iou": 0.8727912502623603,
+      "liver_micro_precision": 0.893446301348362,
+      "liver_micro_recall": 0.9741956096832938,
+      "tumor_dice_mean": 0.3789961600280448,
+      "tumor_dice_std": 0.3369939299291443,
+      "tumor_iou_mean": 0.288142466890016,
+      "tumor_iou_std": 0.2773152451862939,
+      "tumor_precision_mean": 0.4017774527939918,
+      "tumor_precision_std": 0.36110168036375506,
+      "tumor_recall_mean": 0.4998176430745232,
+      "tumor_recall_std": 0.37102133360429446,
+      "tumor_tp": 639563.0,
+      "tumor_fp": 747826.0,
+      "tumor_fn": 734889.0,
+      "tumor_micro_dice": 0.46314251979024135,
+      "tumor_micro_iou": 0.3013568439195996,
+      "tumor_micro_precision": 0.4609831849611032,
+      "tumor_micro_recall": 0.46532217931219133,
+      "macro_dice_mean": 0.6525908112557853,
+      "macro_dice_std": 0.17157788772180835,
+      "micro_dice_mean": 0.9098464495539182,
+      "micro_dice_std": 0.06535080857630718
+    },
+    "hd95_liver": {
+      "hd95_mean_mm": 23.45463244611634,
+      "hd95_std_mm": 20.24571699271644,
+      "hd95_median_mm": 15.088080096197096,
+      "hd95_n_valid": 20,
+      "hd95_n_nan": 0
+    },
+    "hd95_tumor": {
+      "hd95_mean_mm": 77.4063347556665,
+      "hd95_std_mm": 61.94550892494118,
+      "hd95_median_mm": 63.46222442050759,
+      "hd95_n_valid": 18,
+      "hd95_n_nan": 2
+    },
+    "lesions": {
+      "n_gt_lesions": 103,
+      "n_pred_lesions": 642,
+      "n_matched": 65,
+      "lesion_recall": 0.6310679611650486,
+      "lesion_precision": 0.10124610591900311,
+      "small_lesion_recall": 0.5254237288135594,
+      "large_lesion_recall": 0.7727272727272727,
+      "n_gt_small": 59,
+      "n_gt_large": 44,
+      "case_detection_rate": 0.7777777777777778,
+      "lesion_small": {
+        "n": 31,
+        "dice": {
+          "mean": 0.37513139381874444,
+          "std": 0.27246416638885324,
+          "n": 31
+        },
+        "precision": {
+          "mean": 0.64245177593742,
+          "std": 0.2964666742075478,
+          "n": 31
+        },
+        "recall": {
+          "mean": 0.38536228396951006,
+          "std": 0.3409351842809776,
+          "n": 31
+        },
+        "hd95_mm": {
+          "mean": 4.8496085772888735,
+          "std": 3.630664750016545,
+          "n": 31
+        }
+      },
+      "lesion_large": {
+        "n": 34,
+        "dice": {
+          "mean": 0.6736785428538049,
+          "std": 0.22342227138972043,
+          "n": 34
+        },
+        "precision": {
+          "mean": 0.8008330323270563,
+          "std": 0.1105824856831474,
+          "n": 34
+        },
+        "recall": {
+          "mean": 0.6684257803442198,
+          "std": 0.282687071670222,
+          "n": 34
+        },
+        "hd95_mm": {
+          "mean": 9.030463653145794,
+          "std": 9.656066936857016,
+          "n": 34
+        }
+      },
+      "lesion_all": {
+        "n": 65,
+        "dice": {
+          "mean": 0.5312945179293914,
+          "std": 0.2883049398462276,
+          "n": 65
+        },
+        "precision": {
+          "mean": 0.7252973562027683,
+          "std": 0.2320786339610123,
+          "n": 65
+        },
+        "recall": {
+          "mean": 0.5334262666885891,
+          "std": 0.34057525141934897,
+          "n": 65
+        },
+        "hd95_mm": {
+          "mean": 7.036517386198649,
+          "std": 7.660569858013822,
+          "n": 65
+        }
+      }
+    },
+    "efficiency": {
+      "sec_per_slice_mean": 0.006847548383632922,
+      "sec_per_slice_std": 0.0016152777462030954,
+      "case_infer_sec_mean": 1.0468123249998826,
+      "case_infer_sec_std": 0.5892239915438655,
+      "peak_gpu_mem_mb": 444.6123046875,
+      "peak_gpu_mem_mean_mb": 444.6123046875
+    }
+  },
+  "n_params": 1943492
+}

@@ -1,0 +1,53 @@
+{
+  "per_case": [
+    {
+      "case_id": "liver_1",
+      "liver": {
+        "dice": 0.0,
+        "iou": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0.0,
+        "fp": 0.0,
+        "fn": 401083.0,
+        "both_empty": false
+      },
+      "tumor": {
+        "dice": 0.0,
+        "iou": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tp": 0.0,
+        "fp": 0.0,
+        "fn": 4469.0,
+        "both_empty": false
+      },
+      "macro_dice": 0.0,
+      "micro_dice": 0.0,
+      "hd95_liver_mm": NaN,
+      "hd95_tumor_mm": NaN,
+      "lesion_recall": 0.0,
+      "n_gt_lesions": 12,
+      "n_matched": 0,
+      "n_slices": 29,
+      "sec_per_slice": 0.011482879310341528,
+      "case_infer_sec": 0.337828200000331,
+      "tumor_volume_gt_cm3": 16.4268,
+      "has_tumor": true
+    }
+  ],
+  "per_case_lesions": [
+    {
+      "n_gt_lesions": 12,
+      "n_pred_lesions": 0,
+      "n_matched": 0,
+      "lesion_recall": 0.0,
+      "lesion_precision": NaN,
+      "n_gt_small": 6,
+      "n_gt_large": 6,
+      "n_matched_small": 0,
+      "n_matched_large": 0,
+      "per_lesion": []
+    }
+  ]
+}

@@ -1,0 +1,2912 @@
+{
+  "E1": {
+    "original": {
+      "exp_tag": "E1_UNet_CE_Dice",
+      "split": "test",
+      "perturbation": "original",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9402371005303989,
+        "liver_dice_std": 0.035780163273095196,
+        "liver_iou_mean": 0.8892004268793461,
+        "liver_iou_std": 0.06193303509418856,
+        "liver_precision_mean": 0.912424410946406,
+        "liver_precision_std": 0.06110641676444558,
+        "liver_recall_mean": 0.971976797567599,
+        "liver_recall_std": 0.017377539751934512,
+        "liver_tp": 33953741.0,
+        "liver_fp": 3123780.0,
+        "liver_fn": 894360.0,
+        "liver_micro_dice": 0.9441347896859341,
+        "liver_micro_iou": 0.8941811705351126,
+        "liver_micro_precision": 0.9157500308610168,
+        "liver_micro_recall": 0.9743354738325627,
+        "tumor_dice_mean": 0.3857491758188742,
+        "tumor_dice_std": 0.3498068303341007,
+        "tumor_iou_mean": 0.29959468109895093,
+        "tumor_iou_std": 0.2966789784488025,
+        "tumor_precision_mean": 0.4815057587211105,
+        "tumor_precision_std": 0.41136775936162284,
+        "tumor_recall_mean": 0.4892521718845672,
+        "tumor_recall_std": 0.33938949783633343,
+        "tumor_tp": 618298.0,
+        "tumor_fp": 402807.0,
+        "tumor_fn": 756154.0,
+        "tumor_micro_dice": 0.5162039559067056,
+        "tumor_micro_iou": 0.347894144860147,
+        "tumor_micro_precision": 0.6055185313949104,
+        "tumor_micro_recall": 0.4498505586226365,
+        "macro_dice_mean": 0.6629931381746366,
+        "macro_dice_std": 0.17652328981544665,
+        "micro_dice_mean": 0.9279546420154177,
+        "micro_dice_std": 0.04837944082606648
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 20.00975695382357,
+        "hd95_std_mm": 20.10177646518253,
+        "hd95_median_mm": 9.810985055857698,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 71.28172555986608,
+        "hd95_std_mm": 67.4540147700226,
+        "hd95_median_mm": 59.38955338953467,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 431,
+        "n_matched": 68,
+        "lesion_recall": 0.6601941747572816,
+        "lesion_precision": 0.15777262180974477,
+        "small_lesion_recall": 0.559322033898305,
+        "large_lesion_recall": 0.7954545454545454,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.8333333333333334,
+        "lesion_small": {
+          "n": 33,
+          "dice": {
+            "mean": 0.37553175477674683,
+            "std": 0.29811501081296016,
+            "n": 33
+          },
+          "precision": {
+            "mean": 0.7216917570206813,
+            "std": 0.34186449879526337,
+            "n": 33
+          },
+          "recall": {
+            "mean": 0.3211377872614281,
+            "std": 0.30548242036411577,
+            "n": 33
+          },
+          "hd95_mm": {
+            "mean": 4.728319593386902,
+            "std": 3.465088312992795,
+            "n": 33
+          }
+        },
+        "lesion_large": {
+          "n": 35,
+          "dice": {
+            "mean": 0.6498486760340486,
+            "std": 0.259038369332087,
+            "n": 35
+          },
+          "precision": {
+            "mean": 0.8831803340391636,
+            "std": 0.09283707900913624,
+            "n": 35
+          },
+          "recall": {
+            "mean": 0.5995320746212931,
+            "std": 0.30220929552893505,
+            "n": 35
+          },
+          "hd95_mm": {
+            "mean": 8.261520242541241,
+            "std": 8.303388041026324,
+            "n": 35
+          }
+        },
+        "lesion_all": {
+          "n": 68,
+          "dice": {
+            "mean": 0.5167242877768287,
+            "std": 0.3091512514867563,
+            "n": 68
+          },
+          "precision": {
+            "mean": 0.8048108775449001,
+            "std": 0.2584647944408178,
+            "n": 68
+          },
+          "recall": {
+            "mean": 0.4644289645790056,
+            "std": 0.33251366410256417,
+            "n": 68
+          },
+          "hd95_mm": {
+            "mean": 6.546878751039872,
+            "std": 6.624724629876571,
+            "n": 68
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.006052260142555306,
+        "sec_per_slice_std": 0.0014074113997553591,
+        "case_infer_sec_mean": 0.9085612600003514,
+        "case_infer_sec_std": 0.487825930138909,
+        "peak_gpu_mem_mb": 92.15380859375,
+        "peak_gpu_mem_mean_mb": 90.55380859375
+      }
+    },
+    "gaussian_noise": {
+      "exp_tag": "E1_UNet_CE_Dice",
+      "split": "test",
+      "perturbation": "gaussian_noise",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9397301528245044,
+        "liver_dice_std": 0.03483466036419753,
+        "liver_iou_mean": 0.8881992381654307,
+        "liver_iou_std": 0.060473372501685115,
+        "liver_precision_mean": 0.9124850840157588,
+        "liver_precision_std": 0.060036125414759584,
+        "liver_recall_mean": 0.9708142808668475,
+        "liver_recall_std": 0.017382093974384154,
+        "liver_tp": 33900022.0,
+        "liver_fp": 3076757.0,
+        "liver_fn": 948079.0,
+        "liver_micro_dice": 0.9439632060645281,
+        "liver_micro_iou": 0.8938734061970647,
+        "liver_micro_precision": 0.9167921846302514,
+        "liver_micro_recall": 0.9727939551139386,
+        "tumor_dice_mean": 0.3828787254319908,
+        "tumor_dice_std": 0.35360344591160237,
+        "tumor_iou_mean": 0.29873756160207726,
+        "tumor_iou_std": 0.3004190424147055,
+        "tumor_precision_mean": 0.4524705631598314,
+        "tumor_precision_std": 0.3987034738347414,
+        "tumor_recall_mean": 0.5324662743304932,
+        "tumor_recall_std": 0.3374115738087184,
+        "tumor_tp": 646941.0,
+        "tumor_fp": 589842.0,
+        "tumor_fn": 727511.0,
+        "tumor_micro_dice": 0.495505766428529,
+        "tumor_micro_iou": 0.32935039255834414,
+        "tumor_micro_precision": 0.5230836775731879,
+        "tumor_micro_recall": 0.470690136869094,
+        "macro_dice_mean": 0.6613044391282477,
+        "macro_dice_std": 0.17958624787190555,
+        "micro_dice_mean": 0.9244383805429248,
+        "micro_dice_std": 0.053074046444602
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 21.294540191924114,
+        "hd95_std_mm": 21.053225936175934,
+        "hd95_median_mm": 9.875834700923637,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 74.86415359607564,
+        "hd95_std_mm": 66.60736349330298,
+        "hd95_median_mm": 62.112866074549515,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 561,
+        "n_matched": 71,
+        "lesion_recall": 0.6893203883495146,
+        "lesion_precision": 0.1265597147950089,
+        "small_lesion_recall": 0.5932203389830508,
+        "large_lesion_recall": 0.8181818181818182,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.8333333333333334,
+        "lesion_small": {
+          "n": 35,
+          "dice": {
+            "mean": 0.42846418528846536,
+            "std": 0.2666526840484404,
+            "n": 35
+          },
+          "precision": {
+            "mean": 0.7425245617791394,
+            "std": 0.2711186703258294,
+            "n": 35
+          },
+          "recall": {
+            "mean": 0.3878738892003373,
+            "std": 0.31022766116307293,
+            "n": 35
+          },
+          "hd95_mm": {
+            "mean": 3.928424848882285,
+            "std": 3.273589595658965,
+            "n": 35
+          }
+        },
+        "lesion_large": {
+          "n": 36,
+          "dice": {
+            "mean": 0.6552178944193849,
+            "std": 0.26421866654903003,
+            "n": 36
+          },
+          "precision": {
+            "mean": 0.8524575252570822,
+            "std": 0.11825162575251677,
+            "n": 36
+          },
+          "recall": {
+            "mean": 0.6237262591486876,
+            "std": 0.30351027135644526,
+            "n": 36
+          },
+          "hd95_mm": {
+            "mean": 9.395971189473421,
+            "std": 10.322837056417244,
+            "n": 36
+          }
+        },
+        "lesion_all": {
+          "n": 71,
+          "dice": {
+            "mean": 0.543437896960481,
+            "std": 0.2871883878819784,
+            "n": 71
+          },
+          "precision": {
+            "mean": 0.7982652193172514,
+            "std": 0.21391162156238405,
+            "n": 71
+          },
+          "recall": {
+            "mean": 0.5074610063572472,
+            "std": 0.32696700364476594,
+            "n": 71
+          },
+          "hd95_mm": {
+            "mean": 6.7007018666468054,
+            "std": 8.127998654632707,
+            "n": 71
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.006348061040351886,
+        "sec_per_slice_std": 0.00191942109319334,
+        "case_infer_sec_mean": 0.8905374600002688,
+        "case_infer_sec_std": 0.40809310614589017,
+        "peak_gpu_mem_mb": 92.15380859375,
+        "peak_gpu_mem_mean_mb": 92.15380859375
+      }
+    },
+    "contrast": {
+      "exp_tag": "E1_UNet_CE_Dice",
+      "split": "test",
+      "perturbation": "contrast",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9300652579645025,
+        "liver_dice_std": 0.040363001096059295,
+        "liver_iou_mean": 0.8717312035577958,
+        "liver_iou_std": 0.06862537520484557,
+        "liver_precision_mean": 0.8878231155720971,
+        "liver_precision_std": 0.0681712113187985,
+        "liver_recall_mean": 0.979416122521217,
+        "liver_recall_std": 0.01468190070364216,
+        "liver_tp": 34215688.0,
+        "liver_fp": 4145157.0,
+        "liver_fn": 632413.0,
+        "liver_micro_dice": 0.9347406258246089,
+        "liver_micro_iou": 0.8774770243614934,
+        "liver_micro_precision": 0.8919430215888101,
+        "liver_micro_recall": 0.9818522966287316,
+        "tumor_dice_mean": 0.35307895547831897,
+        "tumor_dice_std": 0.3362590533329003,
+        "tumor_iou_mean": 0.26805014789687553,
+        "tumor_iou_std": 0.27842304397354123,
+        "tumor_precision_mean": 0.38960906337378676,
+        "tumor_precision_std": 0.3906661866619616,
+        "tumor_recall_mean": 0.4690061480387461,
+        "tumor_recall_std": 0.3202082825294402,
+        "tumor_tp": 580464.0,
+        "tumor_fp": 450552.0,
+        "tumor_fn": 793988.0,
+        "tumor_micro_dice": 0.48262042978746755,
+        "tumor_micro_iou": 0.31806176863173996,
+        "tumor_micro_precision": 0.563001932074769,
+        "tumor_micro_recall": 0.4223239516549141,
+        "macro_dice_mean": 0.6415721067214106,
+        "macro_dice_std": 0.17043898593112305,
+        "micro_dice_mean": 0.9166518358155132,
+        "micro_dice_std": 0.05246994086166041
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 25.24029406276796,
+        "hd95_std_mm": 20.741057632999784,
+        "hd95_median_mm": 16.95080816074632,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 86.97656552115582,
+        "hd95_std_mm": 71.12181247726139,
+        "hd95_median_mm": 79.0778032755072,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 484,
+        "n_matched": 62,
+        "lesion_recall": 0.6019417475728155,
+        "lesion_precision": 0.128099173553719,
+        "small_lesion_recall": 0.4576271186440678,
+        "large_lesion_recall": 0.7954545454545454,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.7777777777777778,
+        "lesion_small": {
+          "n": 27,
+          "dice": {
+            "mean": 0.4658415120250111,
+            "std": 0.26545436364462077,
+            "n": 27
+          },
+          "precision": {
+            "mean": 0.8356504952781658,
+            "std": 0.2637561718350679,
+            "n": 27
+          },
+          "recall": {
+            "mean": 0.38103304901539226,
+            "std": 0.27783094221554294,
+            "n": 27
+          },
+          "hd95_mm": {
+            "mean": 4.164231478926911,
+            "std": 3.710890265036659,
+            "n": 27
+          }
+        },
+        "lesion_large": {
+          "n": 35,
+          "dice": {
+            "mean": 0.6053553494617507,
+            "std": 0.2914425005174534,
+            "n": 35
+          },
+          "precision": {
+            "mean": 0.8769277508434119,
+            "std": 0.10745313056459843,
+            "n": 35
+          },
+          "recall": {
+            "mean": 0.5630044213127802,
+            "std": 0.3295772147109511,
+            "n": 35
+          },
+          "hd95_mm": {
+            "mean": 9.569012783025173,
+            "std": 9.285391130935883,
+            "n": 35
+          }
+        },
+        "lesion_all": {
+          "n": 62,
+          "dice": {
+            "mean": 0.5445993234812352,
+            "std": 0.2867770047573336,
+            "n": 62
+          },
+          "precision": {
+            "mean": 0.8589521718069341,
+            "std": 0.19108360635899058,
+            "n": 62
+          },
+          "recall": {
+            "mean": 0.48375882369940165,
+            "std": 0.31893199527987437,
+            "n": 62
+          },
+          "hd95_mm": {
+            "mean": 7.21531769898238,
+            "std": 7.82462404637307,
+            "n": 62
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.006189671825019125,
+        "sec_per_slice_std": 0.001270671401427878,
+        "case_infer_sec_mean": 0.9386534449993633,
+        "case_infer_sec_std": 0.4864647777601846,
+        "peak_gpu_mem_mb": 92.15380859375,
+        "peak_gpu_mem_mean_mb": 92.15380859375
+      }
+    },
+    "blur": {
+      "exp_tag": "E1_UNet_CE_Dice",
+      "split": "test",
+      "perturbation": "blur",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9389279941987072,
+        "liver_dice_std": 0.0345390231133609,
+        "liver_iou_mean": 0.8867396112324508,
+        "liver_iou_std": 0.05995026859378174,
+        "liver_precision_mean": 0.9099481466858228,
+        "liver_precision_std": 0.05930812600230256,
+        "liver_recall_mean": 0.9718964990561798,
+        "liver_recall_std": 0.01693291100774216,
+        "liver_tp": 33965912.0,
+        "liver_fp": 3254331.0,
+        "liver_fn": 882189.0,
+        "liver_micro_dice": 0.942602816015864,
+        "liver_micro_iou": 0.8914368510650449,
+        "liver_micro_precision": 0.9125655627772231,
+        "liver_micro_recall": 0.9746847324621792,
+        "tumor_dice_mean": 0.367698382705281,
+        "tumor_dice_std": 0.3346937647363516,
+        "tumor_iou_mean": 0.27883487226478987,
+        "tumor_iou_std": 0.27717568320866365,
+        "tumor_precision_mean": 0.4121563991391599,
+        "tumor_precision_std": 0.39806156808178633,
+        "tumor_recall_mean": 0.4798360367089929,
+        "tumor_recall_std": 0.3223288955132441,
+        "tumor_tp": 611640.0,
+        "tumor_fp": 480375.0,
+        "tumor_fn": 762812.0,
+        "tumor_micro_dice": 0.49596447063755567,
+        "tumor_micro_iou": 0.32975582089326927,
+        "tumor_micro_precision": 0.5601021963984011,
+        "tumor_micro_recall": 0.44500644620546953,
+        "macro_dice_mean": 0.6533131884519943,
+        "macro_dice_std": 0.1705241894593218,
+        "micro_dice_mean": 0.9251758846015662,
+        "micro_dice_std": 0.04929653610968841
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 20.567441819715036,
+        "hd95_std_mm": 20.454612661165427,
+        "hd95_median_mm": 8.902476069250575,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 74.80222914273114,
+        "hd95_std_mm": 65.55159054241491,
+        "hd95_median_mm": 62.00573514820272,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 396,
+        "n_matched": 67,
+        "lesion_recall": 0.6504854368932039,
+        "lesion_precision": 0.1691919191919192,
+        "small_lesion_recall": 0.5084745762711864,
+        "large_lesion_recall": 0.8409090909090909,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.8333333333333334,
+        "lesion_small": {
+          "n": 30,
+          "dice": {
+            "mean": 0.4267753550431438,
+            "std": 0.26000645151712826,
+            "n": 30
+          },
+          "precision": {
+            "mean": 0.8036437862613065,
+            "std": 0.2860780413524094,
+            "n": 30
+          },
+          "recall": {
+            "mean": 0.34364123432172383,
+            "std": 0.2660888649387454,
+            "n": 30
+          },
+          "hd95_mm": {
+            "mean": 4.2604467601369675,
+            "std": 3.690463137714809,
+            "n": 30
+          }
+        },
+        "lesion_large": {
+          "n": 37,
+          "dice": {
+            "mean": 0.6520829911680223,
+            "std": 0.22801556381465815,
+            "n": 37
+          },
+          "precision": {
+            "mean": 0.8566576578729145,
+            "std": 0.12536635861047093,
+            "n": 37
+          },
+          "recall": {
+            "mean": 0.6036359303422614,
+            "std": 0.28632124766162137,
+            "n": 37
+          },
+          "hd95_mm": {
+            "mean": 8.674212051835278,
+            "std": 7.4261614997599406,
+            "n": 37
+          }
+        },
+        "lesion_all": {
+          "n": 67,
+          "dice": {
+            "mean": 0.5511989749927035,
+            "std": 0.26609364223940074,
+            "n": 67
+          },
+          "precision": {
+            "mean": 0.8329201034199557,
+            "std": 0.2126934881507768,
+            "n": 67
+          },
+          "recall": {
+            "mean": 0.4872203948106776,
+            "std": 0.30462258541398557,
+            "n": 67
+          },
+          "hd95_mm": {
+            "mean": 6.697899234656929,
+            "std": 6.399620972747479,
+            "n": 67
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.005610230165878681,
+        "sec_per_slice_std": 0.001295914263503974,
+        "case_infer_sec_mean": 0.7936014999995677,
+        "case_infer_sec_std": 0.31725903761855007,
+        "peak_gpu_mem_mb": 92.15380859375,
+        "peak_gpu_mem_mean_mb": 92.15380859375
+      }
+    }
+  },
+  "E2": {
+    "original": {
+      "exp_tag": "E2_AttentionUNet_CE_Dice",
+      "split": "test",
+      "perturbation": "original",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9462150599780955,
+        "liver_dice_std": 0.028266264038602898,
+        "liver_iou_mean": 0.8991892143161552,
+        "liver_iou_std": 0.04979921529080926,
+        "liver_precision_mean": 0.927966542236262,
+        "liver_precision_std": 0.04953538993479925,
+        "liver_recall_mean": 0.9667934474570593,
+        "liver_recall_std": 0.01984801457899583,
+        "liver_tp": 33800765.0,
+        "liver_fp": 2586586.0,
+        "liver_fn": 1047336.0,
+        "liver_micro_dice": 0.9489871700399963,
+        "liver_micro_iou": 0.9029263420848156,
+        "liver_micro_precision": 0.928915243101923,
+        "liver_micro_recall": 0.9699456793929747,
+        "tumor_dice_mean": 0.39914409098450754,
+        "tumor_dice_std": 0.34622790818846017,
+        "tumor_iou_mean": 0.30891060859631836,
+        "tumor_iou_std": 0.29291602620756585,
+        "tumor_precision_mean": 0.42798378714301244,
+        "tumor_precision_std": 0.3675031190313201,
+        "tumor_recall_mean": 0.5110595041243107,
+        "tumor_recall_std": 0.3665287793486668,
+        "tumor_tp": 634389.0,
+        "tumor_fp": 332361.0,
+        "tumor_fn": 740063.0,
+        "tumor_micro_dice": 0.5419344422224139,
+        "tumor_micro_iou": 0.3716804359938669,
+        "tumor_micro_precision": 0.6562079131109387,
+        "tumor_micro_recall": 0.46155776993303516,
+        "macro_dice_mean": 0.6726795754813015,
+        "macro_dice_std": 0.17609425502356038,
+        "micro_dice_mean": 0.9357669009931552,
+        "micro_dice_std": 0.0406517124357684
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 12.057765511701533,
+        "hd95_std_mm": 17.463036373487565,
+        "hd95_median_mm": 3.6548809778936793,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 73.47666868866783,
+        "hd95_std_mm": 58.96345754310271,
+        "hd95_median_mm": 57.5006888811472,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 624,
+        "n_matched": 74,
+        "lesion_recall": 0.7184466019417476,
+        "lesion_precision": 0.11858974358974358,
+        "small_lesion_recall": 0.6101694915254238,
+        "large_lesion_recall": 0.8636363636363636,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.8333333333333334,
+        "lesion_small": {
+          "n": 36,
+          "dice": {
+            "mean": 0.39225179903576424,
+            "std": 0.2857022412381221,
+            "n": 36
+          },
+          "precision": {
+            "mean": 0.7461483061209804,
+            "std": 0.2628502219264386,
+            "n": 36
+          },
+          "recall": {
+            "mean": 0.3757837099424788,
+            "std": 0.33564661328735745,
+            "n": 36
+          },
+          "hd95_mm": {
+            "mean": 4.335504918950737,
+            "std": 3.148900020015858,
+            "n": 36
+          }
+        },
+        "lesion_large": {
+          "n": 38,
+          "dice": {
+            "mean": 0.6575448254067361,
+            "std": 0.26940433618129067,
+            "n": 38
+          },
+          "precision": {
+            "mean": 0.8308736459440513,
+            "std": 0.1287694651598785,
+            "n": 38
+          },
+          "recall": {
+            "mean": 0.6506954409216684,
+            "std": 0.31192178950252186,
+            "n": 38
+          },
+          "hd95_mm": {
+            "mean": 10.069639295311346,
+            "std": 11.288842973738099,
+            "n": 38
+          }
+        },
+        "lesion_all": {
+          "n": 74,
+          "dice": {
+            "mean": 0.5284833531181553,
+            "std": 0.3061783852745025,
+            "n": 74
+          },
+          "precision": {
+            "mean": 0.789655913057152,
+            "std": 0.20820102692886236,
+            "n": 74
+          },
+          "recall": {
+            "mean": 0.5169545988236844,
+            "std": 0.34995339065575837,
+            "n": 74
+          },
+          "hd95_mm": {
+            "mean": 7.280060409514292,
+            "std": 8.813199366321722,
+            "n": 74
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.008152508411403848,
+        "sec_per_slice_std": 0.001619762438811558,
+        "case_infer_sec_mean": 1.2135941999998976,
+        "case_infer_sec_std": 0.6073001843798544,
+        "peak_gpu_mem_mb": 210.74267578125,
+        "peak_gpu_mem_mean_mb": 209.14267578125
+      }
+    },
+    "gaussian_noise": {
+      "exp_tag": "E2_AttentionUNet_CE_Dice",
+      "split": "test",
+      "perturbation": "gaussian_noise",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9464314043296096,
+        "liver_dice_std": 0.02759178588047364,
+        "liver_iou_mean": 0.8995204415023978,
+        "liver_iou_std": 0.048654060161194106,
+        "liver_precision_mean": 0.9301117004448438,
+        "liver_precision_std": 0.048488814435636664,
+        "liver_recall_mean": 0.9649029670945348,
+        "liver_recall_std": 0.02062064971240302,
+        "liver_tp": 33732994.0,
+        "liver_fp": 2514682.0,
+        "liver_fn": 1115107.0,
+        "liver_micro_dice": 0.9489450829125898,
+        "liver_micro_iou": 0.9028501436844252,
+        "liver_micro_precision": 0.9306250144147172,
+        "liver_micro_recall": 0.9680009249284488,
+        "tumor_dice_mean": 0.38553781801863124,
+        "tumor_dice_std": 0.3444834099753357,
+        "tumor_iou_mean": 0.2974233095938531,
+        "tumor_iou_std": 0.2918796964864572,
+        "tumor_precision_mean": 0.41601240811524953,
+        "tumor_precision_std": 0.35989151927099805,
+        "tumor_recall_mean": 0.5292391893627362,
+        "tumor_recall_std": 0.3641777612193895,
+        "tumor_tp": 652790.0,
+        "tumor_fp": 491486.0,
+        "tumor_fn": 721662.0,
+        "tumor_micro_dice": 0.5183489443878021,
+        "tumor_micro_iou": 0.34984549325861847,
+        "tumor_micro_precision": 0.570482995361259,
+        "tumor_micro_recall": 0.4749456510667524,
+        "macro_dice_mean": 0.6659846111741204,
+        "macro_dice_std": 0.17519484384256787,
+        "micro_dice_mean": 0.9331165568834816,
+        "micro_dice_std": 0.04420893175271508
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 12.523764032183655,
+        "hd95_std_mm": 17.1941021878685,
+        "hd95_median_mm": 3.864248649075138,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 72.8071024658222,
+        "hd95_std_mm": 54.36693870982105,
+        "hd95_median_mm": 58.80813683349108,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 676,
+        "n_matched": 73,
+        "lesion_recall": 0.7087378640776699,
+        "lesion_precision": 0.10798816568047337,
+        "small_lesion_recall": 0.6271186440677966,
+        "large_lesion_recall": 0.8181818181818182,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.8333333333333334,
+        "lesion_small": {
+          "n": 37,
+          "dice": {
+            "mean": 0.3941480267600833,
+            "std": 0.26981774415401616,
+            "n": 37
+          },
+          "precision": {
+            "mean": 0.6957648244694485,
+            "std": 0.2786673847954658,
+            "n": 37
+          },
+          "recall": {
+            "mean": 0.39301136291450317,
+            "std": 0.3453143443676063,
+            "n": 37
+          },
+          "hd95_mm": {
+            "mean": 4.39463838512795,
+            "std": 3.442893756935079,
+            "n": 37
+          }
+        },
+        "lesion_large": {
+          "n": 36,
+          "dice": {
+            "mean": 0.6655268914691105,
+            "std": 0.2592135877812203,
+            "n": 36
+          },
+          "precision": {
+            "mean": 0.8243640484406521,
+            "std": 0.12467044149638813,
+            "n": 36
+          },
+          "recall": {
+            "mean": 0.6618789056734953,
+            "std": 0.30859290602891587,
+            "n": 36
+          },
+          "hd95_mm": {
+            "mean": 9.059518856754677,
+            "std": 10.419806983841806,
+            "n": 36
+          }
+        },
+        "lesion_all": {
+          "n": 73,
+          "dice": {
+            "mean": 0.527978699767275,
+            "std": 0.2961878927204995,
+            "n": 73
+          },
+          "precision": {
+            "mean": 0.7591836198525078,
+            "std": 0.22488735032480686,
+            "n": 73
+          },
+          "recall": {
+            "mean": 0.5256035757819514,
+            "std": 0.35246725025669334,
+            "n": 73
+          },
+          "hd95_mm": {
+            "mean": 6.69512738483428,
+            "std": 8.013725701241171,
+            "n": 73
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.008168551812116107,
+        "sec_per_slice_std": 0.0018976780320459632,
+        "case_infer_sec_mean": 1.2375889850003658,
+        "case_infer_sec_std": 0.6882070785101704,
+        "peak_gpu_mem_mb": 210.74267578125,
+        "peak_gpu_mem_mean_mb": 210.74267578125
+      }
+    },
+    "contrast": {
+      "exp_tag": "E2_AttentionUNet_CE_Dice",
+      "split": "test",
+      "perturbation": "contrast",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9374827001073861,
+        "liver_dice_std": 0.033327759184682705,
+        "liver_iou_mean": 0.8840467869103701,
+        "liver_iou_std": 0.05788392065785633,
+        "liver_precision_mean": 0.904934669819297,
+        "liver_precision_std": 0.05654839537401268,
+        "liver_recall_mean": 0.9744211918091983,
+        "liver_recall_std": 0.018206631612709547,
+        "liver_tp": 34076578.0,
+        "liver_fp": 3470264.0,
+        "liver_fn": 771523.0,
+        "liver_micro_dice": 0.941407689208347,
+        "liver_micro_iou": 0.8893014615837601,
+        "liver_micro_precision": 0.9075750764871251,
+        "liver_micro_recall": 0.9778604004849504,
+        "tumor_dice_mean": 0.365803687047113,
+        "tumor_dice_std": 0.33026595581316825,
+        "tumor_iou_mean": 0.275700523631803,
+        "tumor_iou_std": 0.27205523382341007,
+        "tumor_precision_mean": 0.38546803301023036,
+        "tumor_precision_std": 0.3661195218313707,
+        "tumor_recall_mean": 0.5001797577272922,
+        "tumor_recall_std": 0.33919891557946424,
+        "tumor_tp": 605911.0,
+        "tumor_fp": 433779.0,
+        "tumor_fn": 768541.0,
+        "tumor_micro_dice": 0.5019679869701119,
+        "tumor_micro_iou": 0.3350849531945863,
+        "tumor_micro_precision": 0.5827804441708586,
+        "tumor_micro_recall": 0.4408382395311004,
+        "macro_dice_mean": 0.6516431935772494,
+        "macro_dice_std": 0.16816658866462292,
+        "micro_dice_mean": 0.9250468778093743,
+        "micro_dice_std": 0.04676560756335256
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 19.75930231675262,
+        "hd95_std_mm": 21.541941912537553,
+        "hd95_median_mm": 5.6248299800257335,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 76.16402389141597,
+        "hd95_std_mm": 58.83886604493185,
+        "hd95_median_mm": 67.38019574823521,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 746,
+        "n_matched": 68,
+        "lesion_recall": 0.6601941747572816,
+        "lesion_precision": 0.09115281501340483,
+        "small_lesion_recall": 0.559322033898305,
+        "large_lesion_recall": 0.7954545454545454,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.8333333333333334,
+        "lesion_small": {
+          "n": 33,
+          "dice": {
+            "mean": 0.4203995283241788,
+            "std": 0.2742952727706493,
+            "n": 33
+          },
+          "precision": {
+            "mean": 0.8015836202117407,
+            "std": 0.20760297774001696,
+            "n": 33
+          },
+          "recall": {
+            "mean": 0.3791088614760758,
+            "std": 0.31725787921383336,
+            "n": 33
+          },
+          "hd95_mm": {
+            "mean": 4.159595189504228,
+            "std": 3.227736834498729,
+            "n": 33
+          }
+        },
+        "lesion_large": {
+          "n": 35,
+          "dice": {
+            "mean": 0.6332753759523798,
+            "std": 0.2793356015777777,
+            "n": 35
+          },
+          "precision": {
+            "mean": 0.8594024679317102,
+            "std": 0.11049056328550767,
+            "n": 35
+          },
+          "recall": {
+            "mean": 0.6045431034006601,
+            "std": 0.32537136183760496,
+            "n": 35
+          },
+          "hd95_mm": {
+            "mean": 9.224292855080408,
+            "std": 10.642632511464187,
+            "n": 35
+          }
+        },
+        "lesion_all": {
+          "n": 68,
+          "dice": {
+            "mean": 0.5299679793092823,
+            "std": 0.2949901413149365,
+            "n": 68
+          },
+          "precision": {
+            "mean": 0.831343321244078,
+            "std": 0.16621455487104878,
+            "n": 68
+          },
+          "recall": {
+            "mean": 0.4951411918784354,
+            "std": 0.33864406008134323,
+            "n": 68
+          },
+          "hd95_mm": {
+            "mean": 6.766424870315497,
+            "std": 8.304026151007367,
+            "n": 68
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.00791824371981954,
+        "sec_per_slice_std": 0.0017927951967018274,
+        "case_infer_sec_mean": 1.1652351300008377,
+        "case_infer_sec_std": 0.5705057043594556,
+        "peak_gpu_mem_mb": 210.74267578125,
+        "peak_gpu_mem_mean_mb": 210.74267578125
+      }
+    },
+    "blur": {
+      "exp_tag": "E2_AttentionUNet_CE_Dice",
+      "split": "test",
+      "perturbation": "blur",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9443289721932271,
+        "liver_dice_std": 0.028749208275958626,
+        "liver_iou_mean": 0.8958384336447477,
+        "liver_iou_std": 0.050600344600327085,
+        "liver_precision_mean": 0.9235174861286402,
+        "liver_precision_std": 0.050399014303932135,
+        "liver_recall_mean": 0.9677195521624011,
+        "liver_recall_std": 0.018838235929663577,
+        "liver_tp": 33838700.0,
+        "liver_fp": 2759073.0,
+        "liver_fn": 1009401.0,
+        "liver_micro_dice": 0.9472541409459139,
+        "liver_micro_iou": 0.8997937467994803,
+        "liver_micro_precision": 0.924610904603403,
+        "liver_micro_recall": 0.9710342609486813,
+        "tumor_dice_mean": 0.37666313785231037,
+        "tumor_dice_std": 0.3411623195030362,
+        "tumor_iou_mean": 0.28879137284359296,
+        "tumor_iou_std": 0.2864638676427297,
+        "tumor_precision_mean": 0.4103232839393458,
+        "tumor_precision_std": 0.36645511767873573,
+        "tumor_recall_mean": 0.5218640816277303,
+        "tumor_recall_std": 0.3465590013412984,
+        "tumor_tp": 621339.0,
+        "tumor_fp": 408433.0,
+        "tumor_fn": 753113.0,
+        "tumor_micro_dice": 0.5168728038651973,
+        "tumor_micro_iou": 0.34850200657922414,
+        "tumor_micro_precision": 0.6033753102628543,
+        "tumor_micro_recall": 0.45206307677532576,
+        "macro_dice_mean": 0.6604960550227688,
+        "macro_dice_std": 0.17378541932758504,
+        "micro_dice_mean": 0.9321864531444085,
+        "micro_dice_std": 0.04239277578513573
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 13.800438591276741,
+        "hd95_std_mm": 17.88803745167485,
+        "hd95_median_mm": 4.266443084547271,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 72.65401724522702,
+        "hd95_std_mm": 56.52608832978682,
+        "hd95_median_mm": 59.558884155334724,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 567,
+        "n_matched": 66,
+        "lesion_recall": 0.6407766990291263,
+        "lesion_precision": 0.1164021164021164,
+        "small_lesion_recall": 0.5254237288135594,
+        "large_lesion_recall": 0.7954545454545454,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.8333333333333334,
+        "lesion_small": {
+          "n": 31,
+          "dice": {
+            "mean": 0.45553475138209876,
+            "std": 0.26198277222632105,
+            "n": 31
+          },
+          "precision": {
+            "mean": 0.7307660177829414,
+            "std": 0.25820733560385034,
+            "n": 31
+          },
+          "recall": {
+            "mean": 0.42600743310220013,
+            "std": 0.3013151496007401,
+            "n": 31
+          },
+          "hd95_mm": {
+            "mean": 4.590573927638729,
+            "std": 4.4322758234130015,
+            "n": 31
+          }
+        },
+        "lesion_large": {
+          "n": 35,
+          "dice": {
+            "mean": 0.6669640980711448,
+            "std": 0.2608025024247352,
+            "n": 35
+          },
+          "precision": {
+            "mean": 0.8425584464461,
+            "std": 0.10942895021038328,
+            "n": 35
+          },
+          "recall": {
+            "mean": 0.6446162465129862,
+            "std": 0.3042847167740001,
+            "n": 35
+          },
+          "hd95_mm": {
+            "mean": 9.170490447548099,
+            "std": 10.793773641954779,
+            "n": 35
+          }
+        },
+        "lesion_all": {
+          "n": 66,
+          "dice": {
+            "mean": 0.5676563746262899,
+            "std": 0.28028938824653415,
+            "n": 66
+          },
+          "precision": {
+            "mean": 0.7900498814679497,
+            "std": 0.20048873284469046,
+            "n": 66
+          },
+          "recall": {
+            "mean": 0.5419363493048898,
+            "std": 0.3200334734854742,
+            "n": 66
+          },
+          "hd95_mm": {
+            "mean": 7.0193175366815765,
+            "std": 8.678326214284706,
+            "n": 66
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.008041073173381479,
+        "sec_per_slice_std": 0.0017791719484342434,
+        "case_infer_sec_mean": 1.1852526149998084,
+        "case_infer_sec_std": 0.5728098181004867,
+        "peak_gpu_mem_mb": 210.74267578125,
+        "peak_gpu_mem_mean_mb": 210.74267578125
+      }
+    }
+  },
+  "E3": {
+    "original": {
+      "exp_tag": "E3_UNet_CE_FTL",
+      "split": "test",
+      "perturbation": "original",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9356193608932999,
+        "liver_dice_std": 0.03575064014750724,
+        "liver_iou_mean": 0.8809880433765228,
+        "liver_iou_std": 0.061481377088099406,
+        "liver_precision_mean": 0.9036796577676103,
+        "liver_precision_std": 0.05988926053062716,
+        "liver_recall_mean": 0.9721710412648674,
+        "liver_recall_std": 0.021235596194353324,
+        "liver_tp": 33981925.0,
+        "liver_fp": 3436453.0,
+        "liver_fn": 866176.0,
+        "liver_micro_dice": 0.9404616212172174,
+        "liver_micro_iou": 0.8876144933019201,
+        "liver_micro_precision": 0.908161358570914,
+        "liver_micro_recall": 0.9751442410018267,
+        "tumor_dice_mean": 0.3690709226136473,
+        "tumor_dice_std": 0.3467505502611595,
+        "tumor_iou_mean": 0.2845853113076533,
+        "tumor_iou_std": 0.290633539858517,
+        "tumor_precision_mean": 0.38772128821332386,
+        "tumor_precision_std": 0.37481304636709256,
+        "tumor_recall_mean": 0.5204673743654847,
+        "tumor_recall_std": 0.3627464042842503,
+        "tumor_tp": 640157.0,
+        "tumor_fp": 665016.0,
+        "tumor_fn": 734295.0,
+        "tumor_micro_dice": 0.47779596025563276,
+        "tumor_micro_iou": 0.3138843070840043,
+        "tumor_micro_precision": 0.4904767413975006,
+        "tumor_micro_recall": 0.4657543515524733,
+        "macro_dice_mean": 0.6523451417534736,
+        "macro_dice_std": 0.17755075774991802,
+        "micro_dice_mean": 0.9196116128818008,
+        "micro_dice_std": 0.05637166468963798
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 19.00238915329844,
+        "hd95_std_mm": 18.464185245827093,
+        "hd95_median_mm": 12.547284005048137,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 81.50583072646653,
+        "hd95_std_mm": 59.645230186554315,
+        "hd95_median_mm": 66.98037734730471,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 603,
+        "n_matched": 71,
+        "lesion_recall": 0.6893203883495146,
+        "lesion_precision": 0.11774461028192372,
+        "small_lesion_recall": 0.5932203389830508,
+        "large_lesion_recall": 0.8181818181818182,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.8333333333333334,
+        "lesion_small": {
+          "n": 35,
+          "dice": {
+            "mean": 0.3945330771426233,
+            "std": 0.2938365107327877,
+            "n": 35
+          },
+          "precision": {
+            "mean": 0.6842281639971876,
+            "std": 0.3125967003736759,
+            "n": 35
+          },
+          "recall": {
+            "mean": 0.3815131776154503,
+            "std": 0.31879765051119835,
+            "n": 35
+          },
+          "hd95_mm": {
+            "mean": 4.63008009920804,
+            "std": 3.4797215708665608,
+            "n": 35
+          }
+        },
+        "lesion_large": {
+          "n": 36,
+          "dice": {
+            "mean": 0.6499386469903871,
+            "std": 0.2645558942387065,
+            "n": 36
+          },
+          "precision": {
+            "mean": 0.8323635594095838,
+            "std": 0.11542875721719167,
+            "n": 36
+          },
+          "recall": {
+            "mean": 0.6399027328705343,
+            "std": 0.31787875195898646,
+            "n": 36
+          },
+          "hd95_mm": {
+            "mean": 9.22504329297067,
+            "std": 10.019359054320175,
+            "n": 36
+          }
+        },
+        "lesion_all": {
+          "n": 71,
+          "dice": {
+            "mean": 0.5240344928400811,
+            "std": 0.3057272027023222,
+            "n": 71
+          },
+          "precision": {
+            "mean": 0.7593390687133323,
+            "std": 0.24431043061660088,
+            "n": 71
+          },
+          "recall": {
+            "mean": 0.5125275999983099,
+            "std": 0.34178050813304045,
+            "n": 71
+          },
+          "hd95_mm": {
+            "mean": 6.959920591820079,
+            "std": 7.837588701822372,
+            "n": 71
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.0059374253157564744,
+        "sec_per_slice_std": 0.0015218410101733842,
+        "case_infer_sec_mean": 0.8179798249997475,
+        "case_infer_sec_std": 0.2866585938176837,
+        "peak_gpu_mem_mb": 210.74267578125,
+        "peak_gpu_mem_mean_mb": 210.74267578125
+      }
+    },
+    "gaussian_noise": {
+      "exp_tag": "E3_UNet_CE_FTL",
+      "split": "test",
+      "perturbation": "gaussian_noise",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9346191685180975,
+        "liver_dice_std": 0.03615870240305876,
+        "liver_iou_mean": 0.8792598355012389,
+        "liver_iou_std": 0.06195940597406745,
+        "liver_precision_mean": 0.9039284846431501,
+        "liver_precision_std": 0.06101409145293919,
+        "liver_recall_mean": 0.9698877694876231,
+        "liver_recall_std": 0.02249423695848425,
+        "liver_tp": 33893629.0,
+        "liver_fp": 3405559.0,
+        "liver_fn": 954472.0,
+        "liver_micro_dice": 0.9395676391943154,
+        "liver_micro_iou": 0.886023167456395,
+        "liver_micro_precision": 0.9086961625009102,
+        "liver_micro_recall": 0.9726105017888923,
+        "tumor_dice_mean": 0.36083647274504643,
+        "tumor_dice_std": 0.345477587058151,
+        "tumor_iou_mean": 0.2773559823280062,
+        "tumor_iou_std": 0.28788724031097856,
+        "tumor_precision_mean": 0.36487035075583085,
+        "tumor_precision_std": 0.3611540045475683,
+        "tumor_recall_mean": 0.5362073710315219,
+        "tumor_recall_std": 0.362607984987397,
+        "tumor_tp": 651808.0,
+        "tumor_fp": 862997.0,
+        "tumor_fn": 722644.0,
+        "tumor_micro_dice": 0.4511941997544697,
+        "tumor_micro_iou": 0.2913174780743606,
+        "tumor_micro_precision": 0.430291687708979,
+        "tumor_micro_recall": 0.47423118450116847,
+        "macro_dice_mean": 0.647727820631572,
+        "macro_dice_std": 0.1774739686571565,
+        "micro_dice_mean": 0.91565834215686,
+        "micro_dice_std": 0.06257692780948002
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 20.153571243410987,
+        "hd95_std_mm": 19.08392899185481,
+        "hd95_median_mm": 12.82786444507856,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 85.55637893595642,
+        "hd95_std_mm": 58.712111196433966,
+        "hd95_median_mm": 65.58013235472124,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 785,
+        "n_matched": 72,
+        "lesion_recall": 0.6990291262135923,
+        "lesion_precision": 0.09171974522292993,
+        "small_lesion_recall": 0.6101694915254238,
+        "large_lesion_recall": 0.8181818181818182,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.8888888888888888,
+        "lesion_small": {
+          "n": 36,
+          "dice": {
+            "mean": 0.39042722599760216,
+            "std": 0.272359959510603,
+            "n": 36
+          },
+          "precision": {
+            "mean": 0.6554971940708149,
+            "std": 0.29850442600654786,
+            "n": 36
+          },
+          "recall": {
+            "mean": 0.4078052714309242,
+            "std": 0.3382044180151361,
+            "n": 36
+          },
+          "hd95_mm": {
+            "mean": 4.851830824886097,
+            "std": 3.955716750163367,
+            "n": 36
+          }
+        },
+        "lesion_large": {
+          "n": 36,
+          "dice": {
+            "mean": 0.6456698879890216,
+            "std": 0.2605472448294733,
+            "n": 36
+          },
+          "precision": {
+            "mean": 0.8211484651916168,
+            "std": 0.12365339973655838,
+            "n": 36
+          },
+          "recall": {
+            "mean": 0.6459765652181305,
+            "std": 0.3232764710434417,
+            "n": 36
+          },
+          "hd95_mm": {
+            "mean": 8.734321910044947,
+            "std": 9.566025306229868,
+            "n": 36
+          }
+        },
+        "lesion_all": {
+          "n": 72,
+          "dice": {
+            "mean": 0.5180485569933118,
+            "std": 0.2941913528535042,
+            "n": 72
+          },
+          "precision": {
+            "mean": 0.7383228296312159,
+            "std": 0.2417003479356625,
+            "n": 72
+          },
+          "recall": {
+            "mean": 0.5268909183245273,
+            "std": 0.3496921553943972,
+            "n": 72
+          },
+          "hd95_mm": {
+            "mean": 6.793076367465521,
+            "std": 7.5262975553584806,
+            "n": 72
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.005789484025470162,
+        "sec_per_slice_std": 0.0013927280990911131,
+        "case_infer_sec_mean": 0.8448503300003722,
+        "case_infer_sec_std": 0.38383693607209224,
+        "peak_gpu_mem_mb": 210.74267578125,
+        "peak_gpu_mem_mean_mb": 210.74267578125
+      }
+    },
+    "contrast": {
+      "exp_tag": "E3_UNet_CE_FTL",
+      "split": "test",
+      "perturbation": "contrast",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9198022099956132,
+        "liver_dice_std": 0.045692415718550185,
+        "liver_iou_mean": 0.8545781690153064,
+        "liver_iou_std": 0.07632671444592944,
+        "liver_precision_mean": 0.8705265226910666,
+        "liver_precision_std": 0.07539078322695335,
+        "liver_recall_mean": 0.9787443503077382,
+        "liver_recall_std": 0.019403003590489104,
+        "liver_tp": 34208667.0,
+        "liver_fp": 4722285.0,
+        "liver_fn": 639434.0,
+        "liver_micro_dice": 0.927327354011985,
+        "liver_micro_iou": 0.8645017261140693,
+        "liver_micro_precision": 0.8787010140414753,
+        "liver_micro_recall": 0.981650822235622,
+        "tumor_dice_mean": 0.3458041806764564,
+        "tumor_dice_std": 0.3350477514896513,
+        "tumor_iou_mean": 0.2611225376493219,
+        "tumor_iou_std": 0.27209718164390206,
+        "tumor_precision_mean": 0.34568064318309283,
+        "tumor_precision_std": 0.35164007537191705,
+        "tumor_recall_mean": 0.5121056392904051,
+        "tumor_recall_std": 0.34173497921490603,
+        "tumor_tp": 627344.0,
+        "tumor_fp": 856534.0,
+        "tumor_fn": 747108.0,
+        "tumor_micro_dice": 0.4389584127794901,
+        "tumor_micro_iou": 0.2811958479345007,
+        "tumor_micro_precision": 0.4227733007700094,
+        "tumor_micro_recall": 0.4564320907532602,
+        "macro_dice_mean": 0.6328031953360349,
+        "macro_dice_std": 0.17355707493492875,
+        "micro_dice_mean": 0.9015624151654033,
+        "micro_dice_std": 0.06822153045951618
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 25.04756836629533,
+        "hd95_std_mm": 19.68140673347233,
+        "hd95_median_mm": 19.19188509065284,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 89.76716234222418,
+        "hd95_std_mm": 58.59021196970353,
+        "hd95_median_mm": 80.06064353296051,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 889,
+        "n_matched": 67,
+        "lesion_recall": 0.6504854368932039,
+        "lesion_precision": 0.07536557930258718,
+        "small_lesion_recall": 0.559322033898305,
+        "large_lesion_recall": 0.7727272727272727,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.7777777777777778,
+        "lesion_small": {
+          "n": 33,
+          "dice": {
+            "mean": 0.420648281747482,
+            "std": 0.27472153309721786,
+            "n": 33
+          },
+          "precision": {
+            "mean": 0.689430548183219,
+            "std": 0.3023319556794294,
+            "n": 33
+          },
+          "recall": {
+            "mean": 0.38929961457021994,
+            "std": 0.3018981853435484,
+            "n": 33
+          },
+          "hd95_mm": {
+            "mean": 4.452971366720433,
+            "std": 3.5248774758414623,
+            "n": 33
+          }
+        },
+        "lesion_large": {
+          "n": 34,
+          "dice": {
+            "mean": 0.6454328866054508,
+            "std": 0.2674306301495803,
+            "n": 34
+          },
+          "precision": {
+            "mean": 0.8192619055315333,
+            "std": 0.12672046960442485,
+            "n": 34
+          },
+          "recall": {
+            "mean": 0.6464236897788498,
+            "std": 0.3230786445334403,
+            "n": 34
+          },
+          "hd95_mm": {
+            "mean": 9.370950988087747,
+            "std": 9.933150718698704,
+            "n": 34
+          }
+        },
+        "lesion_all": {
+          "n": 67,
+          "dice": {
+            "mean": 0.5347180812276453,
+            "std": 0.291843425136177,
+            "n": 67
+          },
+          "precision": {
+            "mean": 0.7553151175838562,
+            "std": 0.23795665067976288,
+            "n": 67
+          },
+          "recall": {
+            "mean": 0.5197804885566888,
+            "std": 0.3363853478901347,
+            "n": 67
+          },
+          "hd95_mm": {
+            "mean": 6.948662517862055,
+            "std": 7.841858667652459,
+            "n": 67
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.0062545349091844326,
+        "sec_per_slice_std": 0.0014308055911801594,
+        "case_infer_sec_mean": 0.8960798600000999,
+        "case_infer_sec_std": 0.4079741400225122,
+        "peak_gpu_mem_mb": 210.74267578125,
+        "peak_gpu_mem_mean_mb": 210.74267578125
+      }
+    },
+    "blur": {
+      "exp_tag": "E3_UNet_CE_FTL",
+      "split": "test",
+      "perturbation": "blur",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9322720874575353,
+        "liver_dice_std": 0.03851325658258598,
+        "liver_iou_mean": 0.875388291462394,
+        "liver_iou_std": 0.0657488384237412,
+        "liver_precision_mean": 0.8980658309448779,
+        "liver_precision_std": 0.06539839676731361,
+        "liver_recall_mean": 0.9719532104132768,
+        "liver_recall_std": 0.020533726331549734,
+        "liver_tp": 33972279.0,
+        "liver_fp": 3588458.0,
+        "liver_fn": 875822.0,
+        "liver_micro_dice": 0.9383462002248952,
+        "liver_micro_iou": 0.883853286658673,
+        "liver_micro_precision": 0.9044625242577109,
+        "liver_micro_recall": 0.9748674396920509,
+        "tumor_dice_mean": 0.363901462563269,
+        "tumor_dice_std": 0.34468336273976435,
+        "tumor_iou_mean": 0.279355382522784,
+        "tumor_iou_std": 0.28628373745847085,
+        "tumor_precision_mean": 0.3803651651522236,
+        "tumor_precision_std": 0.3697097026547262,
+        "tumor_recall_mean": 0.5119985364149595,
+        "tumor_recall_std": 0.3511228560468853,
+        "tumor_tp": 638630.0,
+        "tumor_fp": 683247.0,
+        "tumor_fn": 735822.0,
+        "tumor_micro_dice": 0.47370332032923285,
+        "tumor_micro_iou": 0.310361233591502,
+        "tumor_micro_precision": 0.48312361891461914,
+        "tumor_micro_recall": 0.46464336331861716,
+        "macro_dice_mean": 0.6480867750104021,
+        "macro_dice_std": 0.17759285485709797,
+        "micro_dice_mean": 0.9159164810591189,
+        "micro_dice_std": 0.05899417845053937
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 20.732230224456185,
+        "hd95_std_mm": 18.610979727468653,
+        "hd95_median_mm": 16.0168923944999,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 83.15149750270047,
+        "hd95_std_mm": 59.61538201587927,
+        "hd95_median_mm": 66.78180104390171,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 631,
+        "n_matched": 71,
+        "lesion_recall": 0.6893203883495146,
+        "lesion_precision": 0.11251980982567353,
+        "small_lesion_recall": 0.6101694915254238,
+        "large_lesion_recall": 0.7954545454545454,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.7777777777777778,
+        "lesion_small": {
+          "n": 36,
+          "dice": {
+            "mean": 0.3640437075337034,
+            "std": 0.2900729517405248,
+            "n": 36
+          },
+          "precision": {
+            "mean": 0.6943198670216542,
+            "std": 0.33006185932859394,
+            "n": 36
+          },
+          "recall": {
+            "mean": 0.3536331246031749,
+            "std": 0.32721470011636306,
+            "n": 36
+          },
+          "hd95_mm": {
+            "mean": 5.630588311882736,
+            "std": 8.989089127965656,
+            "n": 36
+          }
+        },
+        "lesion_large": {
+          "n": 35,
+          "dice": {
+            "mean": 0.6714132450655395,
+            "std": 0.23266795676473248,
+            "n": 35
+          },
+          "precision": {
+            "mean": 0.8189779995255535,
+            "std": 0.12437680798114524,
+            "n": 35
+          },
+          "recall": {
+            "mean": 0.6624264709718023,
+            "std": 0.2907647570992034,
+            "n": 35
+          },
+          "hd95_mm": {
+            "mean": 8.641193242692468,
+            "std": 9.06465646625989,
+            "n": 35
+          }
+        },
+        "lesion_all": {
+          "n": 71,
+          "dice": {
+            "mean": 0.5155639020916508,
+            "std": 0.3038365838685107,
+            "n": 71
+          },
+          "precision": {
+            "mean": 0.755771059101041,
+            "std": 0.2567563944729808,
+            "n": 71
+          },
+          "recall": {
+            "mean": 0.5058551967567236,
+            "std": 0.3446347520801374,
+            "n": 71
+          },
+          "hd95_mm": {
+            "mean": 7.114689334112886,
+            "std": 9.088997836477715,
+            "n": 71
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.005915845373359035,
+        "sec_per_slice_std": 0.0013469642824933128,
+        "case_infer_sec_mean": 0.8379930100001729,
+        "case_infer_sec_std": 0.3190042929283195,
+        "peak_gpu_mem_mb": 210.74267578125,
+        "peak_gpu_mem_mean_mb": 210.74267578125
+      }
+    }
+  },
+  "E4": {
+    "original": {
+      "exp_tag": "E4_UNet_CE_Dice_Boundary",
+      "split": "test",
+      "perturbation": "original",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9401345134687856,
+        "liver_dice_std": 0.035095049511395894,
+        "liver_iou_mean": 0.8889476465240046,
+        "liver_iou_std": 0.060916625476080496,
+        "liver_precision_mean": 0.9135116772971136,
+        "liver_precision_std": 0.06006863154334101,
+        "liver_recall_mean": 0.970477968016937,
+        "liver_recall_std": 0.018322012093544202,
+        "liver_tp": 33888544.0,
+        "liver_fp": 3056709.0,
+        "liver_fn": 959557.0,
+        "liver_micro_dice": 0.9440579694883735,
+        "liver_micro_iou": 0.8940433681108018,
+        "liver_micro_precision": 0.9172638227704111,
+        "liver_micro_recall": 0.9724645827903219,
+        "tumor_dice_mean": 0.37298679347376196,
+        "tumor_dice_std": 0.35287932280492623,
+        "tumor_iou_mean": 0.29062128738763177,
+        "tumor_iou_std": 0.30032714971075447,
+        "tumor_precision_mean": 0.4533726184202497,
+        "tumor_precision_std": 0.39429708937855906,
+        "tumor_recall_mean": 0.4783003469241041,
+        "tumor_recall_std": 0.35587134538308673,
+        "tumor_tp": 609853.0,
+        "tumor_fp": 588782.0,
+        "tumor_fn": 764599.0,
+        "tumor_micro_dice": 0.4740243917131446,
+        "tumor_micro_iou": 0.3106369388468211,
+        "tumor_micro_precision": 0.5087895814822694,
+        "tumor_micro_recall": 0.44370629167115333,
+        "macro_dice_mean": 0.6565606534712738,
+        "macro_dice_std": 0.17818733963797606,
+        "micro_dice_mean": 0.9240562694561041,
+        "micro_dice_std": 0.053800894443021885
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 17.997523447956425,
+        "hd95_std_mm": 19.581915531640487,
+        "hd95_median_mm": 8.410544372777405,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 75.34363753841878,
+        "hd95_std_mm": 63.192355266217376,
+        "hd95_median_mm": 63.817151846859616,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 448,
+        "n_matched": 66,
+        "lesion_recall": 0.6407766990291263,
+        "lesion_precision": 0.14732142857142858,
+        "small_lesion_recall": 0.4915254237288136,
+        "large_lesion_recall": 0.8409090909090909,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.8333333333333334,
+        "lesion_small": {
+          "n": 29,
+          "dice": {
+            "mean": 0.3783280894319746,
+            "std": 0.30540982748984613,
+            "n": 29
+          },
+          "precision": {
+            "mean": 0.7412335002367294,
+            "std": 0.3305285418040797,
+            "n": 29
+          },
+          "recall": {
+            "mean": 0.3239449528872462,
+            "std": 0.315418861865374,
+            "n": 29
+          },
+          "hd95_mm": {
+            "mean": 5.769664729931266,
+            "std": 6.390659530499922,
+            "n": 29
+          }
+        },
+        "lesion_large": {
+          "n": 37,
+          "dice": {
+            "mean": 0.6165700460518524,
+            "std": 0.3007725247179322,
+            "n": 37
+          },
+          "precision": {
+            "mean": 0.8799161431321078,
+            "std": 0.11102457534601733,
+            "n": 37
+          },
+          "recall": {
+            "mean": 0.5770677174915793,
+            "std": 0.32444604233967195,
+            "n": 37
+          },
+          "hd95_mm": {
+            "mean": 10.70735775942836,
+            "std": 14.090740717223428,
+            "n": 37
+          }
+        },
+        "lesion_all": {
+          "n": 66,
+          "dice": {
+            "mean": 0.5118879742037244,
+            "std": 0.32323318695803704,
+            "n": 66
+          },
+          "precision": {
+            "mean": 0.8189798303447445,
+            "std": 0.24227789612935252,
+            "n": 66
+          },
+          "recall": {
+            "mean": 0.4658471088017965,
+            "std": 0.3423197647735871,
+            "n": 66
+          },
+          "hd95_mm": {
+            "mean": 8.537765367679636,
+            "std": 11.560989301977806,
+            "n": 66
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.006019386740864217,
+        "sec_per_slice_std": 0.0011839022438098082,
+        "case_infer_sec_mean": 0.8723299449997285,
+        "case_infer_sec_std": 0.3482544783623528,
+        "peak_gpu_mem_mb": 210.74267578125,
+        "peak_gpu_mem_mean_mb": 210.74267578125
+      }
+    },
+    "gaussian_noise": {
+      "exp_tag": "E4_UNet_CE_Dice_Boundary",
+      "split": "test",
+      "perturbation": "gaussian_noise",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9404741452413476,
+        "liver_dice_std": 0.03349043105970978,
+        "liver_iou_mean": 0.8893889940588737,
+        "liver_iou_std": 0.058365710789759356,
+        "liver_precision_mean": 0.9170449244542296,
+        "liver_precision_std": 0.05671160319058017,
+        "liver_recall_mean": 0.9670049319238746,
+        "liver_recall_std": 0.01994968830602594,
+        "liver_tp": 33783120.0,
+        "liver_fp": 2902142.0,
+        "liver_fn": 1064981.0,
+        "liver_micro_dice": 0.9445416399617617,
+        "liver_micro_iou": 0.8949113254714678,
+        "liver_micro_precision": 0.9208907926022172,
+        "liver_micro_recall": 0.969439339033137,
+        "tumor_dice_mean": 0.3672210870642485,
+        "tumor_dice_std": 0.3548328510061142,
+        "tumor_iou_mean": 0.2865148687210651,
+        "tumor_iou_std": 0.30060405507379917,
+        "tumor_precision_mean": 0.4272826515516267,
+        "tumor_precision_std": 0.3848811260393999,
+        "tumor_recall_mean": 0.4954746493723455,
+        "tumor_recall_std": 0.36336877784673105,
+        "tumor_tp": 633374.0,
+        "tumor_fp": 763308.0,
+        "tumor_fn": 741078.0,
+        "tumor_micro_dice": 0.45712260756787654,
+        "tumor_micro_iou": 0.2962792829878003,
+        "tumor_micro_precision": 0.45348475887854217,
+        "tumor_micro_recall": 0.46081929379854664,
+        "macro_dice_mean": 0.6538476161527982,
+        "macro_dice_std": 0.17990902701436226,
+        "micro_dice_mean": 0.9213746777815469,
+        "micro_dice_std": 0.0571569752387189
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 15.500961648336986,
+        "hd95_std_mm": 18.23996193620958,
+        "hd95_median_mm": 4.956971729341962,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 83.58437751965157,
+        "hd95_std_mm": 65.90240347883996,
+        "hd95_median_mm": 63.28885809131974,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 636,
+        "n_matched": 69,
+        "lesion_recall": 0.6699029126213593,
+        "lesion_precision": 0.10849056603773585,
+        "small_lesion_recall": 0.5254237288135594,
+        "large_lesion_recall": 0.8636363636363636,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.8888888888888888,
+        "lesion_small": {
+          "n": 31,
+          "dice": {
+            "mean": 0.4050810178913572,
+            "std": 0.29691479389254677,
+            "n": 31
+          },
+          "precision": {
+            "mean": 0.7347632641685116,
+            "std": 0.2888907983184484,
+            "n": 31
+          },
+          "recall": {
+            "mean": 0.35554229104635016,
+            "std": 0.31174025421933443,
+            "n": 31
+          },
+          "hd95_mm": {
+            "mean": 3.981671653067926,
+            "std": 2.8111737347154735,
+            "n": 31
+          }
+        },
+        "lesion_large": {
+          "n": 38,
+          "dice": {
+            "mean": 0.6096986596997933,
+            "std": 0.2999112798379133,
+            "n": 38
+          },
+          "precision": {
+            "mean": 0.822755080758317,
+            "std": 0.18228350459635104,
+            "n": 38
+          },
+          "recall": {
+            "mean": 0.5876933768544518,
+            "std": 0.3363041177580627,
+            "n": 38
+          },
+          "hd95_mm": {
+            "mean": 12.420669744460811,
+            "std": 15.64371536714286,
+            "n": 38
+          }
+        },
+        "lesion_all": {
+          "n": 69,
+          "dice": {
+            "mean": 0.5177689945394814,
+            "std": 0.3136028524851787,
+            "n": 69
+          },
+          "precision": {
+            "mean": 0.7832225254788392,
+            "std": 0.23841790379492248,
+            "n": 69
+          },
+          "recall": {
+            "mean": 0.4833936136653047,
+            "std": 0.3434316892733907,
+            "n": 69
+          },
+          "hd95_mm": {
+            "mean": 8.629235819342268,
+            "std": 12.430856413672089,
+            "n": 69
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.007068850515953755,
+        "sec_per_slice_std": 0.0025171447610497647,
+        "case_infer_sec_mean": 0.951624284999707,
+        "case_infer_sec_std": 0.3167538496316962,
+        "peak_gpu_mem_mb": 210.74267578125,
+        "peak_gpu_mem_mean_mb": 210.74267578125
+      }
+    },
+    "contrast": {
+      "exp_tag": "E4_UNet_CE_Dice_Boundary",
+      "split": "test",
+      "perturbation": "contrast",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.930954817447241,
+        "liver_dice_std": 0.04026874632952603,
+        "liver_iou_mean": 0.873280723779336,
+        "liver_iou_std": 0.06856148496917407,
+        "liver_precision_mean": 0.8905211893351787,
+        "liver_precision_std": 0.06827453992808877,
+        "liver_recall_mean": 0.9781575911785156,
+        "liver_recall_std": 0.016176735339151805,
+        "liver_tp": 34157603.0,
+        "liver_fp": 3984296.0,
+        "liver_fn": 690498.0,
+        "liver_micro_dice": 0.935952952459241,
+        "liver_micro_iou": 0.8796161359804804,
+        "liver_micro_precision": 0.8955401774830352,
+        "liver_micro_recall": 0.9801854913127117,
+        "tumor_dice_mean": 0.36029475941858763,
+        "tumor_dice_std": 0.3455498549218571,
+        "tumor_iou_mean": 0.277396592791822,
+        "tumor_iou_std": 0.2900885799393949,
+        "tumor_precision_mean": 0.4383050491425193,
+        "tumor_precision_std": 0.3871978961076387,
+        "tumor_recall_mean": 0.47108289160293704,
+        "tumor_recall_std": 0.3327572395603055,
+        "tumor_tp": 590639.0,
+        "tumor_fp": 638662.0,
+        "tumor_fn": 783813.0,
+        "tumor_micro_dice": 0.4536828186083703,
+        "tumor_micro_iou": 0.29339570436646906,
+        "tumor_micro_precision": 0.48046735502533555,
+        "tumor_micro_recall": 0.42972690206715114,
+        "macro_dice_mean": 0.6456247884329144,
+        "macro_dice_std": 0.17541140643190473,
+        "micro_dice_mean": 0.914134815476355,
+        "micro_dice_std": 0.05856564934538831
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 22.40051654725425,
+        "hd95_std_mm": 20.042542314084272,
+        "hd95_median_mm": 13.897257589890671,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 86.08152295853517,
+        "hd95_std_mm": 69.35587332557004,
+        "hd95_median_mm": 70.29931562775849,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 512,
+        "n_matched": 63,
+        "lesion_recall": 0.6116504854368932,
+        "lesion_precision": 0.123046875,
+        "small_lesion_recall": 0.4406779661016949,
+        "large_lesion_recall": 0.8409090909090909,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.8333333333333334,
+        "lesion_small": {
+          "n": 26,
+          "dice": {
+            "mean": 0.43353451593466286,
+            "std": 0.30329182789268017,
+            "n": 26
+          },
+          "precision": {
+            "mean": 0.7749132852905093,
+            "std": 0.3072307407984354,
+            "n": 26
+          },
+          "recall": {
+            "mean": 0.3597366737379234,
+            "std": 0.2961195804941431,
+            "n": 26
+          },
+          "hd95_mm": {
+            "mean": 4.786849332113066,
+            "std": 3.8754539427519044,
+            "n": 26
+          }
+        },
+        "lesion_large": {
+          "n": 37,
+          "dice": {
+            "mean": 0.5957675825441168,
+            "std": 0.2959331696568348,
+            "n": 37
+          },
+          "precision": {
+            "mean": 0.8908761962754305,
+            "std": 0.09917482572407385,
+            "n": 37
+          },
+          "recall": {
+            "mean": 0.5453209383247833,
+            "std": 0.32711017156743105,
+            "n": 37
+          },
+          "hd95_mm": {
+            "mean": 10.634919236427733,
+            "std": 9.98095390003824,
+            "n": 37
+          }
+        },
+        "lesion_all": {
+          "n": 63,
+          "dice": {
+            "mean": 0.5288142534671993,
+            "std": 0.30728508929326115,
+            "n": 63
+          },
+          "precision": {
+            "mean": 0.843018486980066,
+            "std": 0.2169878498837547,
+            "n": 63
+          },
+          "recall": {
+            "mean": 0.46873060690798396,
+            "std": 0.3255299648605487,
+            "n": 63
+          },
+          "hd95_mm": {
+            "mean": 8.221430069567711,
+            "std": 8.50427389998453,
+            "n": 63
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.006280986718213076,
+        "sec_per_slice_std": 0.001565327678063518,
+        "case_infer_sec_mean": 0.8893127699997422,
+        "case_infer_sec_std": 0.3439881818852124,
+        "peak_gpu_mem_mb": 210.74267578125,
+        "peak_gpu_mem_mean_mb": 210.74267578125
+      }
+    },
+    "blur": {
+      "exp_tag": "E4_UNet_CE_Dice_Boundary",
+      "split": "test",
+      "perturbation": "blur",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9389819637256401,
+        "liver_dice_std": 0.03452529237582886,
+        "liver_iou_mean": 0.8868346322880187,
+        "liver_iou_std": 0.059943879571947224,
+        "liver_precision_mean": 0.9105702506357398,
+        "liver_precision_std": 0.0595286473286481,
+        "liver_recall_mean": 0.9713802360784433,
+        "liver_recall_std": 0.018241042974505257,
+        "liver_tp": 33926875.0,
+        "liver_fp": 3187473.0,
+        "liver_fn": 921226.0,
+        "liver_micro_dice": 0.9429049586680964,
+        "liver_micro_iou": 0.8919774682511693,
+        "liver_micro_precision": 0.9141174997874137,
+        "liver_micro_recall": 0.973564527949457,
+        "tumor_dice_mean": 0.37175573953737306,
+        "tumor_dice_std": 0.3521688415165237,
+        "tumor_iou_mean": 0.288856045724749,
+        "tumor_iou_std": 0.29673381560906104,
+        "tumor_precision_mean": 0.44240781662682915,
+        "tumor_precision_std": 0.3902180337693359,
+        "tumor_recall_mean": 0.4882367208284148,
+        "tumor_recall_std": 0.34659438913355767,
+        "tumor_tp": 643754.0,
+        "tumor_fp": 640885.0,
+        "tumor_fn": 730698.0,
+        "tumor_micro_dice": 0.4841910261815034,
+        "tumor_micro_iou": 0.31942747044290853,
+        "tumor_micro_precision": 0.5011166561189564,
+        "tumor_micro_recall": 0.4683713945630695,
+        "macro_dice_mean": 0.6553688516315066,
+        "macro_dice_std": 0.17797000331899415,
+        "micro_dice_mean": 0.9223550918062371,
+        "micro_dice_std": 0.05407519333609389
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 19.499052996758152,
+        "hd95_std_mm": 19.01980617129022,
+        "hd95_median_mm": 9.760465526824156,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 77.84753240285569,
+        "hd95_std_mm": 64.53724634247844,
+        "hd95_median_mm": 64.49436181395042,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 441,
+        "n_matched": 73,
+        "lesion_recall": 0.7087378640776699,
+        "lesion_precision": 0.1655328798185941,
+        "small_lesion_recall": 0.6101694915254238,
+        "large_lesion_recall": 0.8409090909090909,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.8888888888888888,
+        "lesion_small": {
+          "n": 36,
+          "dice": {
+            "mean": 0.3390594811881973,
+            "std": 0.3036939469623928,
+            "n": 36
+          },
+          "precision": {
+            "mean": 0.6949200247226961,
+            "std": 0.344192047283266,
+            "n": 36
+          },
+          "recall": {
+            "mean": 0.2892191424346467,
+            "std": 0.3059198238035192,
+            "n": 36
+          },
+          "hd95_mm": {
+            "mean": 6.680331721435369,
+            "std": 10.02020353687488,
+            "n": 36
+          }
+        },
+        "lesion_large": {
+          "n": 37,
+          "dice": {
+            "mean": 0.6428086956052738,
+            "std": 0.2574907869197083,
+            "n": 37
+          },
+          "precision": {
+            "mean": 0.8692819928182332,
+            "std": 0.10592447420625278,
+            "n": 37
+          },
+          "recall": {
+            "mean": 0.5921983390967878,
+            "std": 0.29856123857069394,
+            "n": 37
+          },
+          "hd95_mm": {
+            "mean": 10.081810047872901,
+            "std": 12.8627975108797,
+            "n": 37
+          }
+        },
+        "lesion_all": {
+          "n": 73,
+          "dice": {
+            "mean": 0.49301456246808534,
+            "std": 0.31838130358670863,
+            "n": 73
+          },
+          "precision": {
+            "mean": 0.7832952688259135,
+            "std": 0.26627679092355483,
+            "n": 73
+          },
+          "recall": {
+            "mean": 0.44278394074285515,
+            "std": 0.33664005541277037,
+            "n": 73
+          },
+          "hd95_mm": {
+            "mean": 8.404368681410554,
+            "std": 11.5959324716963,
+            "n": 73
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.0065631820536546,
+        "sec_per_slice_std": 0.001895270546551245,
+        "case_infer_sec_mean": 0.9328102300005412,
+        "case_infer_sec_std": 0.38151570983226385,
+        "peak_gpu_mem_mb": 210.74267578125,
+        "peak_gpu_mem_mean_mb": 210.74267578125
+      }
+    }
+  },
+  "E5": {
+    "original": {
+      "exp_tag": "E5_Proposed_CE_FTL_Boundary",
+      "split": "test",
+      "perturbation": "original",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9261854624835258,
+        "liver_dice_std": 0.04266224666210516,
+        "liver_iou_mean": 0.8652387422238347,
+        "liver_iou_std": 0.07208371087554345,
+        "liver_precision_mean": 0.8880045104210563,
+        "liver_precision_std": 0.07067094617817038,
+        "liver_recall_mean": 0.9709883489629931,
+        "liver_recall_std": 0.022696771462701843,
+        "liver_tp": 33948867.0,
+        "liver_fp": 4048791.0,
+        "liver_fn": 899234.0,
+        "liver_micro_dice": 0.9320753182076118,
+        "liver_micro_iou": 0.8727912502623603,
+        "liver_micro_precision": 0.893446301348362,
+        "liver_micro_recall": 0.9741956096832938,
+        "tumor_dice_mean": 0.3789961600280448,
+        "tumor_dice_std": 0.3369939299291443,
+        "tumor_iou_mean": 0.288142466890016,
+        "tumor_iou_std": 0.2773152451862939,
+        "tumor_precision_mean": 0.4017774527939918,
+        "tumor_precision_std": 0.36110168036375506,
+        "tumor_recall_mean": 0.4998176430745232,
+        "tumor_recall_std": 0.37102133360429446,
+        "tumor_tp": 639563.0,
+        "tumor_fp": 747826.0,
+        "tumor_fn": 734889.0,
+        "tumor_micro_dice": 0.46314251979024135,
+        "tumor_micro_iou": 0.3013568439195996,
+        "tumor_micro_precision": 0.4609831849611032,
+        "tumor_micro_recall": 0.46532217931219133,
+        "macro_dice_mean": 0.6525908112557853,
+        "macro_dice_std": 0.17157788772180835,
+        "micro_dice_mean": 0.9098464495539182,
+        "micro_dice_std": 0.06535080857630718
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 23.45463244611634,
+        "hd95_std_mm": 20.24571699271644,
+        "hd95_median_mm": 15.088080096197096,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 77.4063347556665,
+        "hd95_std_mm": 61.94550892494118,
+        "hd95_median_mm": 63.46222442050759,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 642,
+        "n_matched": 65,
+        "lesion_recall": 0.6310679611650486,
+        "lesion_precision": 0.10124610591900311,
+        "small_lesion_recall": 0.5254237288135594,
+        "large_lesion_recall": 0.7727272727272727,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.7777777777777778,
+        "lesion_small": {
+          "n": 31,
+          "dice": {
+            "mean": 0.37513139381874444,
+            "std": 0.27246416638885324,
+            "n": 31
+          },
+          "precision": {
+            "mean": 0.64245177593742,
+            "std": 0.2964666742075478,
+            "n": 31
+          },
+          "recall": {
+            "mean": 0.38536228396951006,
+            "std": 0.3409351842809776,
+            "n": 31
+          },
+          "hd95_mm": {
+            "mean": 4.8496085772888735,
+            "std": 3.630664750016545,
+            "n": 31
+          }
+        },
+        "lesion_large": {
+          "n": 34,
+          "dice": {
+            "mean": 0.6736785428538049,
+            "std": 0.22342227138972043,
+            "n": 34
+          },
+          "precision": {
+            "mean": 0.8008330323270563,
+            "std": 0.1105824856831474,
+            "n": 34
+          },
+          "recall": {
+            "mean": 0.6684257803442198,
+            "std": 0.282687071670222,
+            "n": 34
+          },
+          "hd95_mm": {
+            "mean": 9.030463653145794,
+            "std": 9.656066936857016,
+            "n": 34
+          }
+        },
+        "lesion_all": {
+          "n": 65,
+          "dice": {
+            "mean": 0.5312945179293914,
+            "std": 0.2883049398462276,
+            "n": 65
+          },
+          "precision": {
+            "mean": 0.7252973562027683,
+            "std": 0.2320786339610123,
+            "n": 65
+          },
+          "recall": {
+            "mean": 0.5334262666885891,
+            "std": 0.34057525141934897,
+            "n": 65
+          },
+          "hd95_mm": {
+            "mean": 7.036517386198649,
+            "std": 7.660569858013822,
+            "n": 65
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.006681459239468781,
+        "sec_per_slice_std": 0.0019090715487211597,
+        "case_infer_sec_mean": 0.9508858450000843,
+        "case_infer_sec_std": 0.4370118068488138,
+        "peak_gpu_mem_mb": 210.74267578125,
+        "peak_gpu_mem_mean_mb": 210.74267578125
+      }
+    },
+    "gaussian_noise": {
+      "exp_tag": "E5_Proposed_CE_FTL_Boundary",
+      "split": "test",
+      "perturbation": "gaussian_noise",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9255665703367665,
+        "liver_dice_std": 0.04188545128127323,
+        "liver_iou_mean": 0.864074035223771,
+        "liver_iou_std": 0.07097845051296015,
+        "liver_precision_mean": 0.888869802482844,
+        "liver_precision_std": 0.0690063590365399,
+        "liver_recall_mean": 0.968439622596309,
+        "liver_recall_std": 0.024247175758864734,
+        "liver_tp": 33860456.0,
+        "liver_fp": 3962283.0,
+        "liver_fn": 987645.0,
+        "liver_micro_dice": 0.9318856366597661,
+        "liver_micro_iou": 0.8724586698240347,
+        "liver_micro_precision": 0.895240717495367,
+        "liver_micro_recall": 0.9716585704340102,
+        "tumor_dice_mean": 0.37262102468291314,
+        "tumor_dice_std": 0.33136870275246905,
+        "tumor_iou_mean": 0.28104515855421724,
+        "tumor_iou_std": 0.271478229561098,
+        "tumor_precision_mean": 0.3841238395266039,
+        "tumor_precision_std": 0.3369627479578218,
+        "tumor_recall_mean": 0.5173052520756356,
+        "tumor_recall_std": 0.374172036001738,
+        "tumor_tp": 658010.0,
+        "tumor_fp": 853554.0,
+        "tumor_fn": 716442.0,
+        "tumor_micro_dice": 0.4559988579411895,
+        "tumor_micro_iou": 0.29533582943672504,
+        "tumor_micro_precision": 0.4353173269540688,
+        "tumor_micro_recall": 0.4787435283298362,
+        "macro_dice_mean": 0.6490937975098399,
+        "macro_dice_std": 0.1689528446675165,
+        "micro_dice_mean": 0.9081380562088667,
+        "micro_dice_std": 0.06702942704560587
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 23.798162408089375,
+        "hd95_std_mm": 19.83174585428423,
+        "hd95_median_mm": 16.09929207204176,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 82.62316620892852,
+        "hd95_std_mm": 58.09385276724437,
+        "hd95_median_mm": 67.62487116593893,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 842,
+        "n_matched": 69,
+        "lesion_recall": 0.6699029126213593,
+        "lesion_precision": 0.08194774346793349,
+        "small_lesion_recall": 0.576271186440678,
+        "large_lesion_recall": 0.7954545454545454,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.7777777777777778,
+        "lesion_small": {
+          "n": 34,
+          "dice": {
+            "mean": 0.362254101230526,
+            "std": 0.2615356316911553,
+            "n": 34
+          },
+          "precision": {
+            "mean": 0.608792172316078,
+            "std": 0.30977121111836387,
+            "n": 34
+          },
+          "recall": {
+            "mean": 0.4005821144149339,
+            "std": 0.362556388892765,
+            "n": 34
+          },
+          "hd95_mm": {
+            "mean": 5.540487717377872,
+            "std": 4.262607934960417,
+            "n": 34
+          }
+        },
+        "lesion_large": {
+          "n": 35,
+          "dice": {
+            "mean": 0.6544488303230124,
+            "std": 0.2416630127054907,
+            "n": 35
+          },
+          "precision": {
+            "mean": 0.7904393952117733,
+            "std": 0.12113032821362621,
+            "n": 35
+          },
+          "recall": {
+            "mean": 0.6630000493714407,
+            "std": 0.300502484790743,
+            "n": 35
+          },
+          "hd95_mm": {
+            "mean": 9.808376111927252,
+            "std": 10.003675594777505,
+            "n": 35
+          }
+        },
+        "lesion_all": {
+          "n": 69,
+          "dice": {
+            "mean": 0.5104688188861352,
+            "std": 0.2899117683392967,
+            "n": 69
+          },
+          "precision": {
+            "mean": 0.7009320679878075,
+            "std": 0.24954500167536917,
+            "n": 69
+          },
+          "recall": {
+            "mean": 0.5336926611320025,
+            "std": 0.3555371858703255,
+            "n": 69
+          },
+          "hd95_mm": {
+            "mean": 7.705358642149295,
+            "std": 7.9670688665665805,
+            "n": 69
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.006179456981825472,
+        "sec_per_slice_std": 0.001479482875063968,
+        "case_infer_sec_mean": 0.8778588650002348,
+        "case_infer_sec_std": 0.33030971935560033,
+        "peak_gpu_mem_mb": 210.74267578125,
+        "peak_gpu_mem_mean_mb": 210.74267578125
+      }
+    },
+    "contrast": {
+      "exp_tag": "E5_Proposed_CE_FTL_Boundary",
+      "split": "test",
+      "perturbation": "contrast",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.905798386678652,
+        "liver_dice_std": 0.054071475843819,
+        "liver_iou_mean": 0.8319335890862108,
+        "liver_iou_std": 0.08776055588472575,
+        "liver_precision_mean": 0.8484240695004255,
+        "liver_precision_std": 0.08729802925177378,
+        "liver_recall_mean": 0.9768429099394021,
+        "liver_recall_std": 0.020409320387224192,
+        "liver_tp": 34146516.0,
+        "liver_fp": 5678793.0,
+        "liver_fn": 701585.0,
+        "liver_micro_dice": 0.9145562255694497,
+        "liver_micro_iou": 0.8425643475169846,
+        "liver_micro_precision": 0.8574074340515475,
+        "liver_micro_recall": 0.9798673391126822,
+        "tumor_dice_mean": 0.33635601700547146,
+        "tumor_dice_std": 0.32705413827624785,
+        "tumor_iou_mean": 0.2514311307774294,
+        "tumor_iou_std": 0.26542301789359857,
+        "tumor_precision_mean": 0.344811670968958,
+        "tumor_precision_std": 0.3523050489584385,
+        "tumor_recall_mean": 0.4721321403141203,
+        "tumor_recall_std": 0.3588775237587658,
+        "tumor_tp": 600628.0,
+        "tumor_fp": 871335.0,
+        "tumor_fn": 773824.0,
+        "tumor_micro_dice": 0.422024195347481,
+        "tumor_micro_iou": 0.2674465565968634,
+        "tumor_micro_precision": 0.40804558266749913,
+        "tumor_micro_recall": 0.43699452581828974,
+        "macro_dice_mean": 0.6210772018420618,
+        "macro_dice_std": 0.16933965574365648,
+        "micro_dice_mean": 0.888505660728401,
+        "micro_dice_std": 0.07563761085960116
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 31.382828435668507,
+        "hd95_std_mm": 18.364488404163303,
+        "hd95_median_mm": 25.424687200389087,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 86.81645374391785,
+        "hd95_std_mm": 68.28077062577684,
+        "hd95_median_mm": 63.16779473854926,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 903,
+        "n_matched": 62,
+        "lesion_recall": 0.6019417475728155,
+        "lesion_precision": 0.06866002214839424,
+        "small_lesion_recall": 0.4915254237288136,
+        "large_lesion_recall": 0.75,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.8333333333333334,
+        "lesion_small": {
+          "n": 29,
+          "dice": {
+            "mean": 0.40030123536165657,
+            "std": 0.2853879519131071,
+            "n": 29
+          },
+          "precision": {
+            "mean": 0.6404316586492735,
+            "std": 0.30880839104188784,
+            "n": 29
+          },
+          "recall": {
+            "mean": 0.4020466062930382,
+            "std": 0.3445611115873146,
+            "n": 29
+          },
+          "hd95_mm": {
+            "mean": 5.034387167410908,
+            "std": 3.47164668499716,
+            "n": 29
+          }
+        },
+        "lesion_large": {
+          "n": 33,
+          "dice": {
+            "mean": 0.5782018270936162,
+            "std": 0.2933395621342083,
+            "n": 33
+          },
+          "precision": {
+            "mean": 0.8431707093127163,
+            "std": 0.112180314519862,
+            "n": 33
+          },
+          "recall": {
+            "mean": 0.5540006733370723,
+            "std": 0.34582659917774544,
+            "n": 33
+          },
+          "hd95_mm": {
+            "mean": 10.379170218381915,
+            "std": 11.005271716488107,
+            "n": 33
+          }
+        },
+        "lesion_all": {
+          "n": 62,
+          "dice": {
+            "mean": 0.4949902599931834,
+            "std": 0.30088794432372895,
+            "n": 62
+          },
+          "precision": {
+            "mean": 0.7483411533572348,
+            "std": 0.24652674341711348,
+            "n": 62
+          },
+          "recall": {
+            "mean": 0.48292538391324985,
+            "std": 0.3508235080162463,
+            "n": 62
+          },
+          "hd95_mm": {
+            "mean": 7.8791910493793464,
+            "std": 8.734816676833187,
+            "n": 62
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.00660358393338494,
+        "sec_per_slice_std": 0.0016352729369703523,
+        "case_infer_sec_mean": 0.9224021650001305,
+        "case_infer_sec_std": 0.3380428547923208,
+        "peak_gpu_mem_mb": 210.74267578125,
+        "peak_gpu_mem_mean_mb": 210.74267578125
+      }
+    },
+    "blur": {
+      "exp_tag": "E5_Proposed_CE_FTL_Boundary",
+      "split": "test",
+      "perturbation": "blur",
+      "n_cases": 20,
+      "overlap": {
+        "liver_dice_mean": 0.9202099824871273,
+        "liver_dice_std": 0.04682976384629887,
+        "liver_iou_mean": 0.8554338599121184,
+        "liver_iou_std": 0.07823987895447686,
+        "liver_precision_mean": 0.8766887918417996,
+        "liver_precision_std": 0.07801976856418658,
+        "liver_recall_mean": 0.9723218772269366,
+        "liver_recall_std": 0.021612605517060884,
+        "liver_tp": 33999967.0,
+        "liver_fp": 4480432.0,
+        "liver_fn": 848134.0,
+        "liver_micro_dice": 0.9273329469442304,
+        "liver_micro_iou": 0.8645114477064273,
+        "liver_micro_precision": 0.8835658642728731,
+        "liver_micro_recall": 0.9756619736610612,
+        "tumor_dice_mean": 0.3653084168568055,
+        "tumor_dice_std": 0.3378317677961335,
+        "tumor_iou_mean": 0.2777920751902401,
+        "tumor_iou_std": 0.2786631857469267,
+        "tumor_precision_mean": 0.38938809050809475,
+        "tumor_precision_std": 0.3669753982049431,
+        "tumor_recall_mean": 0.4906833324639232,
+        "tumor_recall_std": 0.3670028255944038,
+        "tumor_tp": 620189.0,
+        "tumor_fp": 788343.0,
+        "tumor_fn": 754263.0,
+        "tumor_micro_dice": 0.44570072986405956,
+        "tumor_micro_iou": 0.28675348333984496,
+        "tumor_micro_precision": 0.4403087753774852,
+        "tumor_micro_recall": 0.4512263796771368,
+        "macro_dice_mean": 0.6427591996719664,
+        "macro_dice_std": 0.17360140514038042,
+        "micro_dice_mean": 0.9032086695776753,
+        "micro_dice_std": 0.06958249235794366
+      },
+      "hd95_liver": {
+        "hd95_mean_mm": 25.27007460106541,
+        "hd95_std_mm": 20.32168615482816,
+        "hd95_median_mm": 18.300450672993044,
+        "hd95_n_valid": 20,
+        "hd95_n_nan": 0
+      },
+      "hd95_tumor": {
+        "hd95_mean_mm": 84.49250853834151,
+        "hd95_std_mm": 60.1557729152464,
+        "hd95_median_mm": 75.65536022448299,
+        "hd95_n_valid": 18,
+        "hd95_n_nan": 2
+      },
+      "lesions": {
+        "n_gt_lesions": 103,
+        "n_pred_lesions": 669,
+        "n_matched": 68,
+        "lesion_recall": 0.6601941747572816,
+        "lesion_precision": 0.10164424514200299,
+        "small_lesion_recall": 0.5084745762711864,
+        "large_lesion_recall": 0.8636363636363636,
+        "n_gt_small": 59,
+        "n_gt_large": 44,
+        "case_detection_rate": 0.8333333333333334,
+        "lesion_small": {
+          "n": 30,
+          "dice": {
+            "mean": 0.366865251424714,
+            "std": 0.27767659977637804,
+            "n": 30
+          },
+          "precision": {
+            "mean": 0.6730290619185116,
+            "std": 0.30260462202677074,
+            "n": 30
+          },
+          "recall": {
+            "mean": 0.3784723817204066,
+            "std": 0.3417677718370882,
+            "n": 30
+          },
+          "hd95_mm": {
+            "mean": 4.855663105453426,
+            "std": 3.6375846696711993,
+            "n": 30
+          }
+        },
+        "lesion_large": {
+          "n": 38,
+          "dice": {
+            "mean": 0.6424543441787149,
+            "std": 0.23968134962357202,
+            "n": 38
+          },
+          "precision": {
+            "mean": 0.7740495577361131,
+            "std": 0.1866150868661964,
+            "n": 38
+          },
+          "recall": {
+            "mean": 0.6445098945375388,
+            "std": 0.30252985543727295,
+            "n": 38
+          },
+          "hd95_mm": {
+            "mean": 9.424158162415473,
+            "std": 9.462311104938179,
+            "n": 38
+          }
+        },
+        "lesion_all": {
+          "n": 68,
+          "dice": {
+            "mean": 0.5208709209048911,
+            "std": 0.29000353924734634,
+            "n": 68
+          },
+          "precision": {
+            "mean": 0.7294816919342301,
+            "std": 0.24783044863174278,
+            "n": 68
+          },
+          "recall": {
+            "mean": 0.5271404035888041,
+            "std": 0.34468867212400145,
+            "n": 68
+          },
+          "hd95_mm": {
+            "mean": 7.408645637285158,
+            "std": 7.771392766396165,
+            "n": 68
+          }
+        }
+      },
+      "efficiency": {
+        "sec_per_slice_mean": 0.006072247648119401,
+        "sec_per_slice_std": 0.001262444203038039,
+        "case_infer_sec_mean": 0.8632598700001836,
+        "case_infer_sec_std": 0.31489588857315726,
+        "peak_gpu_mem_mb": 210.74267578125,
+        "peak_gpu_mem_mean_mb": 210.74267578125
+      }
+    }
+  }
+}
